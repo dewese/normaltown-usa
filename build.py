@@ -145,7 +145,7 @@ CH_HUB_GROUPS = [
         "health-sharing-for-the-self-employed", "where-the-crowds-money-goes",
         "why-the-crowdhealth-bill-climbs-at-year-end", "crowdhealth-longevity-discount", "crowdhealth-2027-changes",
         "crowdhealth-black-swan", "why-my-500-cushion-lives-in-cash", "crowdhealth-fold-bitcoin-savings",
-        "open-enrollment-before-you-auto-renew"]),
+        "open-enrollment-before-you-auto-renew", "crowdhealth-vs-obamacare-aca-subsidy"]),
     ("Pre-existing conditions and what's eligible", [
         "crowdhealth-pre-existing-conditions", "pre-existing-conditions-and-health-sharing",
         "what-crowdhealth-doesnt-cover", "crowdhealth-dental", "six-routine-visits-one-covered",
@@ -170,7 +170,8 @@ CH_HUB_GROUPS = [
         "what-is-health-sharing", "is-health-sharing-legit", "health-sharing-myths-vs-facts",
         "health-sharing-vs-insurance-honest-trade-offs", "can-you-trust-health-sharing-with-a-big-bill",
         "what-if-the-crowd-doesnt-fund-your-bill", "what-the-health-sharing-numbers-say",
-        "switching-to-health-sharing-first-90-days", "why-bitcoiners-like-crowdhealth"]),
+        "switching-to-health-sharing-first-90-days", "why-bitcoiners-like-crowdhealth",
+        "crowdhealth-states", "crowdhealth-and-insurance-at-the-same-time", "how-to-cancel-crowdhealth"]),
 ]
 CH_HUB_MARKER = "<!-- crowdhealth-index -->"
 
