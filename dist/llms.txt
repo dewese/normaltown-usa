@@ -126,6 +126,7 @@ Hub: https://www.normaltownusa.com/health/
 
 Hub: https://www.normaltownusa.com/bitcoin/
 
+- [What Happens to Your Bitcoin If Something Happens to You](https://www.normaltownusa.com/p/bitcoin-inheritance-beneficiary-plan/): Without a plan, bitcoin can be lost for good. How River's beneficiary plan works, why your own wallet needs a separate plan, and what to write down.
 - [A Black Friday Gift That Isn't More Stuff: Sending Bitcoin by Text](https://www.normaltownusa.com/p/gift-bitcoin-by-text/): River Link lets you gift a little bitcoin as a link you can text or print with a QR code. How it works, how much to give, and the honest risks.
 - [Thanksgiving Table Questions About Bitcoin, Answered Calmly](https://www.normaltownusa.com/p/thanksgiving-bitcoin-questions/): Is bitcoin a Ponzi scheme? Is it safe? Why does it swing so much? Is it for criminals? Calm, plain answers for the Thanksgiving table.
 - [Lightning: Bitcoin's Express Lane](https://www.normaltownusa.com/p/what-is-the-lightning-network/): The Lightning Network makes small bitcoin payments fast and cheap. How channels work, how River sends and receives either way, and why savings stay on-chain.

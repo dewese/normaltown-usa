@@ -5,8 +5,51 @@
     <atom:link href="https://www.normaltownusa.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 -0400</lastBuildDate>
     <item>
+      <title>What Happens to Your Bitcoin If Something Happens to You</title>
+      <link>https://www.normaltownusa.com/p/bitcoin-inheritance-beneficiary-plan/</link>
+      <guid isPermaLink="true">https://www.normaltownusa.com/p/bitcoin-inheritance-beneficiary-plan/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 -0400</pubDate>
+      <dc:creator>David Dewese</dc:creator>
+      <category>Bitcoin</category>
+      <description>Without a plan, bitcoin can be lost for good. How River&#x27;s beneficiary plan works, why your own wallet needs a separate plan, and what to write down.</description>
+      <content:encoded><![CDATA[<p><strong>In short:</strong> If you die without a plan, your bitcoin can be lost for good. For bitcoin held at River, you can name beneficiaries in the app, which sets up a transfer-on-death registration for your account. For bitcoin in your own wallet, nobody can move it without your keys, so your family needs a separate, careful plan. Most people need both.</p><p>Nobody likes this topic. I don't either. But I've got a family of four, and the whole reason I save is for them. A savings plan they can't get to isn't much of a plan.</p>
+<p>So let's talk about it plainly, and then go hug somebody.</p>
+<h2 id="the-safe-with-no-combination">The safe with no combination</h2>
+<p>Picture a heavy safe in the closet. Everything important is in it. You know the combination by heart. You never wrote it down, because that felt risky.</p>
+<p>Then something happens to you. Your family knows the safe is there. They can see it. They just can't open it. And with bitcoin, there's no locksmith.</p>
+<p>That's the problem in one picture. Bitcoin held in your own wallet can only be moved with the secret key, usually backed up as a <strong>seed phrase</strong> (a list of words that can restore your wallet). If nobody can find it or knows what it is, those coins sit there forever. River Learn has a whole lesson on what happens to lost bitcoin. The short answer: nothing. It just can't be spent again.</p>
+<h2 id="two-places-two-plans">Two places, two plans</h2>
+<p>Think about where your bitcoin actually lives. For a lot of people, it's in two places.</p>
+<p><strong>On River (or another company).</strong> Here a company holds it, so there's an account with your name on it and a process to follow.</p>
+<p><strong>In your own wallet.</strong> Here only the key matters. Paperwork alone can't move it.</p>
+<p>My setup has both. I buy weekly on River, and River auto-withdraws to my own cold storage hardware wallet once it hits an amount I picked. I explained that in <a href="https://www.normaltownusa.com/p/bitcoin-auto-withdrawals/">Auto-Withdrawals</a>. So at any moment, a little sits on River and the rest is in my own wallet. Each part needs its own plan.</p>
+<h2 id="plan-one-river-s-beneficiary-plan">Plan one: River's beneficiary plan</h2>
+<p>As of October 2026, River lets you name beneficiaries for a personal account right in the app. You can name people or trusts. It creates a <strong>transfer-on-death registration</strong>, which is a way to say who gets the account when you die, a lot like the beneficiary line on a life insurance policy or retirement account.</p>
+<p>A few details, as of October 2026:</p>
+<ul><li>One beneficiary plan per personal account.</li><li>Not available for business accounts.</li><li>You can edit it in the app anytime.</li></ul>
+<p>It only covers what's on River. Bitcoin you've already moved to your own wallet isn't part of it.</p>
+<h2 id="plan-two-your-own-wallet">Plan two: your own wallet</h2>
+<p>This is the harder part, and River Learn's inheritance lesson is honest about why. If you share your keys too early, more people can make mistakes or get targeted. If you share nothing, your family may never get in.</p>
+<p>The middle ground most guides point to looks something like this:</p>
+<ul><li>Your family knows bitcoin exists and roughly where.</li><li>There are written instructions, in plain English, on what to do and who to call.</li><li>The seed phrase is stored safely and separately, and someone you trust can reach it when it matters.</li><li>Your will mentions it, and an estate attorney has looked at it.</li></ul>
+<p>Write the instructions for a smart person who has never touched bitcoin. Because that's probably who'll be reading them.</p>
+<h2 id="the-honest-part">The honest part</h2>
+<p>I'm not an estate attorney, and this isn't legal advice. Laws differ by state. Talk to an estate attorney about how a transfer-on-death registration fits with your will.</p>
+<p>A plan for your bitcoin doesn't protect its value. The price can fall hard and stay down for years, so your family could inherit less than you expect. Only save what you can leave alone.</p>
+<p>And River is a company with its own risks. A beneficiary plan depends on River being around to carry it out.</p>
+<h2 id="questions-i-get-about-this">Questions I get about this</h2>
+<h3 id="what-happens-to-bitcoin-if-the-owner-dies-with-no-plan">What happens to bitcoin if the owner dies with no plan?</h3>
+<p>If it's on an exchange, the family usually has to work through that company's process with documents. If it's in a self-custody wallet and nobody has the seed phrase, it's likely gone for good.</p>
+<h3 id="should-i-just-give-my-spouse-my-seed-phrase">Should I just give my spouse my seed phrase?</h3>
+<p>It depends on your family. More copies mean more ways to lose it or have it stolen. River Learn's inheritance lesson walks through the trade-offs. Read it together, then decide.</p>
+<h3 id="does-river-s-beneficiary-plan-cover-my-hardware-wallet">Does River's beneficiary plan cover my hardware wallet?</h3>
+<p>No. It covers your River account. Bitcoin you've moved to your own wallet needs its own plan. I explain the master backup in <a href="https://www.normaltownusa.com/p/what-is-a-seed-phrase/">Your Seed Phrase Is the Master Key</a>.</p>
+<hr class="rule">
+<p>Want a beneficiary plan built into the account where you buy? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
+<p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
+    </item><item>
       <title>The CrowdHealth Year-End Checklist</title>
       <link>https://www.normaltownusa.com/p/crowdhealth-year-end-checklist/</link>
       <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-year-end-checklist/</guid>
@@ -1176,56 +1219,6 @@
 <p>No. You can join any month. That's handy, but it doesn't change the insurance side: getting back onto an exchange plan still usually waits for open enrollment.</p>
 <hr class="rule">
 <p>Want to price it for your own household before you renew? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/pricing?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">run CrowdHealth's pricing calculator<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
-<p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
-    </item><item>
-      <title>What a Month of Member Stories Taught Me</title>
-      <link>https://www.normaltownusa.com/p/what-a-month-of-member-stories-taught-me/</link>
-      <guid isPermaLink="true">https://www.normaltownusa.com/p/what-a-month-of-member-stories-taught-me/</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 -0400</pubDate>
-      <dc:creator>David Dewese</dc:creator>
-      <category>Health</category>
-      <description>A month of real CrowdHealth member stories: sudden events went well, old conditions and stubborn hospitals didn&#x27;t. Who it fits and who should pass.</description>
-      <content:encoded><![CDATA[<p><strong>In short:</strong> After a month of real CrowdHealth member stories, the pattern is clear. Sudden, new health events went well: $500 from the member, the rest negotiated and shared, usually within a week or two. Trouble came from conditions that existed before joining, hospitals that wouldn't negotiate, routine care, and paperwork. It's built for the big surprise, not for everything.</p><p>For most of October I've told one kind of story a day. A toddler on a medevac. <a href="https://www.normaltownusa.com/p/the-35000-appendix-that-cost-500/">A $35,000 appendix</a>. A hernia surgery that went great and one that went nowhere. Today I'm stepping back to look at all of them at once.</p>
-<h2 id="what-went-right-over-and-over">What went right, over and over?</h2>
-<p><strong>New, sudden problems got handled.</strong> The broken ankle. The kidney stones. The heart that stopped. The baby in the NICU. In story after story the member paid $500 and the crowd took the rest.</p>
-<p><strong>The first price was never the real price.</strong> $35,000 became $10,600. $48,000 became $9,190. $4,142 became $1,657 with one phone call. A heart procedure was $83,655 at one hospital and $22,000 at another.</p>
-<p><strong>It was usually fast.</strong> CrowdHealth's August results show 7.72 days on average from a complete bill to money in the account. Members said one week, under two weeks, one to four weeks.</p>
-<p><strong>A real person answered.</strong> Of everything members praised, this came up most. A named advocate who texts back. In the scariest stories, somebody said some version of "take care of your family first, the bills can wait."</p>
-<h2 id="what-went-wrong-over-and-over">What went wrong, over and over?</h2>
-<p><strong>Old problems.</strong> A $10,000 bill denied over a symptom from before the member joined. This rule catches people, and it reaches further than most expect. Here are <a href="https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/">the CrowdHealth pre-existing condition rules</a>.</p>
-<p><strong>Stubborn hospitals.</strong> Bills that took six months or a year and went to collections along the way.</p>
-<p><strong>Fair price gaps.</strong> A member offered $8,000 toward a surgery quoted at $12,000 to $15,000, and pointed to a doctor five hours away.</p>
-<p><strong>Routine care.</strong> <a href="https://www.normaltownusa.com/p/six-routine-visits-one-covered/">Six routine visits, one shared</a>.</p>
-<p><strong>Paperwork.</strong> Two separate members called it <a href="https://www.normaltownusa.com/p/the-paperwork-is-real/">a part-time job</a>.</p>
-<p><strong>Surprises.</strong> A newborn's two-week wait. Requests approved by default. An intro price that's per person.</p>
-<h2 id="what-do-the-numbers-say">What do the numbers say?</h2>
-<p>On Trustpilot, as of late September, CrowdHealth has a 4.9 out of 5 from 1,190 reviews. About 94% are five stars. Digging for the bad ones turned up 7 one-star, 5 two-star, and 11 three-star reviews. About a quarter of this month's posts came out of those.</p>
-<p>CrowdHealth says 99.9% of eligible bills have been funded to date. They also say 3% to 5% of submitted bills are ruled not eligible each month. Both numbers matter. The second one is where the unhappy stories live.</p>
-<p>Keep in mind that most of those reviews were invited by the company, and many of the blogs I read earn a referral bonus. So do I.</p>
-<h2 id="so-who-is-this-for">So who is this for?</h2>
-<p>Picture a spare tire. It's great when you get a flat. It's no help at all if what you need is an oil change every month, or if the engine was already knocking when you bought the car.</p>
-<p>After a month of stories, here's who I think CrowdHealth fits:</p>
-<ul><li>You're generally healthy, and so is everyone you'd sign up.</li><li>You can keep $500 handy, and a cushion on top.</li><li>You're fine paying for routine care yourself.</li><li>You'll ask for prices and keep your receipts.</li><li>You can live with a strong track record in place of a legal guarantee.</li></ul>
-<p>And here's who should keep real insurance:</p>
-<ul><li>Anyone with an ongoing condition that needs costly care.</li><li>Anyone who takes an expensive medicine every month.</li><li>Anyone who'd lose sleep without a contract.</li><li>Anyone 65 or older, or who uses tobacco, because they can't join anyway.</li></ul>
-<h2 id="why-am-i-still-a-fan">Why am I still a fan?</h2>
-<p>Because of the dad in the parking lot.</p>
-<p>He had a newborn in the NICU and a bill for more than $240,000 on the way. He called and asked if he was in trouble. He wasn't.</p>
-<p>I've been through the bad reviews now. I know where it's thin. I know I'm trusting a handshake. And for my healthy family of four, I'll take that handshake.</p>
-<p>That's what being a fanboy means to me. Not that it's perfect. That I looked hard at it and I'm still in.</p>
-<h2 id="the-takeaway">The takeaway</h2>
-<p>CrowdHealth is very good at one job: turning a big, sudden medical bill into $500 and a week or two of waiting. It isn't built for old conditions, routine care, or people who need a guarantee. If you're in the first group, I think it's worth a real look, and you can <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">join with my code NORMAL<span class="sr-only"> (opens in a new tab)</span></a> when you're ready. If you're in the second, I'd tell you to pass, and I'd mean it.</p>
-<p>Thanks for reading along all month.</p>
-<h2 id="questions-i-get-about-this">Questions I get about this</h2>
-<h3 id="after-all-these-stories-is-crowdhealth-worth-it">After all these stories, is CrowdHealth worth it?</h3>
-<p>For a generally healthy household that can handle $500 per event and some paperwork, the member stories are strongly positive. For someone with an ongoing condition or a need for a legal guarantee, it isn't the right tool. Run your own answers through <a href="https://www.normaltownusa.com/p/should-you-switch-a-5-question-guide/">my five-question guide</a>.</p>
-<h3 id="what-s-the-most-common-complaint-about-crowdhealth">What's the most common complaint about CrowdHealth?</h3>
-<p>Slow or unclear handling of hospital bills, followed by the paperwork load and the pre-existing condition rule. Outright unfunded eligible bills were rare in what I read. Surprises about the rules were far more common than unpaid bills.</p>
-<h3 id="what-s-the-first-step-if-i-m-interested">What's the first step if I'm interested?</h3>
-<p>Read the member guide, list your household's health history for the past five years, and price your routine care in cash. Then compare a good year and a bad year, the way I do in <a href="https://www.normaltownusa.com/p/the-all-in-yearly-cost-side-by-side/">the all-in yearly cost, side by side</a>.</p>
-<hr class="rule">
-<p>If you've read this far and it sounds like your family, use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/how-it-works?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">see how CrowdHealth works<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
-<p><em>About the numbers: the Trustpilot rating and review counts are as shown on September 30, 2026. Funding figures come from CrowdHealth's published monthly results. The stories come from public member reviews, members' own blogs, news articles, and material CrowdHealth published. I retold everything in my own words and left out names on purpose.</em></p>
 <p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
     </item>
 </channel></rss>
