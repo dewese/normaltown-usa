@@ -5,8 +5,107 @@
     <atom:link href="https://www.normaltownusa.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 -0400</lastBuildDate>
     <item>
+      <title>Lost Your ACA Subsidy? CrowdHealth vs Obamacare, by the Numbers</title>
+      <link>https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/</link>
+      <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 -0400</pubDate>
+      <dc:creator>David Dewese</dc:creator>
+      <category>Health</category>
+      <description>ACA enhanced subsidies ended, so the 400% cliff ($132,000 for four) is back for 2027. CrowdHealth&#x27;s monthly max vs a marketplace quote, and who should stay.</description>
+      <content:encoded><![CDATA[<p><strong>In short:</strong> If your ACA subsidy shrank or disappeared for 2027, you're not imagining it. The extra subsidies Congress added in 2021 ended after 2025, so households earning more than 400% of the poverty line (about $132,000 for a family of four) get no help at all again. CrowdHealth isn't insurance, but for a healthy family under 55 it has a hard monthly ceiling: $65 per member plus at most $420 a month in crowdfunding for a family of four or more. Compare that number to your new marketplace quote before December 15.</p><p>A lot of families opened their 2027 renewal notice this fall and felt their stomach drop. Same plan, same family, and the monthly price went way up.</p>
+<p>If that's you, here's what changed, what CrowdHealth costs instead, and who should stay on Obamacare anyway. My family of four has been on CrowdHealth since 2022, so I've run this math for my own house.</p>
+<h2 id="why-your-aca-subsidy-went-away">Why your ACA subsidy went away</h2>
+<p>From 2021 through 2025, Congress gave marketplace shoppers extra help. Two things mattered most:</p>
+<ul><li><strong>Nobody paid more than about 8.5% of income</strong> for the benchmark silver plan, no matter how much they earned.</li><li><strong>There was no income cliff.</strong> Even a family over 400% of the poverty line could get some help.</li></ul>
+<p>That extra help ran out at the end of 2025. The House passed an extension in January 2026, but as of late November it hasn't become law. So for 2027:</p>
+<ul><li><strong>The cliff is back.</strong> Premium tax credits stop at 400% of the federal poverty line. For 2027 coverage, that's measured with the 2026 guidelines: <strong>$132,000 for a family of four</strong> ($33,000 × 4).</li><li><strong>Under the cliff, you still get help, just less of it.</strong></li><li><strong>Paying it back got riskier.</strong> If your income comes in higher than you guessed, you can owe back extra subsidy at tax time, and the old caps on that repayment are gone starting with 2026 coverage.</li></ul>
+<p>One dollar over the line and the whole subsidy disappears. That's the cliff. It's like a sale that ends at 11:59, and your income showed up at midnight.</p>
+<h2 id="what-obamacare-costs-without-the-subsidy">What Obamacare costs without the subsidy</h2>
+<p>There's no single number, because it depends on your state, ages, and county. Go to HealthCare.gov (or your state's exchange), enter your real household, and write down two things for the cheapest bronze and the benchmark silver: <strong>the monthly premium</strong> and <strong>the family deductible</strong>.</p>
+<p>For a sense of scale: one self-employed member who published his own math this November priced a family of three in Austin at about $1,124 a month for the cheapest bronze plan in 2026, and about $1,624 for the benchmark silver. The silver family deductible ran $8,500 to $11,800 a year. That's before insurance pays much of anything.</p>
+<p>If you're over the cliff, numbers like that are what you're comparing against.</p>
+<h2 id="what-crowdhealth-costs-instead">What CrowdHealth costs instead</h2>
+<p>CrowdHealth's pricing has three pieces, and two of them have hard ceilings. I walk through all of it in <a href="https://www.normaltownusa.com/p/crowdhealth-cost/">how much CrowdHealth costs</a>, but here's the short version for 2027:</p>
+<div class="table-wrap"><table><thead><tr><th>Piece</th><th>What you pay</th></tr></thead><tbody><tr><td>Advocacy fee</td><td>$65 a month per member</td></tr><tr><td>Monthly crowdfunding</td><td>Up to $140 per member under 55, up to $280 per member 55 to 64, up to <strong>$420 total</strong> for a family of four or more</td></tr><tr><td>Your share of a health event</td><td>First $500 of each illness or injury ($3,000 for a pregnancy)</td></tr></tbody></table></div>
+<p>So for a family of four, both parents under 55:</p>
+<ul><li><strong>Fee:</strong> $65 × 4 = $260</li><li><strong>Crowdfunding, worst month:</strong> $420</li><li><strong>Most you'd pay in a month before any health event:</strong> <strong>$680</strong></li></ul>
+<p>Most months the crowdfunding request comes in under the max. And there's no deductible to climb before help starts. After your first $500 on an event, eligible bills go to the crowd. I explain why that $500 feels so different from a deductible in <a href="https://www.normaltownusa.com/p/the-500-you-pay-vs-the-deductible-you-dont/">the $500 you pay vs. the deductible you don't</a>.</p>
+<h2 id="side-by-side-for-a-family-of-four">Side by side for a family of four</h2>
+<div class="table-wrap"><table><thead><tr><th></th><th>ACA, over the cliff</th><th>CrowdHealth</th></tr></thead><tbody><tr><td>Monthly cost</td><td>Your quote (often $1,100+ for bronze)</td><td>$680 max, both parents under 55</td></tr><tr><td>Before help starts</td><td>Thousands in deductible</td><td>$500 per health event</td></tr><tr><td>Is it insurance?</td><td>Yes</td><td>No. Bills are funded by members, not guaranteed</td></tr><tr><td>Pre-existing conditions</td><td>Covered from day one</td><td>Not eligible years 1–2, then up to $25,000 a year</td></tr><tr><td>Satisfies state mandates (CA, DC, MA, NJ, RI, VT)</td><td>Yes</td><td>No</td></tr><tr><td>Enrollment</td><td>Nov 1 – Jan 15, or a life event</td><td>Join or cancel any month</td></tr></tbody></table></div>
+<p>That fourth row is the one to sit with. Insurance is a contract. CrowdHealth is a community that has funded 99.9% of eligible bills, which is a great record and still not a promise.</p>
+<p>If your family is healthy and the ACA quote made you wince, the math above is why I made the switch. You can see the details with <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my code NORMAL<span class="sr-only"> (opens in a new tab)</span></a>: your first 3 months are $99 a month per member.</p>
+<h2 id="who-should-stay-on-obamacare">Who should stay on Obamacare</h2>
+<p>I'm a fan, and I still tell some people to keep the ACA:</p>
+<ul><li><strong>You're under the cliff and still get a big subsidy.</strong> If your silver plan costs $50 a month after credits, keep it.</li><li><strong>Someone has an ongoing condition</strong> like diabetes, cancer treatment, or a condition that needs regular specialist care. CrowdHealth won't fund care for that condition for two years. Read <a href="https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/">CrowdHealth and pre-existing conditions</a> first.</li><li><strong>You live in a state with a coverage mandate.</strong> California, DC, Massachusetts, New Jersey, Rhode Island and Vermont require coverage (most of them with a tax penalty), and CrowdHealth doesn't count.</li><li><strong>Someone uses tobacco, or is over CrowdHealth's weight limits, or is 65 or older.</strong> They can't join.</li><li><strong>You're pregnant or planning to be within about 10 months.</strong> Maternity needs 300 days of membership before the due date.</li></ul>
+<p>Being honest about this is the whole point. I wrote a full list in <a href="https://www.normaltownusa.com/p/who-health-sharing-is-wrong-for/">who health sharing is wrong for</a>.</p>
+<h2 id="what-to-do-before-december-15">What to do before December 15</h2>
+<ol><li><strong>Price your real household</strong> on HealthCare.gov. Write down premium and deductible.</li><li><strong>Estimate your 2027 income honestly.</strong> If you're near $132,000 (family of four), small changes like a retirement contribution can move you under the cliff. A tax pro can help here.</li><li><strong>Run the CrowdHealth math</strong> above for your ages.</li><li><strong>Check the deal-breakers:</strong> mandate state, tobacco, weight, age, pregnancy, ongoing conditions.</li><li><strong>Pick by December 15</strong> if you want insurance to start January 1. Open enrollment ends January 15 on HealthCare.gov. CrowdHealth has no enrollment window, so you can start any month.</li></ol>
+<h2 id="questions-i-get-about-this">Questions I get about this</h2>
+<h3 id="did-the-aca-enhanced-subsidies-get-extended-for-2027">Did the ACA enhanced subsidies get extended for 2027?</h3>
+<p>Not as of late November 2026. The House passed a three-year extension in January 2026, but it hasn't become law, so 2027 marketplace prices assume the original subsidy rules with the 400% cliff.</p>
+<h3 id="what-is-the-400-subsidy-cliff-for-a-family-of-four-in-2027">What is the 400% subsidy cliff for a family of four in 2027?</h3>
+<p>$132,000 of household income, based on the 2026 poverty guideline of $33,000 for four people. Earn more than that and you get no premium tax credit for 2027.</p>
+<h3 id="is-crowdhealth-cheaper-than-obamacare">Is CrowdHealth cheaper than Obamacare?</h3>
+<p>For a healthy family over the cliff, usually by a lot. For a family that still gets a large subsidy, often not. Compare your actual quote to CrowdHealth's $65 fee plus crowdfunding max.</p>
+<h3 id="can-i-get-crowdhealth-and-an-aca-plan-at-the-same-time">Can I get CrowdHealth and an ACA plan at the same time?</h3>
+<p>Yes, nothing stops you, but you'd be paying for both, and CrowdHealth expects you to use the insurance first. Most people pick one.</p>
+<h3 id="does-crowdhealth-count-as-health-insurance-for-the-aca">Does CrowdHealth count as health insurance for the ACA?</h3>
+<p>No. It isn't insurance and doesn't satisfy any federal or state coverage mandate. There's no federal penalty anymore, but California, DC, Massachusetts, New Jersey, Rhode Island and Vermont have their own coverage requirements.</p>
+<hr class="rule">
+<p>Ready to compare with your own quote? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">see what CrowdHealth costs for your family<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
+<p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
+    </item><item>
+      <title>Is Dental Eligible on CrowdHealth?</title>
+      <link>https://www.normaltownusa.com/p/crowdhealth-dental/</link>
+      <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-dental/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 -0400</pubDate>
+      <dc:creator>David Dewese</dc:creator>
+      <category>Health</category>
+      <description>Is dental eligible on CrowdHealth? One exam and cleaning a year, up to $300, as your wellness event. Crowns, root canals, implants, and wisdom teeth aren&#x27;t.</description>
+      <content:encoded><![CDATA[<p><strong>In short:</strong> Mostly no. On CrowdHealth, the only dental care the crowd funds is one dental exam with cleaning and X-rays, used as your yearly wellness event, up to $300, with no $500 member commitment first. Everything else from a dentist is not eligible: fillings, crowns, root canals, implants, bridges, dentures, wisdom teeth removal, and oral surgery. Plan to pay cash for dental work or add a cheap standalone dental plan.</p><p>If you typed "does CrowdHealth cover dental" into Google, here's the straight answer: one cleaning a year, and that's it. CrowdHealth is built for big medical surprises, and the member guide leaves dental work out on purpose.</p>
+<p>My family of four has been on CrowdHealth since 2022, so this is a real question in our house too. Here's exactly what's eligible, what isn't, and what we do about the rest.</p>
+<h2 id="what-dental-care-is-eligible-on-crowdhealth">What dental care is eligible on CrowdHealth?</h2>
+<p>One thing: a <strong>dental exam, including cleaning and X-rays, as your annual wellness event.</strong></p>
+<p>Each member gets one wellness event a year. The crowd funds up to $300 of it, and you don't pay the $500 member commitment first. You pick how to use it. A dental exam and cleaning is one option. So are a physical, a kid's well visit, a women's health exam, or an eye exam.</p>
+<p>That's the catch. It's one wellness event per person, so if you use it at the dentist, you don't also get your physical funded that year. Anything past $300 is yours.</p>
+<p>Starting in 2027 that gets more flexible. You can submit several preventive visits in a year, up to the same $300 combined. So a cleaning and a physical could both count, as long as the total stays under $300. I went through a real family's year of routine care in <a href="https://www.normaltownusa.com/p/six-routine-visits-one-covered/">six routine visits, one shared</a>.</p>
+<h2 id="what-dental-care-isn-t-eligible">What dental care isn't eligible?</h2>
+<p>Pretty much everything else. CrowdHealth's member guide lists dental care as not eligible, outside that one wellness event. It names these specifically:</p>
+<ul><li>Fillings and any other care from a dentist, hygienist, or dental assistant</li><li>Wisdom teeth removal</li><li>Dental implants, bridges, crowns, and dentures</li><li>Root canals</li><li>Palate expanders and jaw devices</li><li>Oral surgery</li></ul>
+<p>There's no separate dental add-on to buy, either. If a dentist is doing the work, plan on paying for it yourself.</p>
+<p>This sits on the same list as routine vision and cosmetic work. I explain why those gaps exist in <a href="https://www.normaltownusa.com/p/what-crowdhealth-doesnt-cover/">what's not eligible on CrowdHealth</a>.</p>
+<h2 id="why-doesn-t-the-crowd-fund-dental">Why doesn't the crowd fund dental?</h2>
+<p>Because dental is mostly predictable, and the crowd is for the unpredictable.</p>
+<p>Everybody needs cleanings. Most people need a filling now and then. If the crowd paid for all of it, every member's monthly ask would climb to pay for routine work everyone already knows is coming. That's how regular insurance gets expensive.</p>
+<p>CrowdHealth keeps the monthly number low by funding the big, rare, expensive stuff: the broken leg, the surgery, the cancer. Dental costs are usually small enough to budget for. That's the trade.</p>
+<h2 id="what-about-a-dental-emergency">What about a dental emergency?</h2>
+<p>This is the part to think through before it happens.</p>
+<p>The guide doesn't carve out an exception for a dental injury. If your kid falls off a bike and chips a tooth, plan on the dentist's bill being yours. If there's also an ER visit for a cut or a concussion, that medical side is handled like any other health event: you pay the first $500 and the crowd can fund the rest.</p>
+<p>When something happens, ask your Care Advocate which bills are eligible before you assume either way. They guide you. They don't make the calls or payments for you.</p>
+<h2 id="what-my-family-does-for-dental">What my family does for dental</h2>
+<p>We treat the dentist like a monthly bill we plan for, not something the crowd handles.</p>
+<ul><li><strong>Use the wellness event for a cleaning</strong> if nobody needs it for a physical that year.</li><li><strong>Ask for the cash price.</strong> Many dentists have a self-pay price or an in-house membership for cash patients, and it's often reasonable. Here's <a href="https://www.normaltownusa.com/p/the-cash-price-secret/">how to ask for a cash price</a>.</li><li><strong>Consider a dental savings plan or a standalone dental plan</strong> if your family needs a lot of work. Some families do. Most don't need much.</li><li><strong>Keep the money set aside.</strong> A few hundred dollars a year for cleanings and the occasional filling is easier to budget than a surprise.</li></ul>
+<p>I wrote the whole playbook in <a href="https://www.normaltownusa.com/p/dental-and-vision-without-insurance/">dental and vision without insurance</a>.</p>
+<h2 id="is-crowdhealth-still-worth-it-without-dental">Is CrowdHealth still worth it without dental?</h2>
+<p>For us, yes. What we pay CrowdHealth each month is still far less than our old insurance premium. We pay cash for dental and we come out ahead. I lay out the full monthly math, with the hard caps, in <a href="https://www.normaltownusa.com/p/crowdhealth-cost/">how much CrowdHealth costs</a>.</p>
+<p>If someone in your house needs braces, implants, or major dental work this year, budget for it separately, because the crowd won't fund it. If dental is just cleanings and the occasional filling, it's a small line item. If that trade works for you, you can <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">join with my code NORMAL<span class="sr-only"> (opens in a new tab)</span></a> and get your first 3 months at $99 a month per member.</p>
+<h2 id="questions-i-get-about-this">Questions I get about this</h2>
+<h3 id="does-crowdhealth-pay-for-dental-cleanings">Does CrowdHealth pay for dental cleanings?</h3>
+<p>Yes, once a year, if you use your annual wellness event on a dental exam with cleaning and X-rays. The crowd funds up to $300 and you skip the $500 member commitment. Starting in 2027 you can combine several preventive visits under that same $300.</p>
+<h3 id="is-wisdom-teeth-removal-eligible-on-crowdhealth">Is wisdom teeth removal eligible on CrowdHealth?</h3>
+<p>No. CrowdHealth's member guide lists wisdom teeth removal by name as not eligible, along with oral surgery, implants, crowns, bridges, dentures, and root canals.</p>
+<h3 id="are-braces-eligible-on-crowdhealth">Are braces eligible on CrowdHealth?</h3>
+<p>No. Orthodontic work is care from a dentist, and the guide also lists palate expanders as not eligible. Budget for braces separately or look at a standalone dental plan that helps with orthodontics.</p>
+<h3 id="does-crowdhealth-offer-a-dental-add-on">Does CrowdHealth offer a dental add-on?</h3>
+<p>Not that I know of. The membership doesn't have a dental option. Families who want help with dental costs usually buy a separate dental plan or a dental savings plan.</p>
+<h3 id="is-vision-eligible-on-crowdhealth">Is vision eligible on CrowdHealth?</h3>
+<p>Same rule as dental. One eye exam can be your annual wellness event, up to $300. Glasses, contacts, and other routine eye care aren't eligible.</p>
+<hr class="rule">
+<p>Want to read the rules yourself first? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">see CrowdHealth's member guide<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
+<p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
+    </item><item>
       <title>What Happens to Your Bitcoin If Something Happens to You</title>
       <link>https://www.normaltownusa.com/p/bitcoin-inheritance-beneficiary-plan/</link>
       <guid isPermaLink="true">https://www.normaltownusa.com/p/bitcoin-inheritance-beneficiary-plan/</guid>
@@ -1143,82 +1242,5 @@
 <hr class="rule">
 <p>Want to buy your first few sats? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
 <p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
-    </item><item>
-      <title>A Month of Bitcoin Homework (and the Free School I&#x27;m Using)</title>
-      <link>https://www.normaltownusa.com/p/a-month-of-bitcoin-homework/</link>
-      <guid isPermaLink="true">https://www.normaltownusa.com/p/a-month-of-bitcoin-homework/</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 -0400</pubDate>
-      <dc:creator>David Dewese</dc:creator>
-      <category>Bitcoin</category>
-      <description>November is bitcoin month: one plain-English idea four days a week, each paired with a free River Learn lesson. No hype, no account needed to follow along.</description>
-      <content:encoded><![CDATA[<p><strong>In short:</strong> November is bitcoin month here. Four days a week I'll take one bitcoin idea, explain it in plain English, and point you to a free lesson from River Learn, the online school run by River, the company I buy my bitcoin through. You don't need to buy anything to follow along. You just need about ten minutes a day and a willingness to learn it one piece at a time.</p><p>This month I'm doing something a little different. Every Monday, Tuesday, Thursday and Friday in November, I'll tackle one bitcoin question. Sundays, Wednesdays and Saturdays stay with CrowdHealth, because my family's been on it since 2022 and there's plenty of year-end stuff to cover.</p>
-<p>The bitcoin posts will each do one thing. One idea, one plain explanation, one free lesson for further reading. That's it.</p>
-<h2 id="why-homework-and-not-hype">Why homework, and not hype</h2>
-<p>Most bitcoin content falls into two camps. One camp says it's going to the moon. The other says it's a scam. Neither one helps a busy parent decide anything.</p>
-<p>What helps is understanding how the thing actually works. What a "sat" is. Why the dollar buys less than it used to. What a seed phrase is and why you never type it into a website. Once you understand the pieces, you can make your own call, and that call might be "not for me." That's a fine answer.</p>
-<p>I buy bitcoin every week with an automatic recurring buy on River, and River sends it to my own hardware wallet once it hits an amount I picked. I'll explain both of those this month. But the point isn't to copy me. The point is to understand it well enough to decide for yourself.</p>
-<h2 id="the-free-school-i-m-using">The free school I'm using</h2>
-<p>River runs a free library of lessons called <a href="https://river.com/learn/" target="_blank" rel="noopener nofollow sponsored">River Learn<span class="sr-only"> (opens in a new tab)</span></a>. You can read every lesson without an account. It's split into sections: Bitcoin Basics, Markets and Price, How to Store Bitcoin, Taxes and Estate Planning, Mining, and Technology.</p>
-<p>Two pages are good places to start:</p>
-<ul><li><strong>Bitcoin in 10 Minutes.</strong> A quick overview of what bitcoin is and why people care about it.</li><li><strong>The glossary.</strong> A dictionary of bitcoin words. When you hit a term like "cold storage" or "Lightning," look it up there.</li></ul>
-<p>Each post this month links to one River Learn lesson in its Sources box. Read mine first for the plain version. Read theirs if you want to go deeper.</p>
-<h2 id="think-of-it-like-learning-a-song">Think of it like learning a song</h2>
-<p>Nobody learns a whole song in one sitting. You learn the first chord. Then the second. Then how to switch between them without stopping. A week later your fingers just know it.</p>
-<p>Bitcoin works the same way. It looks like a wall of strange words from the outside. Take it one chord at a time, though, and it stops being scary. By the end of November you'll know more than most people who own it.</p>
-<h2 id="what-s-coming-this-month">What's coming this month</h2>
-<p>Here's a taste of the bitcoin side of the calendar:</p>
-<ul><li><a href="https://www.normaltownusa.com/p/sats-you-dont-need-a-whole-bitcoin/">You don't need a whole bitcoin</a>, the tiny units called sats.</li><li><a href="https://www.normaltownusa.com/p/zero-fee-recurring-bitcoin-buys/">Zero-fee recurring buys</a>, or how I buy on autopilot.</li><li><a href="https://www.normaltownusa.com/p/what-happened-in-1971/">What happened in 1971</a>, and why your grocery bill remembers.</li><li><a href="https://www.normaltownusa.com/p/proof-of-reserves-explained/">How to check that River really holds the bitcoin</a>.</li><li><a href="https://www.normaltownusa.com/p/what-is-a-seed-phrase/">Your seed phrase</a>, the master key to your own wallet.</li></ul>
-<p>Links light up as each post goes live.</p>
-<h2 id="the-honest-part">The honest part</h2>
-<p>River Learn is free and well made. It's also run by a company that sells bitcoin, so it's upbeat about bitcoin. Some of the lessons read like a pitch. I'll keep pointing you to them because the explanations are good, but I'll keep telling you the other half too.</p>
-<p>Here's that other half. Bitcoin's price swings hard. It has fallen a lot before and stayed down for years. Nobody can promise you a return, and I won't try. If you ever buy any, only use money you can leave alone for a long time. If you're new, start with <a href="https://www.normaltownusa.com/p/is-bitcoin-saving-or-gambling/">saving versus gambling</a> and <a href="https://www.normaltownusa.com/p/how-much-is-too-much-sizing-a-small-bet/">how much is too much</a>.</p>
-<h2 id="questions-i-get-about-this">Questions I get about this</h2>
-<h3 id="do-i-need-to-buy-bitcoin-to-follow-along">Do I need to buy bitcoin to follow along?</h3>
-<p>No. You can read every post and every River Learn lesson without an account and without spending a dime. Learning first is the smart order anyway.</p>
-<h3 id="is-river-learn-really-free">Is River Learn really free?</h3>
-<p>Yes. The lessons are public pages on River's website. River hopes you'll become a customer, of course, and that's why it's upbeat. But you don't pay anything or sign up to read them.</p>
-<h3 id="where-should-a-total-beginner-start">Where should a total beginner start?</h3>
-<p>Read River's Bitcoin in 10 Minutes, keep the glossary open in another tab, and then read <a href="https://www.normaltownusa.com/p/what-is-a-bitcoin-wallet/">what a bitcoin wallet actually is</a>. That gives you the big picture and the words to go with it.</p>
-<hr class="rule">
-<p>Want to learn by doing, once you're ready? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
-<p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
-    </item><item>
-      <title>Open Enrollment Starts Today. Read This Before You Auto-Renew</title>
-      <link>https://www.normaltownusa.com/p/open-enrollment-before-you-auto-renew/</link>
-      <guid isPermaLink="true">https://www.normaltownusa.com/p/open-enrollment-before-you-auto-renew/</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 -0400</pubDate>
-      <dc:creator>David Dewese</dc:creator>
-      <category>Health</category>
-      <description>Open enrollment runs Nov 1 to Jan 15 (Dec 15 for a Jan 1 start). How to check your renewal, how CrowdHealth compares, and who should keep insurance.</description>
-      <content:encoded><![CDATA[<p><strong>In short:</strong> Open enrollment on HealthCare.gov runs from November 1 to January 15. Pick a plan by December 15 if you want it to start January 1. Before you let last year's plan roll over, look at the new price and ask whether you even need the same thing. For some families, healthcare crowdfunding like CrowdHealth is a fit. For others, keeping insurance is the right call, and I'll tell you who.</p><p>Today the door opens. On HealthCare.gov, open enrollment starts November 1 and ends January 15. If you want a plan that starts January 1, you need to pick it by December 15. If your state runs its own exchange, the dates can be different, so check your state's site.</p>
-<p>Here's my one ask: don't just let it auto-renew without looking.</p>
-<h2 id="why-auto-renew-is-the-easy-mistake">Why auto-renew is the easy mistake</h2>
-<p>Auto-renew is like a gym membership you forgot you had. It keeps charging, and you never stop to ask if you still go.</p>
-<p>Plans change from year to year. The monthly bill for insurance can change. Your help paying for it can change. The doctors in the network can change. The deductible can change. Rolling over means you agree to all of that without reading it.</p>
-<p>So pull up next year's numbers. Write down three things for your family:</p>
-<ol><li>The monthly bill for insurance, after any help you get.</li><li>The deductible, which is what you pay before the plan starts helping.</li><li>The out-of-pocket maximum, which is the most you'd pay in a bad year.</li></ol>
-<p>Add the monthly bill times 12 to the deductible. That's roughly what a year with one real health event costs you. Now you have something to compare.</p>
-<h2 id="what-i-compare-it-to">What I compare it to</h2>
-<p>I canceled my family's expensive insurance plan, and the four of us have been CrowdHealth members since 2022. No regrets. It's not insurance. It's healthcare crowdfunding: members chip in each month to help fund each other's big bills, and you pay the first $500 of each health event yourself.</p>
-<p>The monthly side has three numbers you can see before you join:</p>
-<ul><li>A flat $60 per member per month (it goes to $65 starting January 1, 2027).</li><li>A monthly crowd ask that moves around but has a hard cap: $140 per person under 55, $280 from 55 to 64, $420 per family for a family of four or more. Today the most a single member under 55 can pay in a month is $200, fee included.</li><li>CrowdHealth's own average for October 2026 was $165 a month for a single member under 55 and $555 for a family of four, before a 1% to 3% card or bank fee.</li></ul>
-<p>I walk through the full math in <a href="https://www.normaltownusa.com/p/crowdhealth-cost/">how much CrowdHealth costs</a> and compare it head to head in <a href="https://www.normaltownusa.com/p/health-sharing-vs-insurance-honest-trade-offs/">health sharing vs. insurance</a>. If those numbers beat your renewal, you can <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">join with my code NORMAL<span class="sr-only"> (opens in a new tab)</span></a> and get your first 3 months at $99 a month per member.</p>
-<h2 id="who-should-keep-insurance">Who should keep insurance</h2>
-<p>This is the honest part, and it matters more today than any other day of the year. Here's who I'd tell to stay put:</p>
-<ul><li><strong>Anyone with an ongoing condition that needs regular, costly care.</strong> Conditions you had before joining generally aren't eligible for crowdfunding.</li><li><strong>Anyone who wants a legal guarantee.</strong> CrowdHealth says it has funded 99.9% of eligible bills to date, but it can't promise to fund any one of them.</li><li><strong>Anyone already pregnant.</strong> For maternity, the due date has to be at least 300 days after your membership starts.</li><li><strong>People in California, DC, Massachusetts, New Jersey, Rhode Island, or Vermont</strong> who need to meet their state's health insurance requirement. CrowdHealth doesn't count as insurance under those rules, so you may owe a state penalty. Check your state's guidance or ask a tax adviser.</li><li><strong>People whose help on the exchange makes a plan very cheap.</strong> If your monthly bill is close to zero, the math may simply favor insurance.</li><li><strong>Daily tobacco users and people over CrowdHealth's weight limits,</strong> who aren't eligible to join.</li></ul>
-<p>If any of those is you, <a href="https://www.normaltownusa.com/p/who-health-sharing-is-wrong-for/">who health sharing is wrong for</a> goes deeper. There's no shame in it. Right tool, right job.</p>
-<h2 id="the-one-way-door">The one-way door</h2>
-<p>Here's the part people miss. If you drop insurance and later change your mind, you usually can't just sign back up in March. Outside open enrollment, you can only sign up through the exchange if you qualify for a Special Enrollment Period. That takes a life event, like moving, losing other coverage, getting married, or having a baby.</p>
-<p>So treat this as a once-a-year decision. Make it on purpose. If you do switch, line up your CrowdHealth start date so you don't leave a gap, and read <a href="https://www.normaltownusa.com/p/what-to-ask-before-you-switch/">what to ask before you switch</a> first.</p>
-<h2 id="questions-i-get-about-this">Questions I get about this</h2>
-<h3 id="when-does-open-enrollment-end">When does open enrollment end?</h3>
-<p>On HealthCare.gov it runs November 1 to January 15. Choose by December 15 for coverage that starts January 1. A plan picked between December 16 and January 15 starts February 1. State exchanges can set their own dates.</p>
-<h3 id="can-i-have-insurance-and-crowdhealth-at-the-same-time">Can I have insurance and CrowdHealth at the same time?</h3>
-<p>Yes, nothing stops you. Some people keep insurance for one family member with a known condition and put the others on CrowdHealth. Just do the math on paying for both.</p>
-<h3 id="does-crowdhealth-have-open-enrollment">Does CrowdHealth have open enrollment?</h3>
-<p>No. You can join any month. That's handy, but it doesn't change the insurance side: getting back onto an exchange plan still usually waits for open enrollment.</p>
-<hr class="rule">
-<p>Want to price it for your own household before you renew? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/pricing?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">run CrowdHealth's pricing calculator<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
-<p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
     </item>
 </channel></rss>
