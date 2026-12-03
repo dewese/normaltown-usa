@@ -5,8 +5,51 @@
     <atom:link href="https://www.normaltownusa.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 -0400</lastBuildDate>
     <item>
+      <title>Bitcoin ETF vs Owning Bitcoin: Which One Should a Normal Person Buy?</title>
+      <link>https://www.normaltownusa.com/p/bitcoin-etf-vs-owning-bitcoin/</link>
+      <guid isPermaLink="true">https://www.normaltownusa.com/p/bitcoin-etf-vs-owning-bitcoin/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 -0400</pubDate>
+      <dc:creator>David Dewese</dc:creator>
+      <category>Bitcoin</category>
+      <description>A bitcoin ETF gives you the price inside a brokerage or IRA for a yearly fee. Owning bitcoin gives you the real thing. Fees, trade-offs, and how to choose.</description>
+      <content:encoded><![CDATA[<p><strong>In short:</strong> A bitcoin ETF lets you own the price of bitcoin inside a regular brokerage or retirement account, for a yearly fee of about 0.14% to 0.25% at most funds (one older fund still charges 1.50%). Owning bitcoin directly means you hold the real thing, can move it to your own wallet, and pay no yearly fee. If you only want bitcoin inside an IRA or 401(k), an ETF is the easy route. If you want to save in bitcoin itself, buy the real thing.</p><p>"Why not just buy the bitcoin ETF in my brokerage account?" It's one of the most common questions I get, and it's a fair one. Both go up and down with the bitcoin price. They're just not the same thing.</p>
+<p>Here's the difference in plain English, and how I decide.</p>
+<h2 id="what-is-a-bitcoin-etf">What is a bitcoin ETF?</h2>
+<p>An ETF is a fund that trades like a stock. A <strong>spot bitcoin ETF</strong> buys and holds actual bitcoin, and you buy shares of the fund. When bitcoin goes up 10%, your shares go up about 10%, minus fees.</p>
+<p>It's like owning shares of a warehouse full of gold instead of a gold coin in your drawer. You get the price. Someone else holds the metal.</p>
+<p>The big ones launched in January 2024. As of October 2026, most charge a yearly expense ratio of about 0.14% to 0.25%. BlackRock's IBIT and Fidelity's FBTC are 0.25%. Grayscale's original GBTC is the outlier at 1.50%.</p>
+<h2 id="what-does-owning-bitcoin-directly-mean">What does owning bitcoin directly mean?</h2>
+<p>You buy bitcoin from a company like River, and it's yours, in an account with your name on it. Then you can leave it there, or move it to a wallet only you control. I do the second. River sends mine to my own hardware wallet automatically, which I explained in <a href="https://www.normaltownusa.com/p/bitcoin-auto-withdrawals/">Auto-Withdrawals</a>.</p>
+<p>The key idea: real bitcoin can leave the building. ETF shares can't. You can't send an ETF share to your kid's wallet, or take it out of the financial system.</p>
+<h2 id="bitcoin-etf-vs-owning-bitcoin-side-by-side">Bitcoin ETF vs owning bitcoin, side by side</h2>
+<div class="table-wrap"><table><thead><tr><th></th><th>Spot bitcoin ETF</th><th>Owning bitcoin</th></tr></thead><tbody><tr><td>What you own</td><td>Shares of a fund</td><td>Actual bitcoin</td></tr><tr><td>Yearly fee</td><td>About 0.14% to 1.50%</td><td>None for holding it</td></tr><tr><td>Buy inside an IRA or 401(k)</td><td>Often, yes</td><td>Usually not</td></tr><tr><td>Move it to your own wallet</td><td>No</td><td>Yes</td></tr><tr><td>Trading hours</td><td>Stock market hours</td><td>24/7</td></tr><tr><td>Send it to someone</td><td>No</td><td>Yes, anywhere, anytime</td></tr><tr><td>Who holds the keys</td><td>The fund's custodian</td><td>You (or River, until you move it)</td></tr><tr><td>Taxes</td><td>Like a stock</td><td>Like property; similar in practice</td></tr></tbody></table></div>
+<h2 id="what-a-0-25-fee-really-costs">What a 0.25% fee really costs</h2>
+<p>A quarter of a percent sounds like nothing. It's small, and it's forever.</p>
+<p>On $10,000 held for 20 years with no growth, 0.25% a year costs about $490. If it grows, the fee grows with it. At 1.50%, that same $10,000 loses about $2,600 to fees over 20 years.</p>
+<p>Owning bitcoin directly has costs too, but they happen once: a fee when you buy and a network fee if you move it. On River, recurring buys are free after the first week, which I covered in <a href="https://www.normaltownusa.com/p/zero-fee-recurring-bitcoin-buys/">Zero-Fee Recurring Buys</a>.</p>
+<h2 id="when-an-etf-makes-sense">When an ETF makes sense</h2>
+<p>I'm not anti-ETF. It's the right tool for some people:</p>
+<ul><li><strong>Your retirement account is where the money is.</strong> If most of your savings sit in a 401(k) or IRA, an ETF may be the only way to get bitcoin in there.</li><li><strong>You'd never set up an account or a wallet.</strong> A fund in your existing brokerage beats doing nothing.</li><li><strong>You want it to sit next to your index funds</strong>, rebalanced like everything else.</li></ul>
+<h2 id="why-i-own-the-real-thing">Why I own the real thing</h2>
+<p>I save in bitcoin because it's money nobody can print or freeze. An ETF gives me the price, but not that. If I can't hold it, move it, or hand it to my kids, it's not doing the job I hired it for.</p>
+<p>There's a phrase for this: <a href="https://www.normaltownusa.com/p/not-your-keys-what-it-means/">not your keys, not your coins</a>. An ETF is the most extreme version of "not your keys." That's fine for a retirement account. It's not what I want for my savings.</p>
+<h2 id="the-honest-part">The honest part</h2>
+<p>Either way, the price swings hard. Bitcoin has dropped more than 70% more than once and taken years to come back. An ETF doesn't make that smoother. Only put in money you can leave alone, and keep your emergency cash in cash. I wrote about how much is too much in <a href="https://www.normaltownusa.com/p/how-much-is-too-much-sizing-a-small-bet/">Sizing a Small Bet</a>.</p>
+<h2 id="questions-i-get-about-this">Questions I get about this</h2>
+<h3 id="is-a-bitcoin-etf-the-same-as-owning-bitcoin">Is a bitcoin ETF the same as owning bitcoin?</h3>
+<p>No. You own shares of a fund that holds bitcoin. You get the price movement, but you can't withdraw, send or spend the bitcoin.</p>
+<h3 id="which-bitcoin-etf-has-the-lowest-fee">Which bitcoin ETF has the lowest fee?</h3>
+<p>As of October 2026, Morgan Stanley's fund was listed at 0.14% and Grayscale's Bitcoin Mini Trust at 0.15%. IBIT and FBTC are 0.25%. Check the fund's own page before you buy, because fees change.</p>
+<h3 id="can-i-buy-real-bitcoin-in-an-ira">Can I buy real bitcoin in an IRA?</h3>
+<p>Some specialized IRA providers allow it, but most regular retirement accounts don't. That's the main reason ETFs exist.</p>
+<h3 id="is-a-bitcoin-etf-safer-than-holding-bitcoin-myself">Is a bitcoin ETF safer than holding bitcoin myself?</h3>
+<p>It removes the risk of you losing your seed phrase. It adds the risk of relying on a fund, a custodian and a brokerage. Neither one protects you from the price dropping.</p>
+<hr class="rule">
+<p>Want to own the real thing? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
+<p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
+    </item><item>
       <title>Lost Your ACA Subsidy? CrowdHealth vs Obamacare, by the Numbers</title>
       <link>https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/</link>
       <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/</guid>
@@ -1205,42 +1248,5 @@
 <hr class="rule">
 <p>Curious whether your household could qualify? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/longevity-discount-program?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">read CrowdHealth's Longevity Discount rules<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
 <p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
-    </item><item>
-      <title>You Don&#x27;t Need a Whole Bitcoin: Sats, Explained</title>
-      <link>https://www.normaltownusa.com/p/sats-you-dont-need-a-whole-bitcoin/</link>
-      <guid isPermaLink="true">https://www.normaltownusa.com/p/sats-you-dont-need-a-whole-bitcoin/</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 -0400</pubDate>
-      <dc:creator>David Dewese</dc:creator>
-      <category>Bitcoin</category>
-      <description>One bitcoin splits into 100 million satoshis, or sats. Here&#x27;s why you never need a whole coin, and how $10 buys real bitcoin. Plain English.</description>
-      <content:encoded><![CDATA[<p><strong>In short:</strong> One bitcoin splits into 100 million tiny pieces called satoshis, or "sats." You can buy $10 worth and own real bitcoin, just a small slice of one. The price of a whole coin sounds huge, but almost nobody buys a whole one, and you don't need to.</p><p>The most common thing I hear from friends is some version of "I can't afford a bitcoin." And that's true for most of us. It's also beside the point. You were never supposed to buy a whole one.</p>
-<h2 id="the-short-answer">The short answer</h2>
-<p>Every bitcoin can be split into 100,000,000 smaller units. Each unit is called a satoshi, or a "sat" for short. It's named after Satoshi Nakamoto, the made-up name used by whoever created bitcoin.</p>
-<p>So one sat is 0.00000001 bitcoin. That's a decimal point followed by seven zeros and a one. Tiny.</p>
-<p>When you buy $10 of bitcoin, you're buying a pile of sats. It's real bitcoin. It's just not a whole coin.</p>
-<h2 id="pennies-and-dollars">Pennies and dollars</h2>
-<p>You already do this with the dollar. Nobody says "I can't afford a dollar, so I'll skip the gumball machine." You put in a quarter. A quarter is part of a dollar, and nobody thinks it's fake money.</p>
-<p>Sats are the same idea, just sliced much thinner. A dollar breaks into 100 cents. A bitcoin breaks into 100 million sats.</p>
-<h2 id="why-the-whole-coin-price-throws-people-off">Why the whole-coin price throws people off</h2>
-<p>When the news says "bitcoin hits some big number," that's the price of one whole coin. It sounds like a price tag, like you need that much to get in the door.</p>
-<p>It's really just a rate. You can buy any slice of a coin, the same way you can spend a quarter without handing over a whole dollar.</p>
-<p>So the question isn't "can I afford one bitcoin?" It's "how many dollars do I want to set aside?" Ten dollars buys ten dollars of bitcoin, no matter what a whole coin costs that day.</p>
-<h2 id="why-some-people-count-in-sats">Why some people count in sats</h2>
-<p>Because a whole coin is expensive, the decimals get long and clumsy. Saying "I have 0.0002 bitcoin" is a mouthful. Saying "I have 20,000 sats" is easier to read and easier to compare.</p>
-<p>You'll see sats used for small amounts in a lot of bitcoin apps. River Learn's lesson points out that bitcoin's own code keeps track of everything in sats behind the scenes. "Bitcoin" is just the friendly name for 100 million of them.</p>
-<p>There will only ever be 21 million bitcoin. Multiply that by 100 million and you get 2.1 quadrillion sats. That's the whole supply, forever. If you want the longer version of why a fixed supply matters, I wrote about <a href="https://www.normaltownusa.com/p/what-scarce-means-for-your-money/">what scarce means for your money</a>.</p>
-<h2 id="the-honest-part">The honest part</h2>
-<p>Owning a small amount doesn't make it a small risk. The price of bitcoin swings hard. Your $10 of sats could be worth $6 next month, and bitcoin has spent years at a time well below an old high. Nobody can promise you a return.</p>
-<p>So the rule doesn't change just because the amount is small: only buy with money you can leave alone. Small is a great way to learn. I walked through <a href="https://www.normaltownusa.com/p/your-first-20-in-bitcoin/">buying your first $20</a> for exactly that reason.</p>
-<h2 id="questions-i-get-about-this">Questions I get about this</h2>
-<h3 id="how-many-sats-are-in-one-bitcoin">How many sats are in one bitcoin?</h3>
-<p>100 million. Written out, that's 100,000,000. One sat is 0.00000001 bitcoin, the smallest amount the system tracks.</p>
-<h3 id="can-i-really-buy-just-10-of-bitcoin">Can I really buy just $10 of bitcoin?</h3>
-<p>Yes. Most bitcoin apps let you buy small dollar amounts and they just give you the matching number of sats. On River, you can also set up a small automatic buy each week, which I'll cover in <a href="https://www.normaltownusa.com/p/zero-fee-recurring-bitcoin-buys/">zero-fee recurring buys</a>.</p>
-<h3 id="is-a-sat-worth-less-than-a-penny">Is a sat worth less than a penny?</h3>
-<p>Right now, yes. A sat's value is just the price of one bitcoin divided by 100 million, so it moves up and down with bitcoin's price.</p>
-<hr class="rule">
-<p>Want to buy your first few sats? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
-<p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
     </item>
 </channel></rss>
