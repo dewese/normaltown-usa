@@ -7,6 +7,134 @@ Author: David Dewese (https://www.normaltownusa.com/about/). Site: https://www.n
 
 ---
 
+# Is CrowdHealth Available in My State? What Changes Where You Live
+
+URL: https://www.normaltownusa.com/p/crowdhealth-states/
+Published: 2026-12-04
+Updated: 2026-12-04
+Category: Health
+Author: David Dewese
+
+*No state is listed as closed, but a dozen change how it works.*
+
+**In short:** CrowdHealth's member guide doesn't list any state where you can't join. What it does list are states where it works differently. In California, DC, Massachusetts, New Jersey, Rhode Island and Vermont, CrowdHealth doesn't satisfy the state's health coverage requirement, so you may owe a state penalty. In Colorado, California, Washington, Vermont, Pennsylvania and New Mexico, members can choose a crowdfunding-only option with no advocacy fee. And California and New York residents can ask about an exception to the weight limit.
+
+"Is CrowdHealth in my state?" is one of the most common things people search before joining. It's a reasonable question, because health rules really do change at the state line.
+
+Here's what the state you live in changes about a CrowdHealth membership, straight from CrowdHealth's own member guide and FAQ. My family of four has been members since 2022.
+
+## Can I join CrowdHealth in my state?
+
+CrowdHealth's member guide and FAQ don't name any state that's closed to members. Instead, they call out three kinds of state differences:
+
+1. **States that require health coverage**, where CrowdHealth doesn't count.
+2. **States with a crowdfunding-only option.**
+3. **States with a weight-limit exception.**
+
+If you're unsure about your state, email hey@joincrowdhealth.com and ask before you join.
+
+## States where CrowdHealth doesn't meet the coverage requirement
+
+The federal penalty for not having health insurance went to $0 in 2019. A handful of places kept their own requirement:
+
+- **California**
+- **District of Columbia**
+- **Massachusetts**
+- **New Jersey**
+- **Rhode Island**
+- **Vermont**
+
+CrowdHealth says plainly that it is not insurance and does not satisfy any federal or state "minimum essential coverage" requirement. If you live in one of these places, you're responsible for meeting the requirement separately. Most of them charge a penalty on your state tax return if you go without qualifying coverage. Vermont requires coverage but doesn't currently charge a penalty.
+
+That doesn't mean you can't join. It means you should price the penalty into your math. For some families, CrowdHealth plus the penalty still costs less than a marketplace premium. For others, it doesn't. I lay out the monthly math in [how much CrowdHealth costs](https://www.normaltownusa.com/p/crowdhealth-cost/).
+
+## States with a crowdfunding-only option
+
+In **Colorado, California, Washington, Vermont, Pennsylvania and New Mexico**, members can opt out of the $65 monthly advocacy fee and just take part in crowdfunding.
+
+It's cheaper on paper, but you give up a lot:
+
+- No personal Care Advocate
+- No bill negotiation
+- No CrowdHealth app, which means no virtual urgent care, virtual primary care, or virtual talk therapy
+- You mail in your bills instead of uploading them
+- Bills submitted this way carry a **20% administrative fee**
+
+Honestly, I wouldn't do it. Negotiation is where most of the savings come from. A $4,000 ER bill negotiated down to $1,600 saves more than a year of fees. I showed how that works in [the ER bill that one phone call cut](https://www.normaltownusa.com/p/the-er-bill-one-phone-call/). If you want this option anyway, CrowdHealth asks you to email hey@joincrowdhealth.com.
+
+## The weight-limit exception in California and New York
+
+CrowdHealth isn't open to women over 220 pounds or men over 260 pounds. The member guide says exemptions to the weight limit are available for residents of **California and New York**, and asks you to email for details.
+
+The tobacco rule has no state exception. Tobacco users can't join anywhere.
+
+## What doesn't change by state
+
+Most of the membership is the same everywhere:
+
+- $65 a month per member advocacy fee (unless you take the opt-out above)
+- Crowdfunding up to $140 per member under 55, $280 for ages 55 to 64, or $420 total for a family of four or more
+- The first $500 of each health event is yours ($3,000 for pregnancy)
+- No network. You can see any doctor in any state, and pay as a self-pay patient
+- Membership ends at 65
+
+The no-network point matters if you travel or have a kid in college out of state. There's no "out of network." I explain how a bill gets paid from start to finish in [the $500 question](https://www.normaltownusa.com/p/how-one-health-event-gets-paid/).
+
+If your state isn't on any of these lists, the rules are the plain, standard ones. You can [see the details with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL) and get your first 3 months at $99 a month per member.
+
+## Quick lookup by state
+
+| State | What's different |
+|---|---|
+| California | Coverage requirement with a penalty; crowdfunding-only option; weight-limit exception |
+| Colorado | Crowdfunding-only option |
+| District of Columbia | Coverage requirement with a penalty |
+| Massachusetts | Coverage requirement with a penalty |
+| New Jersey | Coverage requirement with a penalty |
+| New Mexico | Crowdfunding-only option |
+| New York | Weight-limit exception |
+| Pennsylvania | Crowdfunding-only option |
+| Rhode Island | Coverage requirement with a penalty |
+| Vermont | Coverage requirement (no penalty right now); crowdfunding-only option |
+| Washington | Crowdfunding-only option |
+| Every other state | Standard membership |
+
+## Questions I get about this
+
+### Is CrowdHealth available in all 50 states?
+
+CrowdHealth's member guide doesn't list any state where you can't join, but some states change how the membership works. Check the table above, and email CrowdHealth if you want it in writing for your state.
+
+### Is CrowdHealth available in California?
+
+Yes. California residents should know three things: CrowdHealth doesn't meet the state's coverage requirement, there's an optional crowdfunding-only version, and there's a weight-limit exception.
+
+### Will I pay a penalty for using CrowdHealth?
+
+Only if you live somewhere with its own coverage requirement and penalty: California, DC, Massachusetts, New Jersey or Rhode Island. There's no federal penalty.
+
+### Can I keep CrowdHealth if I move to another state?
+
+Nothing in the member guide ends your membership when you move. Update your address and check whether your new state is on the list above.
+
+### Does CrowdHealth work when I travel?
+
+Yes. With no network, you can see doctors anywhere in the US. Care abroad can be eligible too, priced against what similar care costs in the US. International air ambulance and evacuation aren't eligible.
+
+---
+
+Want to see what it costs where you live? Use my code **NORMAL**: [start here](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members get their first 3 months at $99 a month per member.
+
+*My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish [exactly what I earn](/what-i-earn/), and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.*
+
+Sources:
+- CrowdHealth member guide: https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL
+- CrowdHealth FAQ: https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL
+- HealthCare.gov: The fee for not having health insurance: https://www.healthcare.gov/fees/fee-for-not-being-covered/
+
+
+---
+
 # Bitcoin ETF vs Owning Bitcoin: Which One Should a Normal Person Buy?
 
 URL: https://www.normaltownusa.com/p/bitcoin-etf-vs-owning-bitcoin/
