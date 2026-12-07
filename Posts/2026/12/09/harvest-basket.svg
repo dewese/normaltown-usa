@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<path class="s-ink" d="M120 260 L300 340 L420 300 L560 430 L680 400 L760 520" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="s-ink" d="M760 520 L740 470 M760 520 L705 520" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ac" d="M560 640 L960 640 L900 940 L620 940 Z" stroke-width="10" stroke-linejoin="round"/>
+<path class="s-ac" d="M600 640 C600 520 920 520 920 640" stroke-width="10"/>
+<text class="f-ac" x="760" y="820" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="56" letter-spacing="1" text-anchor="middle">LOSS</text>
+<rect class="s-ink" x="140" y="640" width="300" height="300" rx="18" stroke-width="8"/>
+<path class="s-ink" d="M140 720 L440 720" stroke-width="8"/>
+<text class="f-ink" x="290" y="700" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="1" text-anchor="middle">DEC</text>
+<text class="f-ac" x="290" y="860" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="110" letter-spacing="1" text-anchor="middle">31</text>
+</svg>

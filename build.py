@@ -145,7 +145,8 @@ CH_HUB_GROUPS = [
         "health-sharing-for-the-self-employed", "where-the-crowds-money-goes",
         "why-the-crowdhealth-bill-climbs-at-year-end", "crowdhealth-longevity-discount", "crowdhealth-2027-changes",
         "crowdhealth-black-swan", "why-my-500-cushion-lives-in-cash", "crowdhealth-fold-bitcoin-savings",
-        "open-enrollment-before-you-auto-renew", "crowdhealth-vs-obamacare-aca-subsidy"]),
+        "open-enrollment-before-you-auto-renew", "crowdhealth-vs-obamacare-aca-subsidy",
+        "crowdhealth-promo-code"]),
     ("Pre-existing conditions and what's eligible", [
         "crowdhealth-pre-existing-conditions", "pre-existing-conditions-and-health-sharing",
         "what-crowdhealth-doesnt-cover", "crowdhealth-dental", "six-routine-visits-one-covered",
@@ -164,14 +165,16 @@ CH_HUB_GROUPS = [
         "how-members-vote-to-fund-bills", "what-a-care-advocate-actually-does", "health-sharing-and-the-er",
         "the-er-bill-one-phone-call", "when-the-hospital-wont-negotiate", "the-paperwork-is-real",
         "when-the-bill-is-under-500", "crowdhealth-member-tools", "sick-season-on-crowdhealth",
-        "hurt-over-the-holidays", "crowdhealth-year-end-checklist"]),
+        "hurt-over-the-holidays", "crowdhealth-year-end-checklist",
+        "crowdhealth-serious-diagnosis", "crowdhealth-app"]),
     ("Is it legit, and is it right for you?", [
         "is-crowdhealth-legit", "what-the-critics-say-about-crowdhealth", "why-im-a-crowdhealth-fanboy",
         "what-is-health-sharing", "is-health-sharing-legit", "health-sharing-myths-vs-facts",
         "health-sharing-vs-insurance-honest-trade-offs", "can-you-trust-health-sharing-with-a-big-bill",
         "what-if-the-crowd-doesnt-fund-your-bill", "what-the-health-sharing-numbers-say",
         "switching-to-health-sharing-first-90-days", "why-bitcoiners-like-crowdhealth",
-        "crowdhealth-states", "crowdhealth-and-insurance-at-the-same-time", "how-to-cancel-crowdhealth"]),
+        "crowdhealth-states", "crowdhealth-and-insurance-at-the-same-time", "how-to-cancel-crowdhealth",
+        "crowdhealth-at-65-medicare"]),
 ]
 CH_HUB_MARKER = "<!-- crowdhealth-index -->"
 
