@@ -46,3 +46,10 @@ Then test: `python3 monitor/google_data.py` and `python3 monitor/pagespeed.py --
 
 The service account can only read. To revoke it, delete the key in Google Cloud or remove the
 user in Search Console / GA4.
+
+## Without Google (credential-free)
+
+Until the Google setup is done (it's optional), two sources stand in for Search Console and GA4:
+
+- `python3 monitor/search_suggest.py --print`: Google autocomplete for our topics, each search marked covered or a gap against our post titles. Writes `monitor/private/reports/search-suggest-<date>.md`.
+- Cloudflare traffic through the Cloudflare connector in Claude: Web Analytics (real visitors, top pages, referrers such as google.com) and zone request analytics. The weekly writer and weekly report task prompts hold the exact queries.
