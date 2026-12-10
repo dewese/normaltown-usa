@@ -133,6 +133,7 @@ Hub: https://www.normaltownusa.com/health/
 
 Hub: https://www.normaltownusa.com/bitcoin/
 
+- [Bitcoin Tax-Loss Harvesting: How It Works Before December 31](https://www.normaltownusa.com/p/bitcoin-tax-loss-harvesting/): Sell bitcoin below what you paid and the loss can cut your 2026 taxes. The $3,000 rule, the wash sale bill reaching back to September, and doing it on River.
 - [Bitcoin ETF vs Owning Bitcoin: Which One Should a Normal Person Buy?](https://www.normaltownusa.com/p/bitcoin-etf-vs-owning-bitcoin/): A bitcoin ETF gives you the price inside a brokerage or IRA for a yearly fee. Owning bitcoin gives you the real thing. Fees, trade-offs, and how to choose.
 - [What Happens to Your Bitcoin If Something Happens to You](https://www.normaltownusa.com/p/bitcoin-inheritance-beneficiary-plan/): Without a plan, bitcoin can be lost for good. How River's beneficiary plan works, why your own wallet needs a separate plan, and what to write down.
 - [A Black Friday Gift That Isn't More Stuff: Sending Bitcoin by Text](https://www.normaltownusa.com/p/gift-bitcoin-by-text/): River Link lets you gift a little bitcoin as a link you can text or print with a QR code. How it works, how much to give, and the honest risks.
