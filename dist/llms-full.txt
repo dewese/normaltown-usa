@@ -7,6 +7,214 @@ Author: David Dewese (https://www.normaltownusa.com/about/). Site: https://www.n
 
 ---
 
+# Serious Diagnosis on CrowdHealth? What to Do in the First Week
+
+URL: https://www.normaltownusa.com/p/crowdhealth-serious-diagnosis/
+Published: 2026-12-11
+Updated: 2026-12-11
+Category: Health
+Author: David Dewese
+
+*One health event, one $500, and the call to make before anything gets scheduled.*
+
+**In short:** If you get a serious diagnosis as a CrowdHealth member, open a health event in the app and call your Care Advocate before you schedule scans, surgery or treatment. One health event means one $500 for the whole illness, however long it runs, and calling first keeps your bills priced fairly so the crowd funds them. Know the limits too: experimental drugs, high-cost specialty drugs and long-term hospice aren't eligible, and canceling during treatment is the worst move you can make.
+
+Nobody plans for the phone call. One day it's a routine scan, the next day you're writing down words like "biopsy" and "oncologist" on the back of an envelope.
+
+If that call comes while you're a CrowdHealth member, the first week matters. Here's what to do with a serious diagnosis on CrowdHealth, in order, based on CrowdHealth's member guide. My family of four has been members since 2022. I hope you never need this post. Bookmark it anyway.
+
+## Step 1: Open a health event right away
+
+A **health event** is CrowdHealth's word for one illness or injury and everything tied to it: the scans, the surgery, the follow-ups, the prescriptions.
+
+Here's the good news. You pay **one $500 member commitment for the life of the health event**. It doesn't reset in January like a deductible. A cancer that takes two years of treatment is still one event, one $500. The event closes only after you go 12 months without treatment or symptoms.
+
+Open it in the app as soon as you know something is going on. I walk through how a single event gets paid in [the $500 question](https://www.normaltownusa.com/p/how-one-health-event-gets-paid/).
+
+## Step 2: Call your Care Advocate before you schedule anything
+
+This is the step that matters most, and the one people skip when they're scared.
+
+CrowdHealth asks you to contact your Care Advocate **before** any scheduled lab, scan, surgery or treatment. Here's why it matters to your money:
+
+- Bills get a **Health Cost Score**. If you pick a provider charging more than 120% of the fair price CrowdHealth could have found, your request can be rated **red**, and members may hesitate to fund it.
+- For big planned care, CrowdHealth can pre-negotiate the price. Its guide says planned surgeries often come in 30% to 80% lower.
+- If CrowdHealth sends you to a provider farther away, **travel costs** (airfare, rental car or mileage, hotel and food) can be submitted too.
+
+Your Care Advocate guides you. They don't make calls or payments for you, so you're still the one holding the clipboard. I explain what they actually do in [what a Care Advocate actually does](https://www.normaltownusa.com/p/what-a-care-advocate-actually-does/).
+
+## Step 3: Expect paperwork and a second set of eyes
+
+For big or complex events, CrowdHealth may bring in an outside partner for a **clinical review**, including a remote second opinion. You'll also sign HIPAA forms so CrowdHealth can see your medical records. Slow-walking those forms can slow down your funding.
+
+At every appointment, tell the front desk you're a **self-pay patient**. You won't have an insurance card. That's normal.
+
+And submit bills promptly. CrowdHealth's guide asks for bills within 6 months of the date of service.
+
+## Step 4: Know what isn't eligible
+
+I promised honesty on this site, and this is where it counts. A serious illness can run into the parts of CrowdHealth's list that aren't eligible for crowdfunding:
+
+- **Experimental drugs, high-cost therapeutics and orphan drugs.** Some cancer and rare-disease drugs may fall here. Ask about every drug before you start it.
+- **Experimental or non-FDA-approved treatment** without clearly better results, as judged by a clinical review.
+- **Hospice or long-term care beyond 30 days**, and skilled nursing care.
+- **Prescriptions longer than 12 months.** Drugs for a health event are eligible for up to 12 consecutive months. After that, you're on your own, with a discount card.
+- **Anything tied to a condition you had before joining.** If your diagnosis connects to something from the 5 years before you joined, it isn't eligible in years 1 and 2, then it's capped at $25,000 a year. Details in [CrowdHealth and pre-existing conditions](https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/).
+
+These limits are real. They're the reason I'd never tell someone with an ongoing condition to drop insurance without reading the whole member guide first.
+
+## Step 5: Don't cancel, and keep giving
+
+When money gets tight, it's tempting to cut every bill you can. Don't cut this one in the middle of treatment.
+
+If you cancel, there's a **180-day wait** to rejoin. And when you come back, your diagnosis counts as a previously diagnosed condition, so it isn't eligible for two years. I explained that in [how to cancel CrowdHealth](https://www.normaltownusa.com/p/how-to-cancel-crowdhealth/).
+
+Also keep funding other members' green requests. Your **Generosity Score** is the share of requests you've funded. Below 90%, your own requests get rated red. The default setting approves green requests automatically, so most people never think about it.
+
+## Will the crowd really fund a big bill?
+
+So far the record is strong. Members have funded **99.9% of eligible bills**, and the largest single bill funded was about **$3 million** for a NICU stay. There's no yearly or lifetime cap on eligible bills.
+
+It's still not a promise. CrowdHealth isn't insurance, and funding is voluntary. I wrote about the uncomfortable what-if in [what if the crowd doesn't fund your bill](https://www.normaltownusa.com/p/what-if-the-crowd-doesnt-fund-your-bill/), and you can read one member's experience in [cancer, a few months after joining](https://www.normaltownusa.com/p/cancer-a-few-months-after-joining/).
+
+If you're reading this while healthy, that's the right time to decide. The rules above are why joining before you need it matters so much. You can look at the details with [my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL): your first 3 months are $99 a month per member.
+
+## Questions I get about this
+
+### Does CrowdHealth pay for cancer treatment?
+
+Eligible cancer care for a new diagnosis after you join can be crowdfunded after your $500 member commitment, with no dollar cap. Experimental drugs, high-cost therapeutics, orphan drugs and long-term hospice aren't eligible, and a condition from before you joined has extra limits.
+
+### Do I pay $500 every year during long treatment?
+
+No. You pay one $500 for the whole health event. It only starts over if the event closes after 12 months without treatment or symptoms and then the problem comes back.
+
+### What happens if I don't call my Care Advocate before a scan or surgery?
+
+Your bill may get a poor Health Cost Score if the price is more than 120% of the fair price CrowdHealth could have found. That can mark the request red, which makes funding less likely.
+
+### Can I travel to a different hospital for treatment?
+
+Yes. If CrowdHealth helps you find the provider, travel costs like airfare, mileage, hotel and food are eligible to submit.
+
+### Should I cancel CrowdHealth and get insurance after a diagnosis?
+
+Talk to your Care Advocate and an insurance agent before you do anything. Canceling means a 180-day wait to rejoin, and the diagnosis won't be eligible for two years when you return.
+
+---
+
+Want this kind of help in your corner before you need it? Use my code **NORMAL**: [see what CrowdHealth costs for your family](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members get their first 3 months at $99 a month per member.
+
+*My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish [exactly what I earn](/what-i-earn/), and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.*
+
+Sources:
+- CrowdHealth member guide: https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL
+- CrowdHealth FAQ: https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL
+
+
+---
+
+# CrowdHealth Promo Code NORMAL: What It Gets You (and What It Doesn't)
+
+URL: https://www.normaltownusa.com/p/crowdhealth-promo-code/
+Published: 2026-12-10
+Updated: 2026-12-10
+Category: Health
+Author: David Dewese
+
+*$99 a month for three months, the honest math, and why any member's code works.*
+
+**In short:** The CrowdHealth promo code NORMAL brings your first 3 months to $99 a month per member, everything included. After that you pay the regular price: a $65 advocacy fee per member plus a monthly crowdfunding amount with a set ceiling. Any member's referral code gives the same discount, and it can't be stacked with the Longevity Discount, which starts automatically once the code's 3 months end.
+
+People search "CrowdHealth promo code" a lot, and most pages just shout a code at you. So here's the honest version: what my code does, what it costs me nothing to tell you, and what it doesn't do.
+
+Full disclosure up top: NORMAL is my referral code. My family of four has been on CrowdHealth since 2022, and I earn a referral bonus when someone joins with it. I publish [exactly what I earn](/what-i-earn/).
+
+## What the CrowdHealth promo code gets you
+
+With code **NORMAL**, each new member pays **$99 a month for the first 3 months**. That's the total. It replaces both the advocacy fee and the monthly crowdfunding amount during those months.
+
+Here's what that looks like next to the regular 2027 price, using CrowdHealth's monthly maximums:
+
+| Household | Regular max per month | With NORMAL, months 1–3 | Most you'd save over 3 months |
+|---|---|---|---|
+| One adult under 55 | $205 ($65 fee + up to $140) | $99 | $318 |
+| One adult 55–64 | $345 ($65 fee + up to $280) | $99 | $738 |
+| Family of four, parents under 55 | $680 ($260 in fees + up to $420) | $396 | $852 |
+
+The "most you'd save" column assumes the crowdfunding request hits its ceiling every month. Most months it comes in under the max, so your real savings will usually be a bit smaller. If you want the full breakdown of the regular price, I wrote it up in [how much CrowdHealth costs](https://www.normaltownusa.com/p/crowdhealth-cost/).
+
+## What the code doesn't change
+
+A discount is nice. It's not magic. The code doesn't touch any of these:
+
+- **Your share of a health event.** You still pay the first $500 of each illness or injury ($3,000 for a pregnancy) before bills go to the crowd. That's explained in [the $500 you pay vs. the deductible you don't](https://www.normaltownusa.com/p/the-500-you-pay-vs-the-deductible-you-dont/).
+- **Pre-existing conditions.** Anything diagnosed, treated or showing symptoms in the 5 years before you join isn't eligible in years 1 and 2, then up to $25,000 a year after that. Read [CrowdHealth and pre-existing conditions](https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/) before you sign up.
+- **Who can join.** No tobacco users (by CrowdHealth's definition), weight limits of 220 pounds for women and 260 for men, adults must be under 65.
+- **What it is.** CrowdHealth is healthcare crowdfunding, not insurance. Members have funded 99.9% of eligible bills, which is a great record and still not a guarantee.
+
+It's like a coupon for the first three boxes of a meal kit. Great deal, same food. Make sure you like the food.
+
+## Every member code gives the same discount
+
+This is the part most promo-code pages skip. CrowdHealth's referral program gives the same deal to anyone who joins with **any** member's code: $99 a month per new member for the first 3 months. There's no secret better code out there, as far as I can find.
+
+So pick a code from someone whose writing actually helped you decide. If that's me, thank you. If it's a friend or a coworker who's a member, use theirs. They earn the same bonus I do.
+
+If CrowdHealth fits your family, here's [my link with code NORMAL already applied](https://www.joincrowdhealth.com/?referral_code=NORMAL). You can also type NORMAL in the referral code box when you sign up.
+
+## How the code works with the Longevity Discount
+
+CrowdHealth's Longevity Discount takes up to 20% off the monthly crowdfunding amount for 2027 if the adults on your account pass certain blood and body tests. Testing runs through January 31, 2027.
+
+The two don't stack. CrowdHealth says the Longevity Discount can't be used at the same time as a referral or promo code, and it **applies automatically once your code's 3 months end**. So you don't lose anything by using the code first. I explained the tests in [CrowdHealth's Longevity Discount](https://www.normaltownusa.com/p/crowdhealth-longevity-discount/).
+
+## How to use the code
+
+1. Go to [joincrowdhealth.com with code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL), or enter **NORMAL** when the sign-up form asks for a referral code.
+2. **Add your whole family when you sign up.** That's the simplest way to make sure everyone is on the discount from day one. If you plan to add someone later, ask CrowdHealth first how the discount works for them.
+3. Check your first bill. It should show $99 per member.
+4. Put a reminder in your phone for month 4, when the regular price starts. No surprises that way.
+
+What I get: CrowdHealth pays me $250 per person who joins with my code, after they've been an active member for 3 months. It costs you nothing extra.
+
+## Questions I get about this
+
+### Is there a CrowdHealth promo code for 2027?
+
+Yes. Any member's referral code, including NORMAL, gives new members $99 a month per member for their first 3 months. Check the sign-up page for the current offer before you join.
+
+### Does the $99 include the crowdfunding contributions?
+
+Yes. CrowdHealth describes it as bringing your total to $99 a month per new member for the first 3 months.
+
+### What happens after the 3 months?
+
+You move to the regular price: $65 per member per month in 2027, plus a crowdfunding amount of up to $140 per member under 55, $280 per member 55 to 64, or $420 total for a family of four or more.
+
+### Can I use a promo code and the Longevity Discount together?
+
+Not at the same time. The Longevity Discount starts automatically when your code's 3 months end.
+
+### Does the code lower the $500 I pay per health event?
+
+No. The member commitment stays $500 per event ($3,000 for maternity) with or without a code.
+
+---
+
+Ready to try it for less? Use my code **NORMAL**: [see what CrowdHealth costs for your family](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members get their first 3 months at $99 a month per member.
+
+*My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish [exactly what I earn](/what-i-earn/), and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.*
+
+Sources:
+- CrowdHealth referral program: https://www.joincrowdhealth.com/resources/referral-program?referral_code=NORMAL
+- CrowdHealth FAQ: https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL
+- CrowdHealth Longevity Discount Program: https://www.joincrowdhealth.com/longevity-discount-program?referral_code=NORMAL
+- CrowdHealth member guide: https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL
+
+
+---
+
 # Bitcoin Tax-Loss Harvesting: How It Works Before December 31
 
 URL: https://www.normaltownusa.com/p/bitcoin-tax-loss-harvesting/
