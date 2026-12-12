@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<path class="s-ink" d="M400 260 L800 260 L800 320 C870 360 880 420 880 480 L880 960 C880 1000 850 1020 810 1020 L390 1020 C350 1020 320 1000 320 960 L320 480 C320 420 330 360 400 320 Z" stroke-width="10" stroke-linejoin="round"/>
+<path class="s-ink" d="M380 220 L820 220" stroke-width="10" stroke-linecap="round"/>
+<rect class="f-ac" x="330" y="470" width="540" height="540" opacity="0.18"/>
+<path class="s-ac" d="M300 470 L900 470" stroke-width="8" stroke-dasharray="24 16"/>
+<path class="s-ink" d="M300 740 L900 740" stroke-width="6" stroke-dasharray="20 16"/>
+<text class="f-ac" x="960" y="485" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="1" text-anchor="start">9,000</text><text class="f-ink" x="960" y="755" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="1" text-anchor="start">4,500</text>
+<path class="s-ac" d="M600 560 L600 660 M550 610 L650 610" stroke-width="14" stroke-linecap="round"/>
+<text class="f-ink" x="600" y="1110" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="1" text-anchor="middle">HSA 2027</text>
+</svg>
