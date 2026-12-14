@@ -4,7 +4,7 @@
 |---|---|
 | **URL slug** | `crowdhealth-pre-existing-conditions` |
 | **Title tag** | `CrowdHealth and Pre-Existing Conditions: The Real Rules, Stated Plainly` |
-| **Meta description** | `CrowdHealth funds nothing for pre-existing conditions in years 1-2, then $25,000/yr from year 3. The 5-year window, and the cholesterol and blood pressure exemption.` |
+| **Meta description** | `CrowdHealth funds no pre-existing conditions in years 1-2, then up to $25,000 a year. The 5-year lookback, and the cholesterol and blood pressure exception.` |
 | **Subtitle** | `The five-year window, the $25,000 ceiling, and the exemption nobody mentions.` |
 | **Category** | Health |
 

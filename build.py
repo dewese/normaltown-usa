@@ -90,9 +90,7 @@ CATEGORIES = {
         "title": "Money for Normal People",
         "blurb": "Why you feel broke on a decent income, where it leaks out, and small moves that actually help.",
         "page_title": "Money for Normal People: Budgets, Raises, Debt, and Leaks Explained Plainly",
-        "description": ("Plain-English money help for working families: why you feel broke on a "
-                        "good income, where money leaks out, credit card interest, budgets that "
-                        "survive a busy week, and what to do with a raise."),
+        "description": ("Plain-English money help for working families: why you feel broke on a good income, money leaks, credit card interest, simple budgets, and your raise."),
         "intro": ("You work hard, you pay your bills, and the account still looks the same at the "
                   "end of the month. These posts explain why, in normal words, and give you one "
                   "small move at a time. No spreadsheets, no shame."),
@@ -102,9 +100,7 @@ CATEGORIES = {
         "title": "Health Insurance, Medical Bills, and Health Sharing",
         "blurb": "Why medical bills surprise you, how to pay less for care, and an honest look at health sharing.",
         "page_title": "Medical Bills, Health Insurance, and Health Sharing Explained in Plain English",
-        "description": ("Why you get big bills with insurance, how deductibles and HSAs really work, "
-                        "how to ask for the cash price, how to negotiate a hospital bill, and an "
-                        "honest look at health sharing from a family that uses it."),
+        "description": ("Why insurance still leaves big bills, how deductibles and HSAs work, how to get a cash price or negotiate a hospital bill, and an honest look at CrowdHealth."),
         "intro": ("A medical bill is the biggest money leak most families have. It's a money problem "
                   "wearing a lab coat. These posts explain how the system actually works, how to pay "
                   "less for care, and what health sharing is (my family of four uses CrowdHealth, "
@@ -115,9 +111,7 @@ CATEGORIES = {
         "title": "Bitcoin and the Dollar, Explained Calmly",
         "blurb": "Why the dollar loses value and where bitcoin fits as savings, not gambling.",
         "page_title": "Bitcoin for Normal People: Saving, Not Gambling, Explained Calmly",
-        "description": ("A calm, plain-English look at why the dollar loses value over time and where "
-                        "bitcoin fits as savings, not gambling: how to buy a first $20, how much is too "
-                        "much, wallets, keys, and price swings."),
+        "description": ("Plain-English bitcoin for families: why the dollar loses value, where bitcoin fits as savings, buying your first $20, wallets, keys, and price swings."),
         "intro": ("This is the quiet corner of the internet on bitcoin. No hype, no price predictions. "
                   "Just why money loses value over time, why something hard to make holds its value, "
                   "and how a normal family can save a small amount in bitcoin without losing sleep."),
@@ -1318,6 +1312,32 @@ def ga_tag():
             "gtag('js',new Date());gtag('config','" + GA_ID + "');})();</script>\n")
 
 
+def click_tag():
+    """Referral-click tracking. Every click on a CrowdHealth or River link records the
+    partner, the spot on the page (in_text = before the --- rule, end_cta / disclaimer = after it,
+    short_answer, sources,
+    hub_link, author, site) and the page path, two ways:
+      1. a GA4 event `referral_click` (when the GA tag is on), and
+      2. a GET of /c.gif?p=<partner>&pos=<spot>&from=<path>, a 1x1 image. The file does
+         nothing; the request itself shows up in Cloudflare's request analytics, so clicks
+         can be counted without a Google login (monitor/clicks.md explains the query).
+    Skips local previews and devices that opened /not-me/, like the GA tag."""
+    return ("<script>(function(){var off=false;try{off=localStorage.getItem('nt_notrack')==='1';}catch(e){}"
+            "if(off||/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname))return;"
+            "var spots=[['.short-answer','short_answer'],['.post-cta','end_cta'],['.sources','sources'],"
+            "['.disclaimer','disclaimer'],['.hub-link','hub_link'],['.author-box','author'],"
+            "['.body','in_text'],['.site-head','site'],['.site-foot','site']];"
+            "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;"
+            "var h=a.hostname||'',p=/joincrowdhealth\\.com$/.test(h)?'crowdhealth':/(^|\\.)river\\.com$/.test(h)?'river':'';if(!p)return;"
+            "var pos='page';for(var i=0;i<spots.length;i++){if(a.closest(spots[i][0])){pos=spots[i][1];break;}}"
+            "if(pos==='in_text'){var hr=a.closest('.body').querySelector('hr.rule');"
+            "if(hr&&(hr.compareDocumentPosition(a)&4))pos=a.closest('em')?'disclaimer':'end_cta';}"
+            "var from=location.pathname;"
+            "try{if(window.gtag)gtag('event','referral_click',{partner:p,link_position:pos,link_url:a.href,page_path:from});}catch(x){}"
+            "try{fetch('/c.gif?p='+p+'&pos='+pos+'&from='+encodeURIComponent(from),{keepalive:true,cache:'no-store'});}catch(x){}"
+            "},true);})();</script>\n")
+
+
 BRAND_LOGO = inline_svg(LOGO_DIR / "normaltown-logo.svg", cls="brand-logo",
                         label=SITE_NAME) if (LOGO_DIR / "normaltown-logo.svg").exists() else SITE_NAME
 
@@ -1326,7 +1346,7 @@ def layout(title, description, body, canonical, og_image=None, og_type="article"
            schema=None, current=None, extra_head="", og_size=None, page_title=None,
            section=None, body_class=""):
     desc = html.escape(description or SITE_TAGLINE, quote=True)
-    ga = ga_tag()
+    ga = ga_tag() + click_tag()
     if page_title is None:
         page_title = title if title == SITE_NAME else f"{title} | {SITE_NAME}"
     og_image = og_image or f"{SITE_URL}/assets/og-default.png{file_v(SITE_DIR / 'og-default.png')}"
@@ -2121,32 +2141,24 @@ def main(preview=False):
         },
         "crowdhealth.md": {
             "slug": "crowdhealth",
-            "desc": ("An independent CrowdHealth guide from a family of four who have used it since "
-                     "2022. What it really costs (including the monthly cap nobody mentions), how a "
-                     "bill gets paid, the pre-existing rules verbatim, and exactly who should not join."),
+            "desc": ("An independent CrowdHealth guide from a family of four, members since 2022: real monthly costs, how bills get paid, pre-existing rules, and who shouldn't join."),
             "page_title": "CrowdHealth Review: Costs, Caps, and the Honest Limits, From a Member",
             "toc": True,
         },
         "resources.md": {
             "slug": "resources",
-            "desc": ("The tools my family actually pays for and uses, one-on-one help, the free "
-                     "guides on this site, and what's coming. Health sharing with CrowdHealth, "
-                     "buying bitcoin with River, and every referral link disclosed."),
+            "desc": ("The tools my family actually uses (CrowdHealth for medical bills, River for bitcoin), the free guides on this site, and every referral link disclosed."),
             "page_title": "Resources: The Money and Health Tools My Family Actually Uses",
         },
         "faqs.md": {
             "slug": "faq",
-            "desc": ("Short, plain-English answers to the questions I get most: why you feel broke on a "
-                     "good income, why you got a big bill with insurance, what health sharing costs and "
-                     "who it's wrong for, and how to start with bitcoin."),
+            "desc": ("Plain-English answers to the questions I get most: big bills with insurance, what CrowdHealth costs and who it's wrong for, and how to start with bitcoin."),
             "page_title": "FAQ: Money, Medical Bills, Health Sharing, and Bitcoin Questions Answered Plainly",
             "toc": True,
         },
         "author-bio.md": {
             "slug": "about",
-            "desc": (f"About {AUTHOR}: a regular guy with a full-time job and a family of four who "
-                     "explains money, medical bills, health sharing, and bitcoin in plain English. "
-                     "How I research, how this site makes money, and what I'm not."),
+            "desc": (f"About {AUTHOR}: a dad with a full-time job who explains money, medical bills, CrowdHealth, and bitcoin in plain English, and how this site makes money."),
             "page_title": f"About {AUTHOR} and Normaltown USA",
         },
         "contact.md": {
@@ -2157,16 +2169,12 @@ def main(preview=False):
         },
         "what-i-earn.md": {
             "slug": "what-i-earn",
-            "desc": ("Exactly what Normaltown USA gets paid, in dollars. The CrowdHealth referral "
-                     "(code NORMAL) pays $250 per new member after three months; River splits its bonus evenly. "
-                     "What I turn down, and what I do about the conflict of interest."),
+            "desc": ("Exactly what Normaltown USA gets paid: $250 per new CrowdHealth member after three months (code NORMAL), River's split bonus, and what I turn down."),
             "page_title": "What I Earn: Every Referral on This Site, in Dollars",
         },
         "how-i-keep-this-accurate.md": {
             "slug": "how-i-keep-this-accurate",
-            "desc": ("How the facts on Normaltown USA get checked: primary sources only, a monthly "
-                     "re-check of the CrowdHealth numbers, honest Updated dates, no silent edits, "
-                     "and what I tell you I can't verify."),
+            "desc": ("How facts on Normaltown USA get checked: primary sources only, a monthly re-check of the CrowdHealth numbers, honest Updated dates, and no silent edits."),
             "page_title": "How I Keep This Accurate: Sources, Checks, and Corrections",
         },
         "accessibility.md": {
@@ -2269,6 +2277,7 @@ def main(preview=False):
     write(DIST / "llms-full.txt", render_llms_full(posts))
     write(DIST / "_headers", HEADERS)
     write(DIST / "_redirects", REDIRECTS)
+    (DIST / "c.gif").write_bytes(b"GIF89a\x01\x00\x01\x00\x80\x00\x00\x00\x00\x00\x00\x00\x00!\xf9\x04\x01\x00\x00\x00\x00,\x00\x00\x00\x00\x01\x00\x01\x00\x00\x02\x02D\x01\x00;")  # click beacon (see click_tag)
     write(DIST / "404.html", render_404())
     write(DIST / "not-me" / "index.html", render_not_me())
     indexnow_key = SITE_DIR / "indexnow-key.txt"
