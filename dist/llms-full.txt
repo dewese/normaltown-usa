@@ -7,6 +7,214 @@ Author: David Dewese (https://www.normaltownusa.com/about/). Site: https://www.n
 
 ---
 
+# What the CrowdHealth App Does (and What It Doesn't)
+
+URL: https://www.normaltownusa.com/p/crowdhealth-app/
+Published: 2026-12-15
+Updated: 2026-12-15
+Category: Health
+Author: David Dewese
+
+*Health events, bill photos, crowdfunding requests and virtual visits, all on your phone.*
+
+**In short:** The CrowdHealth app is where your membership actually happens. You open health events, snap photos of bills to submit them, see what's been funded, approve or review crowdfunding requests, book virtual doctor visits, find your referral code, and upload Longevity Discount tests. It isn't an insurance card, and it won't call providers or pay bills for you. Without a smartphone, some features aren't available.
+
+People ask me what using CrowdHealth looks like day to day. The honest answer is: mostly an app on your phone. There's no ID card in your wallet and no portal with a 40-minute hold.
+
+Here's what the CrowdHealth app does, based on CrowdHealth's member guide, its App Store listing and recent update notes, plus the few things it doesn't do that new members expect.
+
+## Health events: where every bill lives
+
+Everything in CrowdHealth hangs on a **health event**: one illness or injury and every bill tied to it.
+
+In the app you can:
+
+- **Open a health event** when something comes up. CrowdHealth's recent updates added an eligibility check that runs on new events and shows what qualifies and why.
+- **See the whole event in one place**: visits, bills and prescriptions.
+- **Attach documents** to the event itself, like records or estimates, separate from bills.
+- **Close an event yourself** once every bill is settled.
+- **Log upcoming appointments**, so your Care Advocate can help before a big scheduled test or surgery.
+
+If you're new to how one event gets paid, start with [the $500 question](https://www.normaltownusa.com/p/how-one-health-event-gets-paid/).
+
+## Submitting bills: snap, upload, submit
+
+When you get a bill, you take a photo, attach it to the health event and hit submit. CrowdHealth's FAQ really does make it sound that simple, and for a clean, itemized bill it is.
+
+You get push notifications when a bill's status changes. If a bill looks inflated, the app is where your Care Advocate picks it up for negotiation.
+
+The catch: the paperwork itself is still yours. Itemized bills, receipts, follow-ups with the billing office. I wrote about that honestly in [the paperwork is real](https://www.normaltownusa.com/p/the-paperwork-is-real/).
+
+## Crowdfunding requests and your Generosity Score
+
+Each month the app asks you to help fund other members' bills. Requests are rated **green** or **red**.
+
+- **By default, the app approves green requests and denies red ones automatically.** Most people leave it that way.
+- **You can switch off the default** to review requests yourself. Then you get two days to respond, and green requests are approved automatically if you don't.
+- **Your Generosity Score** tracks how much you've funded compared with what you were asked. Stay at 90% or above and your own requests stay green.
+
+How the whole funding process works is in [how members actually fund each other's bills](https://www.normaltownusa.com/p/how-members-vote-to-fund-bills/).
+
+## Virtual doctor visits
+
+The app connects you to virtual primary and urgent care. Today that's through HealthTap. You pay at the visit, then submit the receipt.
+
+Starting January 1, 2027, virtual visits can be with any licensed provider and can be crowdfunded up to $129 per visit without first paying your $500. HealthTap stays in the app. Talk therapy moves under the annual wellness event, which shares one $300 yearly maximum. Here's how a weekend sick visit played out for one member: [sick on a Sunday](https://www.normaltownusa.com/p/sick-on-a-sunday/).
+
+## Referrals, Longevity tests and quarterly specials
+
+- **Referrals tab.** Your personal referral code and link live here. Any new member who joins with a member's code gets their first 3 months at $99 a month per member.
+- **Longevity Discount.** You upload your test results and receipts in the app. The deadline for the 2027 discount is January 31, 2027.
+- **Quarterly specials.** A recent update lets you choose between Longevity tests and the quarterly health tests on one screen.
+
+If you're weighing whether all this is worth the switch, you can see the details with [my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL): your first 3 months are $99 a month per member.
+
+## What the app doesn't do
+
+Setting expectations, because this is where new members get surprised:
+
+- **It's not an insurance card.** There's no member ID or group number to give a front desk. You tell them you're a self-pay patient.
+- **It doesn't make calls or payments for you.** Your Care Advocate guides you, but you call the billing office and you pay the provider. More on that in [what a Care Advocate actually does](https://www.normaltownusa.com/p/what-a-care-advocate-actually-does/).
+- **It doesn't fully work until your start date.** You can download it and log in right after signing up, but most features unlock when your membership begins.
+- **No smartphone, fewer features.** CrowdHealth says some parts of membership aren't available without the app.
+- **One odd exception:** members in Colorado, California, Washington, Vermont, Pennsylvania and New Mexico can opt out of the advocacy fee. They lose the app, Care Advocates and bill negotiation, mail in bills instead, and pay a 20% administrative fee on them. I wouldn't.
+
+It's a bit like online banking. It does a lot, it's fast, and you still have to open the mail.
+
+## Questions I get about this
+
+### Is there a CrowdHealth app for iPhone and Android?
+
+Yes. CrowdHealth's app is on the Apple App Store and Google Play.
+
+### How do I submit a bill in the CrowdHealth app?
+
+Open the health event, take a photo of the itemized bill or receipt, attach it, and submit. You'll get notifications as its status changes.
+
+### Can I use CrowdHealth without the app?
+
+Mostly no. You can log into the member portal on the website, but CrowdHealth says certain features need the mobile app.
+
+### Where do I find my CrowdHealth referral code?
+
+In the app's Referrals tab. Scroll down to see your personal code and link.
+
+### Can I book a doctor in the CrowdHealth app?
+
+You can book virtual primary and urgent care through the app, and log in-person appointments. For in-person care, your Care Advocate can help you find a fairly priced provider.
+
+---
+
+Curious what it looks like for your family? Use my code **NORMAL**: [see what CrowdHealth costs for your family](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members get their first 3 months at $99 a month per member.
+
+*My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish [exactly what I earn](/what-i-earn/), and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.*
+
+Sources:
+- CrowdHealth member guide: https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL
+- CrowdHealth FAQ: https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL
+- CrowdHealth 2027 member guide updates: https://www.joincrowdhealth.com/member-guide-updates?referral_code=NORMAL
+- CrowdHealth referral program: https://www.joincrowdhealth.com/resources/referral-program?referral_code=NORMAL
+- CrowdHealth Longevity Discount Program: https://www.joincrowdhealth.com/longevity-discount-program?referral_code=NORMAL
+- CrowdHealth Mobile on the App Store: https://apps.apple.com/us/app/-/id1577217533
+
+
+---
+
+# What Is the Bitcoin Halving? (And When Is the Next One?)
+
+URL: https://www.normaltownusa.com/p/what-is-the-bitcoin-halving/
+Published: 2026-12-14
+Updated: 2026-12-14
+Category: Bitcoin
+Author: David Dewese
+
+*A faucet that slows down on a schedule anyone can read.*
+
+**In short:** The bitcoin halving is a built-in event that cuts the number of new bitcoin created with each block in half. It happens every 210,000 blocks, roughly every four years. Right now miners get 3.125 new bitcoin per block, and the next halving, estimated for April 2028, drops that to 1.5625. It's a big part of why there will never be more than 21 million bitcoin.
+
+If you've been around bitcoin for more than five minutes, someone has told you about "the halving" in an excited voice. Usually followed by a price prediction.
+
+Let's skip the prediction. Here's what the bitcoin halving actually is, why it exists, when the next one is, and what it does and doesn't mean for a family saving a little each week.
+
+## What is the bitcoin halving?
+
+New bitcoin enters the world one block at a time. About every 10 minutes, a miner adds a new block of transactions and gets paid in brand-new bitcoin. That payment is called the **block subsidy**.
+
+Every 210,000 blocks, the subsidy gets cut in half. That's the halving. Nobody votes on it, and no company decides it. It's written into Bitcoin's code.
+
+Think of it like a faucet that's set to slow down on a schedule everyone can read. Every four years or so, the flow gets cut in half. Eventually it drips, then it stops.
+
+## The bitcoin halving schedule
+
+| Halving | Date | New bitcoin per block |
+|---|---|---|
+| Start | January 2009 | 50 |
+| 1st | November 28, 2012 | 25 |
+| 2nd | July 9, 2016 | 12.5 |
+| 3rd | May 11, 2020 | 6.25 |
+| 4th | April 2024 | 3.125 |
+| 5th (next) | Estimated April 2028 | 1.5625 |
+
+The date of the next one is an estimate, because it's set by block count, not the calendar. If blocks come a bit faster or slower, the date shifts a little.
+
+At about 144 blocks a day, today's 3.125-bitcoin subsidy works out to roughly 450 new bitcoin a day. After the 2028 halving, about 225.
+
+## Why the halving exists
+
+Bitcoin has a hard cap of **21 million**. The halving is how it gets there slowly instead of all at once.
+
+The new supply keeps shrinking until around the year 2140, when the subsidy reaches zero. After that, miners earn only transaction fees.
+
+Compare that to dollars, where the supply grows whenever the people in charge decide it should. I wrote about that in [what happened in 1971](https://www.normaltownusa.com/p/what-happened-in-1971/) and [why hard-to-make money holds its value](https://www.normaltownusa.com/p/why-hard-to-make-money-holds-its-value/). The halving is the opposite approach: the rules were set on day one and anyone can check them.
+
+## Does the halving make the price go up?
+
+Honest answer: nobody knows for sure.
+
+River's own guide says the price has risen in the months after past halvings, and in the next breath says that doesn't prove the halving caused it. Some people argue it's about less new supply. Others say everyone knows the date, so it should already be in the price. Others tie it to the broader economy.
+
+Here's what I know for sure: bitcoin can fall hard in the years between halvings, and it has. This fall was a reminder. If you buy bitcoin only because a halving is coming, you're betting on a calendar. That's not a plan I'd hand my family.
+
+## What the halving means for regular savers
+
+Pretty much nothing you need to act on.
+
+- **You don't need to time it.** I buy a little every week no matter what, which I explained in [why I don't try to time the price](https://www.normaltownusa.com/p/why-i-dont-try-to-time-the-price/).
+- **You don't need a whole bitcoin.** You can buy a few dollars' worth. [Sats, explained](https://www.normaltownusa.com/p/sats-you-dont-need-a-whole-bitcoin/).
+- **It's a good reason to understand the rules.** Knowing the supply schedule is part of knowing what you own. That's worth more than any halving countdown.
+
+## Questions I get about this
+
+### When is the next bitcoin halving?
+
+River estimates April 18, 2028. The exact date depends on when block 1,050,000 is mined.
+
+### How many bitcoin are created after the 2028 halving?
+
+1.5625 bitcoin per block, down from 3.125. That's roughly 225 new bitcoin a day.
+
+### Will bitcoin ever stop being created?
+
+Yes. The subsidy keeps halving until around 2140. After that, no new bitcoin are created and miners earn only fees.
+
+### Does the halving affect the bitcoin I already own?
+
+No. Your bitcoin stays exactly the same. The halving only changes how many new bitcoin miners get.
+
+---
+
+Want to own a few of those scarce sats? [Open a River account with my link](https://river.com/signup?r=EYL3QNCO). It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.
+
+*Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish [exactly what I earn](/what-i-earn/). Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.*
+
+Sources:
+- River Learn: What is a Bitcoin halving?: https://river.com/learn/what-is-a-bitcoin-halving/
+- River glossary: Halving: https://river.com/learn/terms/h/halving/
+- River glossary: Block subsidy: https://river.com/learn/terms/b/block-subsidy/
+
+
+---
+
 # CrowdHealth at 65: What Happens When You Turn 65 and Need Medicare
 
 URL: https://www.normaltownusa.com/p/crowdhealth-at-65-medicare/
