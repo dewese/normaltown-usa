@@ -28,7 +28,7 @@ The one form worth waiting for is **1095-A**. If anyone in your household had ma
 
 **Federal:** no. Starting with tax year 2019, the IRS stopped collecting the shared responsibility payment, and the old "full-year coverage" checkbox is gone from Form 1040.
 
-**State:** sometimes. CrowdHealth's member guide names states with their own individual mandate: **California, the District of Columbia, Massachusetts, New Jersey, Rhode Island and Vermont.** If you live in one of those, CrowdHealth won't satisfy it. You'd need qualifying coverage or an exemption under your state's rules, or you may owe your state.
+**State:** sometimes. CrowdHealth's member guide names states with their own individual mandate: **California, the District of Columbia, Massachusetts, New Jersey, Rhode Island and Vermont.** If you live in one of those, CrowdHealth won't satisfy it. You'd need qualifying coverage or an exemption under your state's rules, or you may owe your state. (Vermont requires coverage but doesn't currently charge a penalty.)
 
 This is the honest downside for members in those states. Check your state tax agency's page before you file. I walked through the state-by-state picture in [is CrowdHealth available in my state?](/p/crowdhealth-states/), and some families there pair a membership with a cheap policy, which I explained in [CrowdHealth and insurance at the same time](/p/crowdhealth-and-insurance-at-the-same-time/).
 
