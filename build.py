@@ -140,12 +140,14 @@ CH_HUB_GROUPS = [
         "why-the-crowdhealth-bill-climbs-at-year-end", "crowdhealth-longevity-discount", "crowdhealth-2027-changes",
         "crowdhealth-black-swan", "why-my-500-cushion-lives-in-cash", "crowdhealth-fold-bitcoin-savings",
         "open-enrollment-before-you-auto-renew", "crowdhealth-vs-obamacare-aca-subsidy",
-        "crowdhealth-promo-code", "how-does-crowdhealth-make-money"]),
+        "crowdhealth-promo-code", "how-does-crowdhealth-make-money", "crowdhealth-member-commitment",
+        "crowdhealth-hsa", "crowdhealth-taxes-1095"]),
     ("Pre-existing conditions and what's eligible", [
         "crowdhealth-pre-existing-conditions", "pre-existing-conditions-and-health-sharing",
         "what-crowdhealth-doesnt-cover", "crowdhealth-dental", "six-routine-visits-one-covered",
         "the-fine-print-that-catches-new-members", "health-sharing-and-prescriptions",
-        "having-a-baby-on-crowdhealth", "maternity-on-health-sharing", "crowdhealth-therapy"]),
+        "having-a-baby-on-crowdhealth", "maternity-on-health-sharing", "crowdhealth-therapy",
+        "crowdhealth-annual-wellness"]),
     ("Real member stories", [
         "cancer-a-few-months-after-joining", "his-heart-stopped-for-four-minutes", "the-240000-nicu-bill",
         "one-heart-procedure-three-prices", "toddler-medevac-30000-in-bills", "the-freak-accident",

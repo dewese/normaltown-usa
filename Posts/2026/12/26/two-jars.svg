@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<path class="s-ac" stroke-width="10" stroke-linejoin="round" d="M180 460 L180 820 Q180 860 220 860 L420 860 Q460 860 460 820 L460 460 Z"/>
+<rect class="s-ac" x="250" y="360" width="140" height="110" rx="20" stroke-width="10"/>
+<rect class="f-ac" x="225" y="420" width="190" height="80" rx="10"/>
+<circle class="s-ac" cx="320" cy="700" r="60" stroke-width="10"/>
+<text class="f-ac" x="320" y="960" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="44">HOLD</text>
+<path class="s-ink" stroke-width="8" stroke-linejoin="round" d="M740 460 L740 820 Q740 860 780 860 L980 860 Q1020 860 1020 820 L1020 460"/>
+<circle class="s-ink" cx="880" cy="760" r="44" stroke-width="8"/>
+<circle class="s-ink" cx="900" cy="380" r="44" stroke-width="8" stroke-dasharray="14 10"/>
+<path class="s-ink" stroke-width="8" stroke-linecap="round" d="M880 690 L900 450 M870 480 L900 450 L930 480"/>
+<text class="f-ink" x="880" y="960" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="44">LEND</text>
+<text class="f-ink" x="600" y="200" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="36">SAVING IS NOT LENDING</text>
+</svg>

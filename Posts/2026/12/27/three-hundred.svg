@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<rect class="s-ink" x="160" y="360" width="880" height="480" rx="30" stroke-width="8"/>
+<text class="f-ac" x="600" y="480" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="80">$300</text>
+<rect class="s-ac" x="210" y="560" width="240" height="200" rx="16" stroke-width="8"/>
+<rect class="s-ac" x="480" y="560" width="240" height="200" rx="16" stroke-width="8"/>
+<rect class="s-ac" x="750" y="560" width="240" height="200" rx="16" stroke-width="8"/>
+<text class="f-ink" x="330" y="672" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="30">CHECKUP</text>
+<text class="f-ink" x="600" y="672" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="30">CLEANING</text>
+<text class="f-ink" x="870" y="672" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="30">EYE EXAM</text>
+<text class="f-ink" x="600" y="960" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="34">DONE BY DEC 31</text>
+<text class="f-ink" x="600" y="240" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="36">NO $500 FIRST</text>
+</svg>
