@@ -5,8 +5,53 @@
     <atom:link href="https://www.normaltownusa.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 -0400</lastBuildDate>
     <item>
+      <title>Bitcoin for Beginners: What I&#x27;d Tell a Friend Before They Start</title>
+      <link>https://www.normaltownusa.com/p/bitcoin-for-beginners/</link>
+      <guid isPermaLink="true">https://www.normaltownusa.com/p/bitcoin-for-beginners/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 -0400</pubDate>
+      <dc:creator>David Dewese</dc:creator>
+      <category>Bitcoin</category>
+      <description>Bitcoin for beginners, in plain English: build a cash cushion, size it small, buy a little at a time, learn wallets and seed phrases, and avoid the scams.</description>
+      <content:encoded><![CDATA[<p><strong>In short:</strong> If you're new to bitcoin, start small and slow: build a cash emergency fund first, buy a little at a time on a bitcoin-only app, learn what a wallet and seed phrase are, and only use money you can leave alone for years. You don't need a whole bitcoin, you don't need to watch the chart, and you don't need any other coin. The price can drop by half, as it did in 2026, so size it so a crash wouldn't change your life.</p><p>Type "bitcoin for beginners" into Google and it suggests an app, a book, a course, a podcast. A lot of what comes up is either hype or jargon. So here's the version I'd give a friend over coffee: seven things, in order, with a link to my longer post on each one.</p>
+<p>I buy a small amount of bitcoin every week on River and move it to my own hardware wallet. I'm not a trader. That's the lens for everything below.</p>
+<h2 id="1-know-what-you-re-buying">1. Know what you're buying</h2>
+<p>Bitcoin is money that no company or government controls, with a fixed supply. That fixed supply is why some people treat it as long-term savings. My plain-English version of why that matters is in <a href="https://www.normaltownusa.com/p/why-hard-to-make-money-holds-its-value/">why hard-to-make money holds its value</a>.</p>
+<p>It's also why I only care about bitcoin, not the thousands of other coins. <a href="https://www.normaltownusa.com/p/bitcoin-vs-crypto/">Bitcoin vs. crypto</a> explains the difference.</p>
+<h2 id="2-build-your-cash-cushion-first">2. Build your cash cushion first</h2>
+<p>Before your first dollar of bitcoin, have some cash for surprises. If a car repair would force you to sell bitcoin at a bad time, you're not ready yet. I keep my emergency cushion in cash on purpose: <a href="https://www.normaltownusa.com/p/why-my-500-cushion-lives-in-cash/">why my $500 cushion is cash, not bitcoin</a>.</p>
+<h2 id="3-decide-how-much-is-too-much">3. Decide how much is "too much"</h2>
+<p>There's no magic number. The test: if the price fell by half tomorrow, would it change your rent, your groceries, or your sleep? If yes, it's too much. That's not a scare tactic. From mid-January to early December 2026, bitcoin's price fell by more than half. I wrote about that in <a href="https://www.normaltownusa.com/p/is-bitcoin-dead/">is bitcoin dead</a> and about sizing in <a href="https://www.normaltownusa.com/p/how-much-is-too-much-sizing-a-small-bet/">how much bitcoin is too much</a>.</p>
+<h2 id="4-buy-a-little-at-a-time">4. Buy a little at a time</h2>
+<p>You don't need a whole bitcoin. Bitcoin splits into tiny pieces called sats, so $20 works fine: <a href="https://www.normaltownusa.com/p/sats-you-dont-need-a-whole-bitcoin/">what is a sat</a>.</p>
+<p>Buying a fixed amount every week or month is called dollar-cost averaging. It's like filling a jar with spare change instead of trying to guess the perfect day to rob the piggy bank. More in <a href="https://www.normaltownusa.com/p/a-little-each-week-beats-betting-it-all/">a little each week beats betting it all</a>, and the step-by-step for a first buy is in <a href="https://www.normaltownusa.com/p/your-first-20-in-bitcoin/">how to buy your first $20 of bitcoin</a>.</p>
+<h2 id="5-learn-what-a-wallet-and-seed-phrase-are">5. Learn what a wallet and seed phrase are</h2>
+<p>A bitcoin wallet doesn't hold coins. It holds the keys that let you move them. <a href="https://www.normaltownusa.com/p/what-is-a-bitcoin-wallet/">What a bitcoin wallet actually is</a> is the plain-English intro.</p>
+<p>If you ever move bitcoin to your own wallet, you'll get a seed phrase: a list of words that can restore everything. Lose it and the money's gone. Share it and the money's gone. Read <a href="https://www.normaltownusa.com/p/what-is-a-seed-phrase/">what is a seed phrase</a> before you set one up.</p>
+<h2 id="6-decide-where-your-bitcoin-lives">6. Decide where your bitcoin lives</h2>
+<p>You can leave it on the app where you bought it, or move it to a wallet only you control. That's what "not your keys, not your coins" means: <a href="https://www.normaltownusa.com/p/not-your-keys-what-it-means/">the warning, explained</a>.</p>
+<p>I move mine automatically to my own hardware wallet. If that sounds like a lot, it's fine to start with it on the app and learn self-custody once the amount grows. Here's <a href="https://www.normaltownusa.com/p/bitcoin-auto-withdrawals/">how auto-withdrawals work on River</a>.</p>
+<h2 id="7-know-the-tax-basics-and-the-scams">7. Know the tax basics and the scams</h2>
+<p>Selling bitcoin, or spending it, can be a taxable event. Buying and holding isn't. The basics are in <a href="https://www.normaltownusa.com/p/bitcoin-taxes-plain-english/">bitcoin taxes in plain English</a>.</p>
+<p>And scammers love beginners. Nobody legitimate will promise you returns, ask for your seed phrase, or rush you to send bitcoin. <a href="https://www.normaltownusa.com/p/bitcoin-scams-and-forcefield/">Bitcoin scams and River ForceField</a> covers the common tricks.</p>
+<h2 id="the-mistakes-i-d-steer-a-friend-away-from">The mistakes I'd steer a friend away from</h2>
+<ul><li><strong>Buying more than you can afford to watch drop by half.</strong></li><li><strong>Chasing other coins</strong> because a friend said one is "the next bitcoin."</li><li><strong>Checking the price all day.</strong> It doesn't change anything you own.</li><li><strong>Typing your seed phrase into a website or app.</strong> Ever.</li><li><strong>Borrowing money to buy.</strong> Don't.</li></ul>
+<h2 id="questions-i-get-about-this">Questions I get about this</h2>
+<h3 id="what-is-the-best-way-to-start-with-bitcoin-for-beginners">What is the best way to start with bitcoin for beginners?</h3>
+<p>Small, automatic, and boring. Build a cash cushion, pick a fixed weekly or monthly amount you could lose without pain, and buy on a reputable bitcoin-only app.</p>
+<h3 id="how-much-bitcoin-should-a-beginner-buy">How much bitcoin should a beginner buy?</h3>
+<p>An amount you could watch fall by half without it changing your life. For most families that's a small weekly amount, not a lump sum.</p>
+<h3 id="do-i-need-to-buy-a-whole-bitcoin">Do I need to buy a whole bitcoin?</h3>
+<p>No. Bitcoin divides into sats, so you can buy a few dollars' worth.</p>
+<h3 id="is-bitcoin-safe-for-beginners">Is bitcoin safe for beginners?</h3>
+<p>The network has run for years, but the price is very volatile and scams are common. It's as safe as your sizing, your seed phrase habits, and your skepticism.</p>
+<h3 id="should-a-beginner-use-a-hardware-wallet">Should a beginner use a hardware wallet?</h3>
+<p>Not on day one. Learn the basics first. Once the amount is big enough that losing it would really hurt, self-custody with a hardware wallet is worth learning.</p>
+<hr class="rule">
+<p>Ready to start small? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
+<p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
+    </item><item>
       <title>CrowdHealth Requirements: Age, Weight, and Tobacco Rules to Join</title>
       <link>https://www.normaltownusa.com/p/crowdhealth-requirements/</link>
       <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-requirements/</guid>
@@ -1272,47 +1317,6 @@
 <p>Not for me. It's a math and paperwork thing. I like seeing the numbers, and I like fewer people standing between me and my money.</p>
 <hr class="rule">
 <p>Want to see the numbers CrowdHealth publishes? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/monthly-cost-insights?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">see CrowdHealth's monthly cost history<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
-<p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
-    </item><item>
-      <title>Black Swan: CrowdHealth&#x27;s $15,000 Version, and Who It&#x27;s For</title>
-      <link>https://www.normaltownusa.com/p/crowdhealth-black-swan/</link>
-      <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-black-swan/</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 -0400</pubDate>
-      <dc:creator>David Dewese</dc:creator>
-      <category>Health</category>
-      <description>CrowdHealth Black Swan: you pay the first $15,000 per health event, the monthly ask drops to $25 under 55, and wellness, maternity and more are gone.</description>
-      <content:encoded><![CDATA[<p><strong>In short:</strong> Black Swan is CrowdHealth's second product. You pay the first $15,000 of each health event yourself, and only the bills above that go to the crowd. In exchange, the monthly crowdfunding request is much lower: $25 for a member under 55, against up to $140 on the Original membership. There's no wellness, maternity, funded virtual care, talk therapy, or quarterly specials. It fits people with a big cash cushion and no baby plans.</p><p>My family of four canceled an expensive insurance plan and has been with CrowdHealth since 2022. Most of what I write about is the Original membership, the one with the $500 member commitment, which I priced out in <a href="https://www.normaltownusa.com/p/crowdhealth-cost/">how much CrowdHealth costs</a>. But when you open the pricing calculator, there's a second button that says $15,000. That's Black Swan.</p>
-<p>The name comes from the idea of a "black swan" event: rare, huge, and hard to see coming. That's the only thing this version is built for.</p>
-<h2 id="how-is-black-swan-different">How is Black Swan different?</h2>
-<p>On Original, you pay the first $500 of each health event and the crowd is asked to fund eligible bills above that. On Black Swan, that number is <strong>$15,000</strong>.</p>
-<p>CrowdHealth's own Black Swan guide gives examples. A hernia surgery at about $3,500 or a knee arthroscopy at about $7,500 wouldn't go to the crowd at all. You'd pay those yourself. A $30,000 back surgery would: you pay $15,000, the crowd is asked for the rest.</p>
-<p>You still get the parts that help with the price. The guide lists a Care Advocate, cash-pay rates, discount prescriptions, and bill negotiation.</p>
-<h2 id="what-does-it-cost-each-month">What does it cost each month?</h2>
-<p>Here's the most you'd be asked to chip in for other members each month. The Original numbers are CrowdHealth's published maximums. The Black Swan numbers come straight from CrowdHealth's Black Swan member guide:</p>
-<div class="table-wrap"><table><thead><tr><th>Who</th><th>Original</th><th>Black Swan</th></tr></thead><tbody><tr><td>Ages 0 to 54</td><td>$140</td><td>$25</td></tr><tr><td>Ages 55 to 64</td><td>$280</td><td>$50</td></tr><tr><td>Families of 4+</td><td>$420</td><td>$75</td></tr></tbody></table></div>
-<p>The Black Swan guide says the advocacy fee is the same for everyone: $60 per member per month today, $65 starting January 1, 2027. So for a single member under 55, the worst case today is about $85 a month on Black Swan, against $200 on Original.</p>
-<p>Prices change, so plug your own family into <a href="https://www.joincrowdhealth.com/pricing?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">the pricing calculator<span class="sr-only"> (opens in a new tab)</span></a> and pick $15,000 before you decide.</p>
-<h2 id="what-do-you-give-up">What do you give up?</h2>
-<p>According to CrowdHealth's member tools page and the Black Swan guide, these aren't part of Black Swan:</p>
-<ul><li><strong>Annual wellness.</strong> Checkups and preventive care are on you. So are children's well visits and vaccines.</li><li><strong>Maternity.</strong> Pregnancy isn't eligible. CrowdHealth says to move to Original before conception, and you need to be on Original at least 300 days before the due date.</li><li><strong>Funded virtual care.</strong> You can still book a virtual visit in the app, but you pay for it and it isn't crowdfunded.</li><li><strong>Virtual talk therapy and quarterly specials.</strong> Not available.</li></ul>
-<p>One more that matters for families: if several of you are hurt in the same car accident, each person opens a separate health event with a separate $15,000 commitment.</p>
-<h2 id="think-of-it-like-a-storm-cellar">Think of it like a storm cellar</h2>
-<p>A storm cellar doesn't help when it rains. It doesn't help with hail, either. It's there for the tornado. Every ordinary storm, you handle on your own.</p>
-<p>That's Black Swan. Every ordinary bill is yours. The crowd is for the tornado.</p>
-<h2 id="the-honest-part">The honest part</h2>
-<p>Do the math both ways. At the ceilings, Black Swan saves a single member under 55 about $115 a month, or about $1,380 a year. The difference in what you pay per event is $14,500. One mid-sized surgery could eat about 10 years of those savings.</p>
-<p>So it's a fit if:</p>
-<ul><li>You have well over $15,000 in savings you can reach quickly, and more for a family, since each person's event is separate.</li><li>You're healthy, rarely see a doctor, and are fine paying cash for the small stuff.</li><li>You aren't planning a pregnancy.</li></ul>
-<p>It's a poor fit if a $15,000 bill would sink you, if you'd use the wellness and virtual care features, or if <a href="https://www.normaltownusa.com/p/having-a-baby-on-crowdhealth/">a baby might be in your future</a>. And like Original, it's healthcare crowdfunding, not insurance. There's no legal promise a bill gets funded.</p>
-<h2 id="questions-i-get-about-this">Questions I get about this</h2>
-<h3 id="can-i-switch-between-black-swan-and-original">Can I switch between Black Swan and Original?</h3>
-<p>Yes, once a year. But a health event follows the product you were on when the symptoms started or the injury happened. Switch to Original after your back starts hurting, and that back problem still follows Black Swan's rules.</p>
-<h3 id="is-black-swan-the-cheapest-way-to-use-crowdhealth">Is Black Swan the cheapest way to use CrowdHealth?</h3>
-<p>Month to month, yes. Over time, only if you never have a big event. If you're comparing it with a $500 commitment, read <a href="https://www.normaltownusa.com/p/the-500-you-pay-vs-the-deductible-you-dont/">the $500 you pay vs the deductible you don't</a> and <a href="https://www.normaltownusa.com/p/crowdhealth-cost/">what CrowdHealth costs</a>.</p>
-<h3 id="does-the-fold-bitcoin-program-work-with-black-swan">Does the Fold+ bitcoin program work with Black Swan?</h3>
-<p>CrowdHealth's program page lists Black Swan maximums, so the sweep would be based on that smaller ceiling. I explain the program in <a href="https://www.normaltownusa.com/p/crowdhealth-fold-bitcoin-savings/">CrowdHealth's bitcoin savings program</a>.</p>
-<hr class="rule">
-<p>Want to price it for your family? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/pricing?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">open CrowdHealth's pricing calculator<span class="sr-only"> (opens in a new tab)</span></a> and pick $15,000. New members get their first 3 months at $99 a month per member.</p>
 <p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
     </item>
 </channel></rss>

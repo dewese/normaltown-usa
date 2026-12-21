@@ -142,6 +142,7 @@ Hub: https://www.normaltownusa.com/health/
 
 Hub: https://www.normaltownusa.com/bitcoin/
 
+- [Bitcoin for Beginners: What I'd Tell a Friend Before They Start](https://www.normaltownusa.com/p/bitcoin-for-beginners/): Bitcoin for beginners, in plain English: build a cash cushion, size it small, buy a little at a time, learn wallets and seed phrases, and avoid the scams.
 - [Is Bitcoin Dead? What the 2026 Drop Means for Weekly Savers](https://www.normaltownusa.com/p/is-bitcoin-dead/): Is bitcoin dead? No, but it fell more than half from January to December 2026. What the drop means for weekly savers, the honest downside, and what to do.
 - [What Is the Bitcoin Halving? (And When Is the Next One?)](https://www.normaltownusa.com/p/what-is-the-bitcoin-halving/): The bitcoin halving cuts new supply in half every 210,000 blocks. Today's 3.125 reward, the April 2028 estimate, and what it does and doesn't mean for savers.
 - [Bitcoin Tax-Loss Harvesting: How It Works Before December 31](https://www.normaltownusa.com/p/bitcoin-tax-loss-harvesting/): Sell bitcoin below what you paid and the loss can cut your 2026 taxes. The $3,000 rule, the wash sale bill reaching back to September, and doing it on River.
