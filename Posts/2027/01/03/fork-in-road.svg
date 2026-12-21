@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<path class="s-ink" d="M600 1050 L600 760" stroke-width="14" stroke-linecap="round"/>
+<path class="s-ink" d="M600 760 C 600 620, 420 580, 320 440" stroke-width="14" stroke-linecap="round"/>
+<path class="s-ac" d="M600 760 C 600 620, 780 580, 880 440" stroke-width="14" stroke-linecap="round"/>
+<text class="f-ink" x="320" y="390" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">ORIGINAL</text>
+<path class="s-ink" d="M296 276 L344 324 M344 276 L296 324" stroke-width="10" stroke-linecap="round"/>
+<text class="f-ac" x="880" y="330" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">EXIT</text>
+<text class="f-ac" x="880" y="390" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">DIABETES</text>
+<text class="f-ac" x="880" y="260" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="2" text-anchor="middle">$705/MO</text>
+<text class="f-ink" x="600" y="150" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">TYPE 2 DIABETES IN 2027</text>
+</svg>

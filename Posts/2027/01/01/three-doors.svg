@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<rect class="s-ac" x="235" y="400" width="190" height="380" rx="12" stroke-width="8"/>
+<circle class="f-ac" cx="390" cy="600" r="12"/>
+<text class="f-ac" x="330" y="860" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">PHONE</text>
+<rect class="s-ink" x="505" y="400" width="190" height="380" rx="12" stroke-width="8"/>
+<circle class="f-ink" cx="660" cy="600" r="12"/>
+<text class="f-ink" x="600" y="860" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">CLINIC</text>
+<rect class="s-ink" x="775" y="400" width="190" height="380" rx="12" stroke-width="8"/>
+<circle class="f-ink" cx="930" cy="600" r="12"/>
+<text class="f-ink" x="870" y="860" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">ER</text>
+<path class="s-ink" d="M180 780 L1020 780" stroke-width="6" stroke-linecap="round"/>
+<rect class="f-ac" x="250" y="260" width="160" height="80" rx="40"/>
+<text class="f-bg" x="330" y="315" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="42" letter-spacing="2" text-anchor="middle">$129</text>
+<path class="s-ac" d="M330 340 L330 400" stroke-width="6"/>
+<text class="f-ink" x="600" y="190" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">WHERE TO GO</text>
+<text class="f-ink" x="600" y="1000" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">NO $500 FIRST, ONLINE</text>
+</svg>

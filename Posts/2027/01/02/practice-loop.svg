@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<rect class="s-ink" x="200" y="380" width="220" height="400" rx="34" stroke-width="8"/>
+<path class="s-ink" d="M270 410 L350 410" stroke-width="6" stroke-linecap="round"/>
+<circle class="s-ac" cx="310" cy="580" r="56" stroke-width="10"/>
+<text class="f-ac" x="310" y="598" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="52" letter-spacing="2" text-anchor="middle">B</text>
+<rect class="s-ink" x="780" y="360" width="240" height="440" rx="8" stroke-width="8"/>
+<text class="f-ink" x="810" y="442" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="2" text-anchor="start">1</text>
+<path class="s-ink" d="M850 430 L980 430" stroke-width="5" stroke-linecap="round"/>
+<text class="f-ink" x="810" y="502" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="2" text-anchor="start">2</text>
+<path class="s-ink" d="M850 490 L980 490" stroke-width="5" stroke-linecap="round"/>
+<text class="f-ink" x="810" y="562" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="2" text-anchor="start">3</text>
+<path class="s-ink" d="M850 550 L980 550" stroke-width="5" stroke-linecap="round"/>
+<text class="f-ink" x="810" y="622" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="2" text-anchor="start">4</text>
+<path class="s-ink" d="M850 610 L980 610" stroke-width="5" stroke-linecap="round"/>
+<text class="f-ink" x="810" y="682" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="2" text-anchor="start">5</text>
+<path class="s-ink" d="M850 670 L980 670" stroke-width="5" stroke-linecap="round"/>
+<text class="f-ink" x="810" y="742" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="2" text-anchor="start">6</text>
+<path class="s-ink" d="M850 730 L980 730" stroke-width="5" stroke-linecap="round"/>
+<path class="s-ac" d="M450 470 C 560 330, 660 330, 750 450" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ac" d="M725 420 L755 455 L710 470" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="s-ac" d="M750 700 C 660 840, 560 840, 450 700" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ac" d="M470 735 L445 695 L492 690" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="f-ink" x="600" y="320" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="2" text-anchor="middle">WRITE</text>
+<text class="f-ac" x="600" y="900" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="2" text-anchor="middle">RESTORE</text>
+<path class="s-ac" d="M567.0 960 L591.2 986.4 L637.4 931.4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="f-ink" x="310" y="860" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="2" text-anchor="middle">WALLET</text>
+<text class="f-ink" x="900" y="860" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="2" text-anchor="middle">WORDS</text>
+<text class="f-ink" x="600" y="190" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">PROVE YOUR BACKUP</text>
+</svg>

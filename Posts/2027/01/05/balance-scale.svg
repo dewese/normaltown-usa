@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<path class="s-ink" d="M600 300 L600 900" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ink" d="M440 900 L760 900" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ink" d="M260 400 L940 320" stroke-width="10" stroke-linecap="round"/>
+<circle class="f-ink" cx="600" cy="360" r="16"/>
+<path class="s-ac" d="M260 400 L180 560 M260 400 L340 560" stroke-width="5"/>
+<path class="f-ac s-ac" d="M160 560 L360 560 C 340 620, 180 620, 160 560 Z" stroke-width="8" fill-opacity="0.15"/>
+<path class="s-ink" d="M940 320 L860 480 M940 320 L1020 480" stroke-width="5"/>
+<path class="s-ink" d="M840 480 L1040 480 C 1020 540, 860 540, 840 480 Z" stroke-width="8"/>
+<path class="s-ac" d="M206.0 665 L223.6 684.2 L257.2 644.2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="s-ac" d="M276.0 665 L293.6 684.2 L327.2 644.2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="s-ink" d="M888.2 573.2 L921.8 606.8 M921.8 573.2 L888.2 606.8" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ink" d="M958.2 573.2 L991.8 606.8 M991.8 573.2 L958.2 606.8" stroke-width="10" stroke-linecap="round"/>
+<text class="f-ac" x="260" y="760" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">PROS</text>
+<text class="f-ink" x="940" y="680" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">CONS</text>
+<text class="f-ink" x="600" y="200" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">WEIGH BOTH SIDES</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<rect class="f-ac s-ac" x="110" y="520" width="170" height="160" rx="18" stroke-width="8"/>
+<path class="s-ac" d="M140 520 L140 450 A55 55 0 0 1 250 450 L250 520" stroke-width="12"/>
+<circle class="f-bg" cx="195" cy="590" r="14"/>
+<text class="f-ac" x="195" y="760" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="2" text-anchor="middle">NETWORK</text>
+<rect class="s-ink" x="380" y="520" width="170" height="160" rx="18" stroke-width="8" />
+<path class="s-ink" d="M410 520 L410 430 A55 55 0 0 1 520 430 L520 460" stroke-width="12" stroke-linecap="round"/>
+<circle class="f-ink" cx="465" cy="590" r="14"/>
+<text class="f-ink" x="465" y="760" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="2" text-anchor="middle">PRICE</text>
+<rect class="s-ink" x="650" y="520" width="170" height="160" rx="18" stroke-width="8" />
+<path class="s-ink" d="M680 520 L680 430 A55 55 0 0 1 790 430 L790 460" stroke-width="12" stroke-linecap="round"/>
+<circle class="f-ink" cx="735" cy="590" r="14"/>
+<text class="f-ink" x="735" y="760" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="2" text-anchor="middle">COMPANY</text>
+<rect class="s-ink" x="920" y="520" width="170" height="160" rx="18" stroke-width="8" />
+<path class="s-ink" d="M950 520 L950 430 A55 55 0 0 1 1060 430 L1060 460" stroke-width="12" stroke-linecap="round"/>
+<circle class="f-ink" cx="1005" cy="590" r="14"/>
+<text class="f-ink" x="1005" y="760" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" letter-spacing="2" text-anchor="middle">YOU</text>
+<text class="f-ink" x="600" y="220" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="56" letter-spacing="2" text-anchor="middle">IS BITCOIN SAFE?</text>
+<text class="f-ink" x="600" y="960" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="2" text-anchor="middle">FOUR DIFFERENT ANSWERS</text>
+</svg>

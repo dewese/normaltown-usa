@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<path class="s-ink" d="M180 260 L1020 260" stroke-width="8" stroke-linecap="round"/>
+<path class="s-ink" d="M330 260 L330 330" stroke-width="8"/>
+<path class="s-ac" d="M330 360 L330 520" stroke-width="12" stroke-linecap="round" stroke-dasharray="4 26"/>
+<path class="s-ac" d="M230 560 L255 860 L405 860 L430 560" stroke-width="8" stroke-linejoin="round"/>
+<path class="f-ac" d="M236 600 L255 852 L405 852 L424 600 Z"/>
+<text class="f-ac" x="330" y="940" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">MATCH</text>
+<path class="s-ink" d="M500 560 L525 860 L675 860 L700 560" stroke-width="8" stroke-linejoin="round"/>
+<text class="f-ink" x="600" y="940" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">IRA</text>
+<path class="s-ink" d="M770 560 L795 860 L945 860 L970 560" stroke-width="8" stroke-linejoin="round"/>
+<text class="f-ink" x="870" y="940" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">401(K)</text>
+<text class="f-ink" x="600" y="180" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="48" letter-spacing="2" text-anchor="middle">FILL THE FREE ONE FIRST</text>
+<text class="f-ink" x="600" y="1060" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="44" letter-spacing="2" text-anchor="middle">2027: $25,500 / $7,500</text>
+</svg>
