@@ -5,8 +5,48 @@
     <atom:link href="https://www.normaltownusa.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 -0400</lastBuildDate>
     <item>
+      <title>ACA Subsidy Income Limits for 2027, by Household Size</title>
+      <link>https://www.normaltownusa.com/p/aca-subsidy-income-limits-2027/</link>
+      <guid isPermaLink="true">https://www.normaltownusa.com/p/aca-subsidy-income-limits-2027/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 -0400</pubDate>
+      <dc:creator>David Dewese</dc:creator>
+      <category>Money</category>
+      <description>2027 ACA subsidy income limits: 100% to 400% of the 2026 poverty line. $21,640 to $86,560 for two, $33,000 to $132,000 for four. Table and deadlines.</description>
+      <content:encoded><![CDATA[<p><strong>In short:</strong> For 2027 marketplace coverage, you can get a premium tax credit if your household income is between 100% and 400% of the 2026 federal poverty guidelines. For a family of four that's $33,000 to $132,000. For a couple it's $21,640 to $86,560. Over 400%, the subsidy is zero, and open enrollment ends January 15.</p><p>The search I keep seeing this month is "ACA subsidy income limits 2027," often with "family of 2" tacked on the end. That makes sense. The extra subsidies from 2021 to 2025 are gone, so the income line matters again.</p>
+<p>Here are the ACA subsidy income limits for 2027 in one table, how to figure out which row you're in, and what to do if you're close to the line.</p>
+<h2 id="the-2027-aca-subsidy-income-limits">The 2027 ACA subsidy income limits</h2>
+<p>Marketplace savings use the prior year's poverty guidelines. So 2027 coverage is measured against the 2026 numbers. Here they are for the 48 contiguous states and DC:</p>
+<div class="table-wrap"><table><thead><tr><th>Household size</th><th>100% (floor)</th><th>138% (Medicaid line in expansion states)</th><th>400% (subsidy cliff)</th></tr></thead><tbody><tr><td>1</td><td>$15,960</td><td>$22,025</td><td>$63,840</td></tr><tr><td>2</td><td>$21,640</td><td>$29,863</td><td>$86,560</td></tr><tr><td>3</td><td>$27,320</td><td>$37,702</td><td>$109,280</td></tr><tr><td>4</td><td>$33,000</td><td>$45,540</td><td>$132,000</td></tr><tr><td>5</td><td>$38,680</td><td>$53,378</td><td>$154,720</td></tr><tr><td>6</td><td>$44,360</td><td>$61,217</td><td>$177,440</td></tr></tbody></table></div>
+<p>Add $5,680 to the 100% column for each person past eight. Alaska and Hawaii have higher guidelines, so their limits are higher too.</p>
+<p>What the columns mean, per HealthCare.gov:</p>
+<ul><li><strong>Between 100% and 400%:</strong> you can get the premium tax credit, in every state.</li><li><strong>Below 138%:</strong> you may qualify for Medicaid instead, if your state expanded Medicaid.</li><li><strong>Below 100%:</strong> you probably won't get marketplace savings, but may qualify for Medicaid.</li></ul>
+<h2 id="who-counts-in-your-household">Who counts in your household</h2>
+<p>Count yourself, your spouse if you're married, and everyone you'll claim as a tax dependent. That includes people who don't need coverage. A couple with two kids is a household of four even if the kids are on a parent's employer plan.</p>
+<h2 id="what-counts-as-income">What counts as income</h2>
+<p>HealthCare.gov says to start with your adjusted gross income, which is line 11 on Form 1040, and update it for changes you expect in 2027. The subsidy is based on your guess for the year you want coverage, not last year's number.</p>
+<p>It's like guessing your grocery bill for next year. You can use this year's receipts as a starting point, but if you know a raise or a new baby is coming, you adjust.</p>
+<p>If your real income ends up higher than your guess, you can owe some or all of the advance credit back when you file. The IRS reconciles it on Form 8962. So guess honestly, and update your application if your income changes during the year.</p>
+<h2 id="if-you-re-right-near-400">If you're right near 400%</h2>
+<p>This is where a little planning pays. The cliff is a hard line. A family of four at $131,500 can get a credit. At $132,500, the credit is zero.</p>
+<p>Adjustments that lower your adjusted gross income can move you back under. HealthCare.gov mentions traditional IRA contributions as one example. Pre-tax retirement contributions through work and HSA contributions also lower it. A tax pro can tell you which of those apply to you.</p>
+<p>If you're well over the line, there's no trick that fixes it. That's when people start looking at alternatives. I compared one in <a href="https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/">CrowdHealth vs Obamacare, by the numbers</a>, including who should stay on a marketplace plan anyway.</p>
+<h2 id="the-dates-that-matter">The dates that matter</h2>
+<ul><li><strong>January 15, 2027:</strong> open enrollment ends for HealthCare.gov states. After that you need a special enrollment period.</li><li><strong>February 1, 2027:</strong> coverage starts if you enroll between December 16 and January 15 and pay the first premium.</li><li>Some states run their own exchange with different deadlines. Check yours.</li></ul>
+<p>If Congress changes the subsidy rules, HealthCare.gov's numbers win over this table. As of mid-December 2026, it still lists the 100% to 400% range.</p>
+<h2 id="questions-i-get-about-this">Questions I get about this</h2>
+<h3 id="what-is-the-aca-subsidy-income-limit-for-a-family-of-2-in-20">What is the ACA subsidy income limit for a family of 2 in 2027?</h3>
+<p>$86,560, which is 400% of the 2026 poverty guideline for two people ($21,640). Below $21,640 you generally don't qualify for marketplace savings, but may qualify for Medicaid.</p>
+<h3 id="what-is-the-income-limit-for-a-family-of-4">What is the income limit for a family of 4?</h3>
+<p>$132,000 for 2027 coverage in the 48 contiguous states and DC.</p>
+<h3 id="is-there-still-an-aca-subsidy-cliff-in-2027">Is there still an ACA subsidy cliff in 2027?</h3>
+<p>Yes. The enhanced subsidies that removed the cliff ended after 2025, and as of mid-December 2026 the 400% limit is back.</p>
+<h3 id="do-the-2027-poverty-guidelines-change-these-numbers">Do the 2027 poverty guidelines change these numbers?</h3>
+<p>Not for 2027 marketplace coverage. Marketplace savings use the prior year's guidelines. New guidelines usually come out in late January or early February, and those apply to Medicaid and to 2028 marketplace coverage.</p>
+<hr class="rule">
+<p><em>I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is medical, tax, or financial advice. I'm a regular guy who did the homework, sharing what I learned. Check HealthCare.gov or your state's exchange and talk to a tax pro about your situation.</em></p>]]></content:encoded>
+    </item><item>
       <title>CrowdHealth Member Commitment Level: The $500 Rule, Explained</title>
       <link>https://www.normaltownusa.com/p/crowdhealth-member-commitment/</link>
       <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-member-commitment/</guid>
@@ -1279,44 +1319,5 @@
 <hr class="rule">
 <p>Want to read the emergency rules yourself? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">read CrowdHealth's member guide<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
 <p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
-    </item><item>
-      <title>Lightning: Bitcoin&#x27;s Express Lane</title>
-      <link>https://www.normaltownusa.com/p/what-is-the-lightning-network/</link>
-      <guid isPermaLink="true">https://www.normaltownusa.com/p/what-is-the-lightning-network/</guid>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 -0400</pubDate>
-      <dc:creator>David Dewese</dc:creator>
-      <category>Bitcoin</category>
-      <description>The Lightning Network makes small bitcoin payments fast and cheap. How channels work, how River sends and receives either way, and why savings stay on-chain.</description>
-      <content:encoded><![CDATA[<p><strong>In short:</strong> The Lightning Network is a second layer built on top of bitcoin that makes small payments fast and cheap. Instead of recording every payment on bitcoin's main ledger, Lightning lets payments zip back and forth and only settles up on the main ledger now and then. River's app can send and receive over Lightning or the regular way. Lightning is for spending-sized amounts. Long-term savings still belong in the slow, safe lane.</p><p>You don't need Lightning to save in bitcoin. I don't use it for my weekly buys. But you'll hear the word a lot, and it's worth knowing what it is in plain English.</p>
-<h2 id="the-toll-tag">The toll tag</h2>
-<p>Picture a toll road. The old way, every car stops at the booth, rolls down the window, and pays. It works. It's also slow, and when traffic's heavy, the line backs up.</p>
-<p>Then toll tags came along. You set up an account once, stick a little tag on your windshield, and drive through the express lane without stopping. The tolls add up in the background and settle with your account later.</p>
-<p>Bitcoin's main network is the booth. Lightning is the toll tag.</p>
-<h2 id="the-main-road-on-chain">The main road: on-chain</h2>
-<p>Every regular bitcoin payment gets written into the <strong>blockchain</strong>, which is bitcoin's public record book. Everyone running bitcoin keeps a copy. That's what makes it so hard to cheat. It's also why it's slow on purpose. New pages get added about every ten minutes, and there's only so much room on each page.</p>
-<p>When the road is busy, people pay higher <strong>network fees</strong> to get their payment on the next page. Those fees go to <strong>miners</strong>, the folks who add the pages. A regular payment like this is called <strong>on-chain</strong>.</p>
-<p>For moving a chunk of savings to your own wallet, on-chain is great. You do it once in a while, and you want the strongest settlement there is.</p>
-<p>For buying a coffee? Waiting and paying a fee for a $5 purchase makes no sense.</p>
-<h2 id="the-express-lane-lightning">The express lane: Lightning</h2>
-<p>Lightning sits on top of bitcoin. Two parties open a <strong>channel</strong>, which is like a shared tab, by putting some bitcoin into it with one on-chain transaction. After that, they can send payments back and forth inside the channel as often as they want, almost instantly, without writing each one into the record book. When they're done, they close the channel and the final balance gets recorded on-chain.</p>
-<p>Channels link together into a network. So you don't need a direct channel with the coffee shop. Your payment hops through other channels to get there.</p>
-<p>To get paid on Lightning, you usually share an <strong>invoice</strong>, which is a long code or QR code that says how much and where. The sender scans it and pays.</p>
-<h2 id="how-it-works-on-river">How it works on River</h2>
-<p>River's wallet lets you send and receive bitcoin either way, on-chain or over Lightning, as of October 2026. When you receive, you pick which kind of request to make. When you send, you scan or paste what the other person gave you.</p>
-<p>My own savings setup stays on the main road. I buy weekly on River, and River auto-withdraws to my cold storage hardware wallet on-chain once my balance hits an amount I picked. I wrote about that in <a href="https://www.normaltownusa.com/p/bitcoin-auto-withdrawals/">Auto-Withdrawals</a>. Lightning is the tool you'd reach for when you want to send a small amount fast, like paying a friend back.</p>
-<h2 id="the-honest-part">The honest part</h2>
-<p>Lightning is built for spending money, not savings. It's the express lane, not the parking garage. Most Lightning wallets are online, which makes them handier and more exposed. Keep big amounts on-chain in storage you control.</p>
-<p>Lightning is newer and more complicated under the hood than regular bitcoin. If something goes wrong, there's no bank to call.</p>
-<p>And Lightning doesn't change the price. Bitcoin swings hard and can stay down for years. River is also a company with its own risks. Only put in money you can leave alone.</p>
-<h2 id="questions-i-get-about-this">Questions I get about this</h2>
-<h3 id="is-lightning-a-different-coin">Is Lightning a different coin?</h3>
-<p>No. It's the same bitcoin, moving on a faster layer on top of the main network. That's different from the thousands of other coins out there, which I cover in <a href="https://www.normaltownusa.com/p/bitcoin-vs-crypto/">Bitcoin vs. Crypto</a>.</p>
-<h3 id="do-i-need-lightning-to-save-in-bitcoin">Do I need Lightning to save in bitcoin?</h3>
-<p>No. If you're buying a little each week and holding, you may never use it. It's handy for sending small amounts quickly.</p>
-<h3 id="can-i-send-lightning-to-someone-who-doesn-t-use-river">Can I send Lightning to someone who doesn't use River?</h3>
-<p>Yes. Lightning works between different wallets, as long as theirs supports it. They give you an invoice, and you pay it.</p>
-<hr class="rule">
-<p>Want to try sending a few sats over Lightning? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
-<p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
     </item>
 </channel></rss>
