@@ -43,6 +43,7 @@ Hub: https://www.normaltownusa.com/money/
 
 Hub: https://www.normaltownusa.com/health/
 
+- [Can You Use an HSA With CrowdHealth? What Works and What Doesn't](https://www.normaltownusa.com/p/crowdhealth-hsa/): You can spend existing HSA money on bills inside CrowdHealth's $500 member commitment, but not on the fee or crowdfunding, and you can't add new money.
 - [CrowdHealth Member Commitment Level: The $500 Rule, Explained](https://www.normaltownusa.com/p/crowdhealth-member-commitment/): CrowdHealth's member commitment is $500 per health event ($3,000 pregnancy, $15,000 Black Swan). It doesn't reset in January. What counts as one event.
 - [How Does CrowdHealth Make Money? Where Your Monthly Payment Goes](https://www.normaltownusa.com/p/how-does-crowdhealth-make-money/): How does CrowdHealth make money? From the flat $65 advocacy fee, not a cut of crowdfunding. Where each dollar goes, the other fees, and the honest catch.
 - [CrowdHealth Requirements: Age, Weight, and Tobacco Rules to Join](https://www.normaltownusa.com/p/crowdhealth-requirements/): CrowdHealth requirements: under 65, no tobacco, and a 220/260 lb weight limit (CA and NY exceptions). Plus pre-existing, pregnancy and payment rules.
