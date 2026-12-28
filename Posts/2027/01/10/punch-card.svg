@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style><rect class="f-bg" width="1200" height="1200"/><rect class="s-ink" x="180" y="340" width="720" height="460" rx="24" stroke-width="8"/>
+<circle class="f-ink" cx="280" cy="450" r="34"/>
+<circle class="f-ink" cx="410" cy="450" r="34"/>
+<circle class="f-ink" cx="540" cy="450" r="34"/>
+<circle class="f-ink" cx="670" cy="450" r="34"/>
+<circle class="f-ink" cx="800" cy="450" r="34"/>
+<circle class="f-ink" cx="280" cy="570" r="34"/>
+<circle class="f-ink" cx="410" cy="570" r="34"/>
+<circle class="f-ink" cx="540" cy="570" r="34"/>
+<circle class="f-ink" cx="670" cy="570" r="34"/>
+<circle class="f-ink" cx="800" cy="570" r="34"/>
+<circle class="f-ink" cx="280" cy="690" r="34"/>
+<circle class="f-ink" cx="410" cy="690" r="34"/>
+<circle class="s-ink" cx="540" cy="690" r="34" stroke-width="6"/>
+<circle class="s-ink" cx="670" cy="690" r="34" stroke-width="6"/>
+<circle class="s-ink" cx="800" cy="690" r="34" stroke-width="6"/>
+<circle class="s-ac" cx="1010" cy="570" r="44" stroke-width="8" stroke-dasharray="14 10"/><text class="f-ac" x="1010" y="590" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="56" text-anchor="middle">?</text><text class="f-ink" x="540" y="260" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="48" text-anchor="middle">15 VISITS PER EVENT</text><text class="f-ac" x="1010" y="690" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="30" text-anchor="middle">REVIEW</text></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style><rect class="f-bg" width="1200" height="1200"/>
+<rect class="s-ink" x="140" y="480" width="200" height="200" rx="20" stroke-width="8"/>
+<text class="f-ink" x="240" y="600" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="64" text-anchor="middle">₿</text>
+<path class="s-ac" d="M340 580 C420 480 500 680 580 580 S740 480 820 580" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ac" d="M790 545 L830 580 L790 615" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="f-ac" x="880" y="560" width="200" height="160" rx="18"/>
+<path class="s-ac" d="M920 560 L920 500 A60 60 0 0 1 1040 500 L1040 560" stroke-width="14"/>
+<circle class="f-bg" cx="980" cy="630" r="18"/>
+<text class="f-ink" x="240" y="760" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="34" text-anchor="middle">WEEKLY BUY</text>
+<text class="f-ac" x="980" y="800" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="34" text-anchor="middle">MY WALLET</text>
+<text class="f-ink" x="600" y="380" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="44" text-anchor="middle">BUY, THEN WITHDRAW</text>
+</svg>

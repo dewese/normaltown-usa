@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style><rect class="f-bg" width="1200" height="1200"/>
+<rect class="s-ink" x="200" y="380" width="800" height="480" rx="20" stroke-width="8"/>
+<path class="s-ink" d="M200 400 L600 660 L1000 400" stroke-width="8" stroke-linejoin="round"/>
+<line class="s-ac" x1="160" y1="760" x2="1040" y2="760" stroke-width="8" stroke-dasharray="26 18"/>
+<circle class="s-ac" cx="1000" cy="700" r="34" stroke-width="8"/><circle class="s-ac" cx="1000" cy="820" r="34" stroke-width="8"/>
+<path class="s-ac" d="M1028 716 L900 776 M1028 804 L900 744" stroke-width="8" stroke-linecap="round"/>
+<text class="f-ink" x="600" y="300" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="48" text-anchor="middle">COLLECTIONS</text>
+<text class="f-ac" x="600" y="980" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="40" text-anchor="middle">NEGOTIATE IN WRITING</text>
+</svg>

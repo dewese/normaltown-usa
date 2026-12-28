@@ -147,7 +147,8 @@ CH_HUB_GROUPS = [
         "what-crowdhealth-doesnt-cover", "crowdhealth-dental", "six-routine-visits-one-covered",
         "the-fine-print-that-catches-new-members", "health-sharing-and-prescriptions",
         "having-a-baby-on-crowdhealth", "maternity-on-health-sharing", "crowdhealth-therapy",
-        "crowdhealth-annual-wellness", "crowdhealth-diabetes"]),
+        "crowdhealth-annual-wellness", "crowdhealth-diabetes",
+        "crowdhealth-physical-therapy", "crowdhealth-prescriptions"]),
     ("Real member stories", [
         "cancer-a-few-months-after-joining", "his-heart-stopped-for-four-minutes", "the-240000-nicu-bill",
         "one-heart-procedure-three-prices", "toddler-medevac-30000-in-bills", "the-freak-accident",
@@ -171,7 +172,8 @@ CH_HUB_GROUPS = [
         "switching-to-health-sharing-first-90-days", "why-bitcoiners-like-crowdhealth",
         "crowdhealth-states", "crowdhealth-and-insurance-at-the-same-time", "how-to-cancel-crowdhealth",
         "crowdhealth-at-65-medicare", "is-crowdhealth-christian", "crowdhealth-requirements",
-        "crowdhealth-open-enrollment", "crowdhealth-pros-and-cons"]),
+        "crowdhealth-open-enrollment", "crowdhealth-pros-and-cons",
+        "health-insurance-alternatives", "crowdhealth-alternatives"]),
 ]
 CH_HUB_MARKER = "<!-- crowdhealth-index -->"
 

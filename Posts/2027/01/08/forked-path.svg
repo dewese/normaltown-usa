@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style><rect class="f-bg" width="1200" height="1200"/>
+<path class="s-ink" d="M600 1000 L600 700" stroke-width="10" stroke-linecap="round"/>
+<path class="s-ink" d="M600 700 Q600 560 260 380" stroke-width="8" stroke-linecap="round"/>
+<path class="s-ink" d="M600 700 Q600 520 450 300" stroke-width="8" stroke-linecap="round"/>
+<path class="s-ink" d="M600 700 Q600 520 750 300" stroke-width="8" stroke-linecap="round"/>
+<path class="s-ac" d="M600 700 Q600 560 940 380" stroke-width="12" stroke-linecap="round"/>
+<circle class="s-ink" cx="260" cy="380" r="22" stroke-width="6"/><circle class="s-ink" cx="450" cy="300" r="22" stroke-width="6"/><circle class="s-ink" cx="750" cy="300" r="22" stroke-width="6"/><circle class="f-ac" cx="940" cy="380" r="30"/>
+<text class="f-ink" x="260" y="320" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="32" text-anchor="middle">FAITH</text>
+<text class="f-ink" x="600" y="220" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="32" text-anchor="middle">IUA</text>
+<text class="f-ac" x="960" y="320" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="32" text-anchor="middle">$500 / EVENT</text>
+<text class="f-ink" x="600" y="1090" font-family="Manrope, Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="44" text-anchor="middle">ALTERNATIVES</text>
+</svg>
