@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<rect class="f-bg" width="1200" height="1200"/>
+<rect class="s-ink" x="160" y="300" width="460" height="600" rx="16" stroke-width="8"/>
+<text class="f-ink" x="390" y="390" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="44">1099-DA</text>
+<path class="s-ink" stroke-width="6" stroke-linecap="round" d="M220 460 L560 460 M220 520 L480 520"/>
+<rect class="s-ac" x="220" y="600" width="340" height="200" rx="10" stroke-width="10"/>
+<text class="f-ac" x="390" y="660" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="30">BASIS</text>
+<text class="f-ac" x="390" y="760" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="80">?</text>
+<circle class="s-ink" cx="860" cy="400" r="70" stroke-width="8"/>
+<text class="f-ink" x="860" y="415" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="36">BTC</text>
+<rect class="s-ink" x="770" y="700" width="180" height="130" rx="16" stroke-width="8"/>
+<text class="f-ink" x="860" y="780" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="28">WALLET</text>
+<path class="s-ac" stroke-width="8" stroke-linecap="round" d="M820 490 L820 680 M800 660 L820 690 L840 660"/>
+<path class="s-ac" stroke-width="8" stroke-linecap="round" stroke-dasharray="16 12" d="M900 680 L900 490 M880 510 L900 480 L920 510"/>
+<text class="f-ink" x="600" y="1010" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-weight="800" letter-spacing="1" text-anchor="middle" font-size="32">MOVED OUT AND BACK = NO BASIS</text>
+</svg>

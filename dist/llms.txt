@@ -147,6 +147,7 @@ Hub: https://www.normaltownusa.com/health/
 
 Hub: https://www.normaltownusa.com/bitcoin/
 
+- [Form 1099-DA: The New Bitcoin Tax Form, Explained for Normal People](https://www.normaltownusa.com/p/form-1099-da-bitcoin/): Form 1099-DA reports bitcoin sales. For 2026 sales it shows cost basis only for covered bitcoin, so self-custody savers must keep their own records.
 - [Bitcoin Savings Account: What It Really Means (and the Risk in "Interest")](https://www.normaltownusa.com/p/bitcoin-savings-account/): A bitcoin savings account means either holding bitcoin or earning interest by lending it out. What BlockFi and Celsius showed about that risk, and no FDIC.
 - [Bitcoin for Beginners: What I'd Tell a Friend Before They Start](https://www.normaltownusa.com/p/bitcoin-for-beginners/): Bitcoin for beginners, in plain English: build a cash cushion, size it small, buy a little at a time, learn wallets and seed phrases, and avoid the scams.
 - [Is Bitcoin Dead? What the 2026 Drop Means for Weekly Savers](https://www.normaltownusa.com/p/is-bitcoin-dead/): Is bitcoin dead? No, but it fell more than half from January to December 2026. What the drop means for weekly savers, the honest downside, and what to do.

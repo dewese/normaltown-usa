@@ -5,8 +5,51 @@
     <atom:link href="https://www.normaltownusa.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 -0400</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 -0400</lastBuildDate>
     <item>
+      <title>Form 1099-DA: The New Bitcoin Tax Form, Explained for Normal People</title>
+      <link>https://www.normaltownusa.com/p/form-1099-da-bitcoin/</link>
+      <guid isPermaLink="true">https://www.normaltownusa.com/p/form-1099-da-bitcoin/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 -0400</pubDate>
+      <dc:creator>David Dewese</dc:creator>
+      <category>Bitcoin</category>
+      <description>Form 1099-DA reports bitcoin sales. For 2026 sales it shows cost basis only for covered bitcoin, so self-custody savers must keep their own records.</description>
+      <content:encoded><![CDATA[<p><strong>In short:</strong> Form 1099-DA is the tax form US crypto brokers send when you sell or spend bitcoin through them. Starting with 2026 sales, it must show your cost basis, but only for bitcoin you bought after 2025 and kept in that same account. If you moved bitcoin to your own wallet and back, or bought it before 2026, the basis box can be blank, and it's on you to report the right number.</p><p>Early next year, a lot of people who sold some bitcoin in 2026 will open a tax form they've never seen. It's called Form 1099-DA, and it's the bitcoin version of the 1099-B you get from a stock brokerage.</p>
+<p>If you only bought and held, you can relax. If you sold, spent or swapped any, here's what Form 1099-DA shows, what it leaves out, and why self-custody savers like me need to keep their own records.</p>
+<h2 id="what-form-1099-da-is">What Form 1099-DA is</h2>
+<p>The "DA" stands for digital assets. Brokers file it with the IRS and send you a copy for each sale they handled.</p>
+<p>The IRS phased it in:</p>
+<ul><li><strong>2025 sales:</strong> brokers report gross proceeds (what you sold for).</li><li><strong>2026 sales and later:</strong> brokers still report proceeds for everything, and must also report your <strong>cost basis</strong> (what you paid) for "covered" bitcoin.</li></ul>
+<p>The forms for 2026 sales arrive in early 2027, in time for this tax season.</p>
+<h2 id="if-you-only-bought-and-held">If you only bought and held</h2>
+<p>Buying bitcoin with dollars and holding it isn't a taxable event. The IRS says you can answer "No" to the digital asset question on your return if all you did was buy with dollars. Moving bitcoin between your own wallets and accounts generally doesn't count either.</p>
+<p>So a weekly saver who never sold anything shouldn't expect a 1099-DA, and doesn't owe tax on the bitcoin itself. One small exception: if you paid a network fee in bitcoin to move it, the IRS treats that fee as a transaction. It's tiny, but tax software may ask.</p>
+<h2 id="covered-vs-noncovered-the-part-that-matters">Covered vs noncovered: the part that matters</h2>
+<p>This is where most of the confusion will come from. The IRS instructions split your bitcoin into two buckets.</p>
+<p><strong>Covered:</strong> bitcoin bought after 2025, in an account where the broker held it for you, and kept in that account until the broker sold it. For these, the form must show your basis.</p>
+<p><strong>Noncovered:</strong> everything else, including:</p>
+<ul><li>Bitcoin bought before 2026.</li><li>Bitcoin you <strong>transferred in</strong> to the broker from somewhere else.</li></ul>
+<p>For noncovered bitcoin, the broker reports what you sold for, but can leave the basis box blank and check box 9.</p>
+<p>Think of it like a coat check. If you hand the attendant your coat and pick it up later, they know exactly which coat is yours. If you take it home for a year and bring it back, they just see a coat. They have no idea what you paid for it.</p>
+<h2 id="why-this-matters-for-self-custody-savers">Why this matters for self-custody savers</h2>
+<p>I buy bitcoin weekly on River and auto-withdraw it to my own hardware wallet, which I described in <a href="https://www.normaltownusa.com/p/bitcoin-auto-withdrawals/">auto-withdrawals</a>. That's great for safety. For this form, it means:</p>
+<ul><li>If I ever send bitcoin back to an exchange to sell it, it arrives as <strong>transferred in</strong>. That makes it noncovered.</li><li>The 1099-DA may show what I sold for, with no basis.</li><li>If I or my tax software treat a blank basis as zero, I'd pay tax on the whole sale amount instead of just the gain.</li></ul>
+<p>The fix is boring: keep your own records. Every buy, date, amount and price. Most brokers let you download a CSV of your history. Save one every January, before you forget. I covered the record-keeping basics in <a href="https://www.normaltownusa.com/p/bitcoin-taxes-plain-english/">bitcoin taxes without the headache</a>.</p>
+<h2 id="what-to-do-when-your-1099-da-arrives">What to do when your 1099-DA arrives</h2>
+<ol><li><strong>Check the sales match your records.</strong> Dates, amounts, proceeds.</li><li><strong>Look at box 9 and the basis box.</strong> If box 9 is checked or basis is blank, you'll need your own cost basis.</li><li><strong>Never accept a $0 basis</strong> unless you really paid nothing.</li><li><strong>Use the same lots your broker used,</strong> or tell your tax pro if you identified different ones.</li><li><strong>If you sold at a loss,</strong> it can offset gains. I explained that in <a href="https://www.normaltownusa.com/p/bitcoin-tax-loss-harvesting/">bitcoin tax-loss harvesting</a>.</li></ol>
+<h2 id="questions-i-get-about-this">Questions I get about this</h2>
+<h3 id="will-i-get-a-1099-da-if-i-didn-t-sell-any-bitcoin">Will I get a 1099-DA if I didn't sell any bitcoin?</h3>
+<p>Generally no. The form reports sales and other dispositions. Buying and holding doesn't create one.</p>
+<h3 id="why-is-the-cost-basis-blank-on-my-1099-da">Why is the cost basis blank on my 1099-DA?</h3>
+<p>Usually because the bitcoin was noncovered: bought before 2026, or transferred in from another wallet or exchange. You still have to report your real basis on your return.</p>
+<h3 id="does-moving-bitcoin-to-my-own-wallet-trigger-taxes">Does moving bitcoin to my own wallet trigger taxes?</h3>
+<p>Moving between wallets and accounts you own generally isn't taxable, per the IRS. A network fee paid in bitcoin counts as a small transaction.</p>
+<h3 id="do-i-need-a-tax-pro-for-this">Do I need a tax pro for this?</h3>
+<p>If you sold a little, good tax software and clean records may be enough. If you have years of weekly buys across several wallets, a tax pro who knows digital assets is worth it.</p>
+<hr class="rule">
+<p>Want to start saving in bitcoin with clean records from day one? <a href="https://river.com/signup?r=EYL3QNCO" target="_blank" rel="noopener nofollow sponsored">Open a River account with my link<span class="sr-only"> (opens in a new tab)</span></a>. It's an affiliate link: when you buy your first $100, we each get $5 in bitcoin, then $15 more each at $1,000 and $80 more each at $10,000, up to $100 apiece. River isn't available in every state.</p>
+<p><em>Bitcoin's price swings hard and can stay down for years, so only use money you can leave alone. I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>. Nothing here is financial, tax, or legal advice. I'm a regular guy who did the homework, sharing what I learned. You make your own calls.</em></p>]]></content:encoded>
+    </item><item>
       <title>CrowdHealth Annual Wellness in 2027: What the $300 Pays For</title>
       <link>https://www.normaltownusa.com/p/crowdhealth-annual-wellness/</link>
       <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-annual-wellness/</guid>
@@ -1281,50 +1324,6 @@
 <p>No action needed. It's $5 more per member per month, starting January 1, 2027. Just update your budget.</p>
 <hr class="rule">
 <p>Want the 2027 changes straight from the source? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/member-guide-updates?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">read CrowdHealth's 2027 member guide updates<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
-<p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
-    </item><item>
-      <title>The CrowdHealth Member Tools That Save Money Before a Bill</title>
-      <link>https://www.normaltownusa.com/p/crowdhealth-member-tools/</link>
-      <guid isPermaLink="true">https://www.normaltownusa.com/p/crowdhealth-member-tools/</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 -0400</pubDate>
-      <dc:creator>David Dewese</dc:creator>
-      <category>Health</category>
-      <description>CrowdHealth&#x27;s member tools in the order to use them: Care Advocate first, Find a Doc, cash prices, the Rx discount card, virtual care, then bill negotiation.</description>
-      <content:encoded><![CDATA[<p><strong>In short:</strong> The biggest savings on CrowdHealth happen before a bill exists. Call your Care Advocate before any scheduled lab, scan, or surgery, use Find a Doc and the cash price, show the prescription discount card, and try a virtual visit first. Bill negotiation is there for after, but it's the backup plan, not the main one.</p><p>Most people learn about CrowdHealth's member tools the way they learn about their car's spare tire: when they need it. That's backwards. Most of these tools save the most money when you use them before you've had the care, not after.</p>
-<p>My family of four canceled an expensive insurance plan and has been on CrowdHealth since 2022. Here are the tools, in the order I'd reach for them.</p>
-<h2 id="1-your-care-advocate-first">1. Your Care Advocate, first</h2>
-<p>CrowdHealth pairs every member with a dedicated Care Advocate, and its member tools page says it's the same person every time. Think of them as your first phone call, not your last.</p>
-<p>The member guide is specific about this. Before any scheduled diagnostic, lab, imaging, or other planned test, contact your Care Advocate. They can help you shop and, when one's available, connect you with a discount voucher for the same service nearby. For a scheduled surgery, call in advance so they have time to help you compare prices.</p>
-<p>One thing to be clear on: a Care Advocate guides and teaches. They won't make the calls or payments for you. You ask for the cash price, request the itemized bill, upload it, and pay the provider. Think coach, not caddie. If you want that coach on your side, you can <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">join with my code NORMAL<span class="sr-only"> (opens in a new tab)</span></a>.</p>
-<p>I explain what that relationship looks like day to day in <a href="https://www.normaltownusa.com/p/what-a-care-advocate-actually-does/">what a Care Advocate actually does</a>.</p>
-<h2 id="2-find-a-doc">2. Find a Doc</h2>
-<p>You pick any doctor, so you can keep your own. If you need a new one, CrowdHealth's Find a Doc service taps a nationwide database of doctors, many vetted by CrowdHealth or recommended by members. A good doctor who's friendly to cash patients can save you more than any coupon.</p>
-<h2 id="3-the-cash-price-asked-out-loud">3. The cash price, asked out loud</h2>
-<p>As a CrowdHealth member you're a self-pay patient. The member guide says self-pay discounts run from 25% to 85% off normal billed charges. But you usually have to ask. Same blood test, wildly different price, depending on where you go. I wrote about that in <a href="https://www.normaltownusa.com/p/why-the-same-blood-test-costs-different/">why the same blood test costs different</a>.</p>
-<h2 id="4-the-prescription-discount-card">4. The prescription discount card</h2>
-<p>CrowdHealth partners with MedalistRx, and your discount card lives in the app. For a prescription to be crowdfunded as part of a health event, the guide says you have to use the discount and pick the generic when there is one. Prescriptions tied to a health event can be crowdfunded for up to 12 consecutive months. Long-term prescriptions aren't eligible. More in <a href="https://www.normaltownusa.com/p/health-sharing-and-prescriptions/">how prescriptions work</a>.</p>
-<h2 id="5-a-virtual-visit-before-a-waiting-room">5. A virtual visit before a waiting room</h2>
-<p>Unlimited virtual care through HealthTap is in the app. For a cold, a rash, or a "should I worry about this?" question, start there. Starting January 1, 2027, virtual visits from any licensed provider can be crowdfunded up to $129 per visit without meeting the $500 first.</p>
-<h2 id="6-the-free-ish-stuff-you-already-paid-for">6. The free-ish stuff you already paid for</h2>
-<ul><li><strong>Annual wellness:</strong> up to $300, with the $500 commitment waived. In 2026 it's one preventive service. Starting January 1, 2027, it can be several, up to $300 combined.</li><li><strong>Quarterly specials:</strong> discounted tests insurance often skips. Past specials included CAC scores, gut health tests, DEXA scans, fasting insulin, and VO2 max. CrowdHealth announces the lineup at year end.</li><li><strong>The Longevity Discount:</strong> up to 20% off your monthly contribution based on approved tests you complete and pass. Each adult on the account needs at least one of the three tests done and submitted by January 31, 2027. My breakdown is in <a href="https://www.normaltownusa.com/p/crowdhealth-longevity-discount/">CrowdHealth's Longevity Discount</a>.</li></ul>
-<h2 id="7-bill-negotiation-after">7. Bill negotiation, after</h2>
-<p>When a bill does show up, CrowdHealth's team negotiates bills over $2,500. Its member tools page says they often get "70%, 80%, even over 90% off" the original charges. That's what CrowdHealth says, not a promise, and paying the provider is still on you. It's a real tool, but it's cleanup. The cheapest bill is the one you priced before you walked in.</p>
-<h2 id="think-of-it-like-getting-a-quote-from-a-mechanic">Think of it like getting a quote from a mechanic</h2>
-<p>You can let the shop fix your car and argue about the bill later. Or you can ask for a quote first and call a second shop. The second way is less stressful, and the argument never happens.</p>
-<p>CrowdHealth's tools are built for the second way.</p>
-<h2 id="the-honest-part">The honest part</h2>
-<p><strong>Skipping the call can cost you.</strong> The member guide says if you pick a provider charging more than 120% of the fair market price, your request can get a poor Health Cost Score and a RED rating, which may make other members hesitate to fund it. And there's a fair-price allowance: pick a provider priced above it and you may owe the difference yourself. Failing to notify CrowdHealth before scheduled care can affect your score or eligibility. The call isn't just nice. It protects your funding.</p>
-<p><strong>Black Swan members get less.</strong> Annual wellness, maternity, funded virtual care, talk therapy, and quarterly specials aren't part of Black Swan. See <a href="https://www.normaltownusa.com/p/crowdhealth-black-swan/">the Black Swan breakdown</a>.</p>
-<p><strong>It still isn't insurance.</strong> These tools lower prices. They don't guarantee a bill gets funded.</p>
-<h2 id="questions-i-get-about-this">Questions I get about this</h2>
-<h3 id="do-i-really-need-to-call-before-a-simple-blood-test">Do I really need to call before a simple blood test?</h3>
-<p>The member guide says to contact your Care Advocate before any scheduled lab or imaging, even small ones, because the price check applies there too. One member's story about that is in <a href="https://www.normaltownusa.com/p/blood-work-262-last-year-36-this-year/">blood work: $262 last year, $36 this year</a>.</p>
-<h3 id="is-talk-therapy-still-eligible">Is talk therapy still eligible?</h3>
-<p>Through December 31, 2026, unlimited virtual talk therapy through BetterHelp is eligible for crowdfunding. Starting January 1, 2027, it moves under the $300 annual wellness amount, and discounted therapy is still offered.</p>
-<h3 id="where-do-i-find-all-of-this">Where do I find all of this?</h3>
-<p>Most of it is in the app: your Care Advocate, virtual care, the discount card, and where to upload bills.</p>
-<hr class="rule">
-<p>Want to see the full toolbox? Use my code <strong>NORMAL</strong>: <a href="https://www.joincrowdhealth.com/member-tools-and-services?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">see CrowdHealth's member tools and services<span class="sr-only"> (opens in a new tab)</span></a>. New members get their first 3 months at $99 a month per member.</p>
 <p><em>My family of four uses CrowdHealth and I really believe in the model. If you join through <a href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">my discount link<span class="sr-only"> (opens in a new tab)</span></a> (code <strong>NORMAL</strong>), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish <a href="https://www.normaltownusa.com/what-i-earn/">exactly what I earn</a>, and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.</em></p>]]></content:encoded>
     </item>
 </channel></rss>
