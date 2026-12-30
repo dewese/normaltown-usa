@@ -20,14 +20,13 @@ monitor/private/
   roadmap-content.md                content roadmap, updated weekly
 ```
 
-## Schedule (Claude desktop app → scheduled tasks)
+## Schedule (all in the cloud)
 
-- **Daily, 7:30am:** `techcheck.py`. A notification only when something is broken.
-- **Weekly, Monday 8am:** all three scripts with `--inspect` + beehiiv stats → `weekly/<date>.md`,
-  both roadmaps updated, notification with the top 3 actions.
+- **Daily site check** and **Monday report**: Claude cloud scheduled tasks. **Sunday writer**: same.
+- **Daily traffic pull**: a GitHub Action in the private companion repo.
+- **Daily publish**: the GitHub Action in this repo.
 
-These run only while the Mac is awake and the Claude app is open. A missed run starts the next
-time the app opens.
+No computer needs to be on for any of these.
 
 ## One-time Google setup (about 15 minutes)
 

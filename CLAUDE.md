@@ -45,5 +45,5 @@ The scripts in `monitor/` expect the private repo at `monitor/private` (a git-ig
 ## Already automated
 
 These run in the cloud, so don't build duplicates: the daily publish (GitHub Actions), and Claude
-scheduled tasks for the daily site check, the Monday report and the Sunday writer. The schedule
-section in `monitor/README.md` describes an older setup that ran on a computer.
+scheduled tasks for the daily site check, the Monday report and the Sunday writer. The daily
+traffic pull is a GitHub Action in the private repo.
