@@ -29,12 +29,14 @@ lots of negative space.
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
 import sys
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent
 POSTS_DIR = ROOT / "Posts"
@@ -1321,7 +1323,7 @@ def click_tag():
     """Referral-click tracking. Every click on a CrowdHealth or River link records the
     partner, the spot on the page (in_text = before the --- rule, end_cta / disclaimer = after it,
     short_answer, sources,
-    hub_link, author, site) and the page path, two ways:
+    hub_link, author, site, video = the line under a page video) and the page path, two ways:
       1. a GA4 event `referral_click` (when the GA tag is on), and
       2. a GET of /c.gif?p=<partner>&pos=<spot>&from=<path>, a 1x1 image. The file does
          nothing; the request itself shows up in Cloudflare's request analytics, so clicks
@@ -1329,7 +1331,7 @@ def click_tag():
     Skips local previews and devices that opened /not-me/, like the GA tag."""
     return ("<script>(function(){var off=false;try{off=localStorage.getItem('nt_notrack')==='1';}catch(e){}"
             "if(off||/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname))return;"
-            "var spots=[['.short-answer','short_answer'],['.post-cta','end_cta'],['.sources','sources'],"
+            "var spots=[" + ("['.video','video']," if VIDEOS else "") + "['.short-answer','short_answer'],['.post-cta','end_cta'],['.sources','sources'],"
             "['.disclaimer','disclaimer'],['.hub-link','hub_link'],['.author-box','author'],"
             "['.body','in_text'],['.site-head','site'],['.site-foot','site']];"
             "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;"
@@ -1389,7 +1391,7 @@ def layout(title, description, body, canonical, og_image=None, og_type="article"
 <meta name="twitter:title" content="{html.escape(title, quote=True)}">
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{og_img}">
-{extra_head}<link rel="icon" type="image/svg+xml" href="/assets/normaltown-icon.svg{file_v(LOGO_DIR / "normaltown-icon.svg")}">
+{extra_head}{VIDEO_CSS if '<div class="video">' in body else ""}<link rel="icon" type="image/svg+xml" href="/assets/normaltown-icon.svg{file_v(LOGO_DIR / "normaltown-icon.svg")}">
 <link rel="alternate" type="application/rss+xml" title="{SITE_NAME}" href="/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1445,6 +1447,135 @@ START_HERE_SLUGS = ["nobody-gets-paid-to-make-you-well", "why-you-feel-broke-on-
                     "is-bitcoin-saving-or-gambling"]
 
 
+# ----------------------------------------------------------------------------
+# Page videos (YouTube). site/videos.json says which video sits on which page.
+# ----------------------------------------------------------------------------
+
+def video_problem(msg):
+    """A bad entry stops a hand build, so it gets fixed. The scheduled build skips the
+    entry and flags it instead: a typo here must never stop the day's post going out."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::error file=site/videos.json::{msg}")
+    else:
+        raise SystemExit(f"site/videos.json: {msg}")
+
+
+def youtube_id(link):
+    """The 11-character id from any YouTube link (watch, share, embed, Shorts, Studio), or None."""
+    u = urlparse(link)
+    host = re.sub(r'^(www|m|studio)\.', '', u.netloc.lower())
+    if host == "youtu.be":
+        vid = u.path.strip("/")
+    elif host in ("youtube.com", "youtube-nocookie.com"):
+        m = re.match(r'/(?:embed|shorts|live|video|v)/([^/]+)', u.path)
+        vid = m.group(1) if m else parse_qs(u.query).get("v", [""])[0]
+    else:
+        return None
+    return vid if re.fullmatch(r'[A-Za-z0-9_-]{11}', vid) else None
+
+
+def load_videos():
+    """Read site/videos.json -> {page path: video}. Entries whose `youtube` is still empty
+    are skipped, so a page shows nothing at all until its video is really on YouTube."""
+    path = SITE_DIR / "videos.json"
+    if not path.exists():
+        return {}
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))["videos"]
+    except (ValueError, KeyError, TypeError) as e:
+        video_problem(f"can't be read, so no videos were built ({e!r})")
+        return {}
+    videos = {}
+    for v in entries:
+        try:
+            link = (v.get("youtube") or "").strip()
+            if not link:
+                continue
+            page = "/" + v["page"].strip("/") + "/" if v["page"].strip("/") else "/"
+            vid = youtube_id(link)
+            if not vid:
+                raise ValueError(f"not a YouTube video link: {link}")
+            if page in videos:
+                raise ValueError("this page already has a video")
+            said = v["transcript"]
+            if not (isinstance(said, list) and said and all(isinstance(t, str) and t.strip() for t in said)):
+                raise ValueError("transcript must be a list of paragraphs")
+            videos[page] = dict(v, id=vid, title=v["title"].strip(), seconds=int(v["seconds"]),
+                                uploaded=date.fromisoformat(v["uploaded"]).isoformat())
+        except (ValueError, KeyError, TypeError, AttributeError) as e:
+            video_problem(f"{v.get('page', '?') if isinstance(v, dict) else v}: {e!r}")
+    return videos
+
+
+VIDEOS = load_videos()
+VIDEOS_SHOWN = set()   # pages whose video made it into the build; main() warns about the rest
+
+# Sent in the <head> of pages with a video only, so other pages carry nothing extra.
+VIDEO_CSS = """<style>
+.video{max-width:var(--measure); margin:0 0 2rem}
+.article .video{margin-left:auto; margin-right:auto}
+.video-frame{position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#141210}
+.video-frame img,.video-frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover}
+.video-play{position:absolute; inset:0; display:block}
+.video-play:focus-visible{outline:3px solid #FFFFFF; outline-offset:-3px}
+.video-play:focus-visible .label{outline:3px solid #FFFFFF; box-shadow:0 0 0 6px #141210}
+.video-play .label{position:absolute; left:1rem; bottom:1rem; display:flex; align-items:center; gap:.6rem;
+  padding:.55rem 1.1rem .55rem .9rem; border-radius:999px; background:#141210; color:#FFFFFF; font-weight:700; font-size:1rem; line-height:1.3}
+.video-play:hover .label{background:#0E6F63}
+.video-play svg{width:1.1rem; height:1.1rem; flex:none}
+.video-next{margin:.9rem 0 0; font-size:1rem}
+.video-next a{font-weight:700; text-decoration:underline; text-underline-offset:.15em}
+.video details{margin:.7rem 0 0; font-size:.95rem}
+.video summary{cursor:pointer; color:var(--muted)}
+.video details p{margin:.7rem 0 0}
+</style>
+"""
+
+VIDEO_SCRIPT = """<script>(function(){document.querySelectorAll('.video-play').forEach(function(a){
+a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1&rel=0&playsinline=1&cc_load_policy=1';
+f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+f.referrerPolicy='strict-origin-when-cross-origin';a.replaceWith(f);f.focus();
+try{if(window.gtag)gtag('event','page_video_play',{video_title:a.dataset.title,page_path:location.pathname});}catch(x){}
+});});})();</script>
+"""
+
+
+def video_block(page):
+    """The video for one page path ("/", "/crowdhealth/", "/p/<slug>/"), or ''.
+
+    Only a still image loads with the page. YouTube's player loads when the reader taps, so
+    a video costs almost no speed, and without JavaScript the button is a plain YouTube link."""
+    v = VIDEOS.get(page)
+    if not v:
+        return ""
+    title = html.escape(v["title"], quote=True)
+    VIDEOS_SHOWN.add(page)
+    mins, secs = divmod(v["seconds"], 60)
+    length = f"{v['seconds']} seconds" if v["seconds"] < 60 else f"{mins} min" + (f" {secs} sec" if secs else "")
+    after = f'<p class="video-next">{_inline(v["next"])}</p>' if v.get("next") else ""
+    said = "".join(f"<p>{_inline(t)}</p>" for t in v["transcript"])
+    return f"""<div class="video">
+        <div class="video-frame"><a class="video-play" href="https://www.youtube.com/watch?v={v['id']}" data-id="{v['id']}" data-title="{title}"><img src="https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg" alt="" width="480" height="360"><span class="label"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l14 8-14 8z"/></svg><span><span class="sr-only">Play video: {title}. </span>Watch, {length}</span></span></a></div>
+        {after}
+        <details><summary>Read what I say in this video</summary>{said}</details>
+      </div>{VIDEO_SCRIPT}"""
+
+
+def video_schema(page):
+    """VideoObject JSON-LD for a page, as a list so callers can just add it."""
+    v = VIDEOS.get(page)
+    if not v:
+        return []
+    return [{"@type": "VideoObject", "@id": f"{SITE_URL}{page}#video", "name": v["title"],
+             "description": v.get("description") or v["title"],
+             "thumbnailUrl": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg",
+             "uploadDate": f"{v['uploaded']}T09:00:00-05:00", "duration": f"PT{v['seconds']}S",
+             "embedUrl": f"https://www.youtube-nocookie.com/embed/{v['id']}",
+             "transcript": plain_text(" ".join(v["transcript"])),
+             "publisher": {"@id": f"{SITE_URL}/#organization"}}]
+
+
 def render_home(posts):
     lookup = by_slug(posts)
     photo = ""
@@ -1487,13 +1618,16 @@ def render_home(posts):
                 f'<span class="when">{CATEGORIES[p["category"]]["name"]} &middot; {fmt_date(p["date"])}</span></div></a>')
     cards = "\n".join(home_card(p) for p in posts[:5])
     more = f'<p class="home-more"><a href="/blog/">See all {len(posts)} posts</a></p>'
-    body = hero + feat_html + tiles + f'<section class="home-latest"><div class="wrap"><h2 class="topics-title">Fresh off the kitchen table</h2>{cards}{more}</div></section>'
+    video = video_block("/")
+    if video:
+        video = f'<section class="home-video"><div class="wrap">{video}</div></section>'
+    body = hero + video + feat_html + tiles + f'<section class="home-latest"><div class="wrap"><h2 class="topics-title">Fresh off the kitchen table</h2>{cards}{more}</div></section>'
     schema = [website_schema(), org_schema(), person_schema(),
               {"@type": "CollectionPage", "@id": f"{SITE_URL}/#home", "url": SITE_URL + "/",
                "name": HOME_TITLE, "description": HOME_DESC,
                "isPartOf": {"@id": f"{SITE_URL}/#website"},
                "hasPart": [{"@type": "BlogPosting", "headline": p["title"], "url": p["url"],
-                            "datePublished": p["date"].isoformat()} for p in posts[:20]]}]
+                            "datePublished": p["date"].isoformat()} for p in posts[:20]]}] + video_schema("/")
     return layout(SITE_NAME, HOME_DESC, body, SITE_URL + "/", og_type="website",
                   schema=schema, current="/", page_title=HOME_TITLE, body_class="home")
 
@@ -1534,7 +1668,7 @@ def render_hub(key, posts):
     body = f"""<section class="page"><div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">{c['name']}</li></ol></nav>
       <h1>{html.escape(c['title'])}</h1>
-      <p class="lede">{html.escape(c['intro'])}</p>
+      <p class="lede">{html.escape(c['intro'])}</p>{video_block(f"/{key}/")}
       <h2 class="section-title">{len(mine)} posts, newest first</h2>
       {cards}
     </div></section>"""
@@ -1547,7 +1681,7 @@ def render_hub(key, posts):
                             "datePublished": p["date"].isoformat()} for p in mine]},
               {"@type": "BreadcrumbList", "@id": f"{SITE_URL}/{key}/#crumbs", "itemListElement": [
                   {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
-                  {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{SITE_URL}/{key}/"}]}]
+                  {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{SITE_URL}/{key}/"}]}] + video_schema(f"/{key}/")
     return layout(c["title"], c["description"], body, f"{SITE_URL}/{key}/", og_type="website",
                   schema=schema, section="/blog/", body_class=f"cat-{key}",
                   page_title=f"{c['page_title']} | {SITE_NAME}")
@@ -1629,7 +1763,7 @@ def render_post(p, posts):
         {subtitle}
       </div>
       {hub_link}
-      {short}
+      {short}{video_block(f"/p/{p['slug']}/")}
       {hero_img}
       <div class="body">{p['body_html']}</div>
       {sources_html}
@@ -1677,6 +1811,7 @@ def render_post(p, posts):
         schema.append({"@type": "FAQPage", "@id": f"{canonical}#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
             for q, a in p["faqs"]]})
+    schema += video_schema(f"/p/{p['slug']}/")
     extra = (f'<meta property="article:published_time" content="{p["date"].isoformat()}">\n'
              f'<meta property="article:modified_time" content="{p["modified"].isoformat()}">\n'
              f'<meta property="article:author" content="{AUTHOR_URL}">\n'
@@ -1751,13 +1886,14 @@ def render_page(title, md_body, slug, description, figure="", page_class="", og_
       <div>
         <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">{html.escape(title)}</li></ol></nav>
         <h1>{html.escape(title)}</h1>
-        {lede_html}
+        {lede_html}{video_block(f"/{slug}/")}
         {toc_html(md_body) if toc else ""}
         <div class="body">{body_html}</div>
         {after}
       </div>
       {figure}
     </div></section>"""
+    schema = (schema or []) + video_schema(f"/{slug}/")
     og_size = (1400, 1750) if og_image and og_image.endswith("family.jpg") else None
     current = "/contact/" if slug.startswith("contact") else f"/{slug}/"
     return layout(title, description, body, f"{SITE_URL}/{slug}/", og_image=og_image,
@@ -2082,6 +2218,11 @@ def check_links(posts, page_slugs):
     valid |= {f"/p/{s}/" for s in UNPUBLISHED}
     valid |= {f"/{k}/" for k in CATEGORIES}
     problems = []
+    for page, v in VIDEOS.items():
+        for m in re.finditer(r'\]\(([^)]+)\)', " ".join([v.get("next", "")] + v["transcript"])):
+            url = normalise_url(m.group(1)).split("#")[0]
+            if url.startswith("/") and url not in valid:
+                problems.append((f"video on {page}", url))
     for p in posts:
         for m in re.finditer(r'\]\(([^)]+)\)', p["body_md"]):
             url = normalise_url(m.group(1)).split("#")[0]
@@ -2299,6 +2440,8 @@ def main(preview=False):
     write(DIST / "robots.txt", robots_txt)
 
     problems = check_links(posts, page_slugs)
+    for page in sorted(set(VIDEOS) - VIDEOS_SHOWN):
+        print(f"  WARNING: site/videos.json has a video for {page}, but that page has no video slot or isn't live yet")
     no_short = [p["slug"] for p in posts if not p["short"]]
     no_faq = [p["slug"] for p in posts if not p["faqs"]]
     print(f"Built {len(posts)} posts + {len(page_slugs)} pages + {len(CATEGORIES)} hubs -> {DIST}")

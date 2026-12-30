@@ -5,7 +5,7 @@ Every click on a CrowdHealth or River link requests `/c.gif?p=<partner>&pos=<spo
 
 - `p`: `crowdhealth` or `river`
 - `pos`: `in_text` (in the article, before the --- rule), `end_cta` (after it), `disclaimer`,
-  `short_answer`, `sources`, `hub_link`, `author`, `site` (header/footer), `page` (anything else)
+  `short_answer`, `sources`, `hub_link`, `author`, `video` (the line under a page video), `site` (header/footer), `page` (anything else)
 - `from`: the page the click happened on
 
 Cloudflare GraphQL (zone `0b7e8d9382b8668881056efa6da5a79f`; the free plan keeps only a few days, so
