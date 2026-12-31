@@ -29,6 +29,7 @@ lots of negative space.
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -845,10 +846,10 @@ CSS = """
 }
 /* Coloured areas (header, home hero, topic cards, footer) re-point the same variables, so
    the logo, links, buttons and focus rings inside them follow without rules of their own. */
-.site-head,.home-hero,.home .topic,.site-foot{
+.site-head,.home-hero,.home-ask li a,.home-letter,.site-foot{
   --ink:#F0F9F9; --muted:#DCEFEE; --accent:#BDEBED; --accent-hover:#F0F9F9; --accent-ink:#0A3630;
   --warm:#BDEBED; --brand-mark:var(--aqua); --faint:rgba(240,249,249,.24); color:var(--ink)}
-.site-head,.home-hero{background:var(--band)}
+.site-head,.home-hero,.home-letter{background:var(--band)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -957,51 +958,83 @@ nav.main a:hover,nav.main a[aria-current]{color:var(--ink); text-decoration:none
 .topic p a:hover{color:var(--accent)}
 @media (max-width:720px){.topics{grid-template-columns:1fr}}
 
-/* homepage: warm, personal first visit */
-.home-hero{padding:3.5rem 0 3rem}
-.home-hero .wrap{display:grid; grid-template-columns:minmax(0,1fr) 22rem; gap:3.5rem; align-items:center}
-.home-hero .hello{font-family:var(--serif); font-style:italic; font-size:1.35rem; color:var(--warm); margin:0 0 .5rem}
-.home-hero h1{font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 50,"WONK" 1;
-  font-size:clamp(1.9rem,4.6vw,2.9rem); line-height:1.12; letter-spacing:-.02em; margin:0 0 1.1rem; max-width:20ch; text-wrap:balance}
-.home-hero h1 .accent{color:var(--accent)}
-.home-hero p{font-size:1.1rem; color:var(--muted); margin:0 0 1.6rem; max-width:46ch}
-.home-actions{display:flex; gap:1.4rem; align-items:center; flex-wrap:wrap}
-.btn-soft{display:inline-block; font-weight:700; color:var(--accent); border:1.5px solid var(--accent);
-  border-radius:999px; padding:.7rem 1.5rem; line-height:1.2}
-.btn-soft:hover{background:var(--accent); color:var(--accent-ink); text-decoration:none}
-.home-actions .quiet{color:var(--ink); font-weight:600; text-decoration:underline; text-underline-offset:.2em;
-  text-decoration-color:var(--faint)}
-.home-photo{margin:0; justify-self:end; width:22rem}
-.home-photo img{border-radius:22px; transform:rotate(1.5deg); box-shadow:0 18px 40px -18px var(--shadow)}
-.home-photo figcaption{font-family:var(--serif); font-style:italic; color:var(--muted); font-size:1rem;
-  margin:1.1rem 0 0; text-align:center}
-.home .featured{padding:3rem 0 1.5rem}
-.home .topic{border-top:0; border-radius:18px; background:var(--band)}
-.home .topic:nth-child(2){background:var(--band-2)}
-.home .topic:nth-child(3){background:var(--band-3)}
+/* homepage: "kitchen table" layout. --hand is loaded on the homepage only (HOME_FONT). */
+.home{--hand:'Gochi Hand','Segoe Print','Bradley Hand',cursive}
 .home .site-head{border-bottom-color:transparent}
-.home-hero .btn-soft{background:var(--aqua); border-color:var(--aqua); color:var(--accent-ink)}
-.home-hero .btn-soft:hover{background:var(--ink); border-color:var(--ink)}
-.home-latest{padding:1.5rem 0 4rem}
-.home-card{display:grid; grid-template-columns:7rem minmax(0,1fr); gap:1.4rem; align-items:center;
-  padding:1.1rem; margin:0 -1.1rem; border-radius:18px; color:var(--ink)}
-.home-card:hover{background:var(--panel); text-decoration:none}
-.home-card .thumb{width:7rem; height:7rem; border-radius:14px; background:var(--panel); border:1px solid var(--faint)}
-.home-card h3{font-family:var(--serif); font-weight:600; font-size:1.3rem; line-height:1.25; margin:0 0 .3rem}
-.home-card p{margin:0 0 .35rem; color:var(--muted); font-size:.98rem; line-height:1.55; max-width:60ch}
-.home-card .when{font-size:.85rem; color:var(--muted)}
-.home-more{margin:1.5rem 0 0}
-.home-more a{font-weight:700; text-decoration:underline; text-underline-offset:.2em}
+.home main h2{font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 50,"WONK" 1;
+  font-size:clamp(1.75rem,3.8vw,2.6rem); line-height:1.12; letter-spacing:-.02em; margin:0 0 .7rem; text-wrap:balance}
+.home-lede{font-size:1.12rem; line-height:1.6; color:var(--muted); margin:0 0 1.9rem; max-width:44ch}
+.btn-soft{display:inline-block; font-weight:700; color:var(--accent-ink); background:var(--aqua); border:1.5px solid var(--aqua);
+  border-radius:999px; padding:.8rem 1.6rem; line-height:1.2}
+.btn-soft:hover{background:var(--ink); border-color:var(--ink); color:var(--accent-ink); text-decoration:none}
+
+.home-hero{padding:1.5rem 0 0; overflow:hidden}
+.home-hero .wrap{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:3rem; align-items:end}
+.home-copy{padding-bottom:3.5rem}
+.home-hero .hello{font-family:var(--hand); font-size:2.4rem; line-height:1; color:var(--warm); margin:0 0 .8rem}
+.home-hero h1{font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 50,"WONK" 1;
+  font-size:clamp(2.2rem,5vw,3.5rem); line-height:1.06; letter-spacing:-.02em; margin:0 0 1.2rem; text-wrap:balance}
+.home-hero h1 .accent{color:var(--accent)}
+.home-copy>p:not(.hello){font-size:1.12rem; line-height:1.6; color:var(--muted); margin:0 0 1.7rem; max-width:48ch}
+.home-copy>.home-actions:not(.hello){display:flex; gap:1rem 1.5rem; align-items:center; flex-wrap:wrap; margin:0}
+.home-actions .quiet{color:var(--ink); font-weight:600; text-decoration:underline; text-underline-offset:.2em; padding:.6rem 0}
+.home-face{position:relative; width:100%; max-width:24rem; margin:0 auto}
+.home-face::before{content:""; position:absolute; left:4%; right:4%; bottom:0; aspect-ratio:1/1.06;
+  background:var(--aqua); border-radius:999px 999px 0 0}
+.home-face img{position:relative; display:block; width:88%; height:auto; margin:0 auto}
+
+.home-ask{padding:4.5rem 0}
+.home-ask ul{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem}
+.home-ask li{display:flex}
+.home-ask li a{display:flex; flex-direction:column; justify-content:space-between; gap:2.4rem; width:100%;
+  background:var(--band); border-radius:20px; padding:1.6rem 1.5rem 1.5rem}
+.home-ask li:nth-child(2) a{background:var(--band-2)}
+.home-ask li:nth-child(3) a{background:var(--band-3)}
+.home-ask li a:hover{text-decoration:none; box-shadow:0 14px 28px -14px var(--shadow)}
+.home-ask .q{font-family:var(--serif); font-weight:600; font-size:1.6rem; line-height:1.18; letter-spacing:-.01em}
+.home-ask .go{font-size:1rem; line-height:1.45; color:var(--muted)}
+.home-ask .go u{color:var(--ink); font-weight:600; text-underline-offset:.18em}
+.home-ask .hubs{margin:1.4rem 0 0; color:var(--muted)}
+.home-ask .hubs a,.home-more a{background:none; color:var(--accent); font-weight:600; text-decoration:underline; text-underline-offset:.2em}
+
+.home-us{background:var(--panel); padding:4.5rem 0 5rem}
+.home-prints{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2rem; margin-top:2.4rem}
+.home-us.one .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:3.5rem; align-items:center}
+.home-us.one .home-prints{display:block; margin:0 auto; width:100%; max-width:24rem}
+.home-us.two .home-prints{grid-template-columns:repeat(2,minmax(0,22rem))}
+.print{margin:0; background:#fff; color:#0B2F35; padding:.75rem .75rem 1rem; box-shadow:0 10px 26px -12px var(--shadow); transform:rotate(-1.6deg)}
+.print:nth-child(2),.one .print{transform:rotate(1.2deg)}
+.print:nth-child(3){transform:rotate(-.9deg)}
+.print img,.print .slot{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover}
+.print .slot{display:grid; place-items:center; padding:1.2rem; text-align:center; background:#C2DFE1; font-weight:600}
+.print figcaption{font-family:var(--hand); font-size:1.5rem; line-height:1.15; text-align:center; margin-top:.8rem}
+
+.home-latest{padding:4.5rem 0}
+.home-latest ul{list-style:none; margin:1.4rem 0 0; padding:0}
+.home-latest li a{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.2rem 2rem;
+  padding:1.15rem 0; border-top:1px solid var(--faint); color:var(--ink)}
+.home-latest .t{flex:1 1 24rem; font-family:var(--serif); font-weight:600; font-size:1.35rem; line-height:1.25}
+.home-latest li a:hover{text-decoration:none}
+.home-latest li a:hover .t{color:var(--accent); text-decoration:underline; text-underline-offset:.18em}
+.home-latest .when{color:var(--muted); font-size:.95rem}
+.home-more{margin:1.4rem 0 0}
+
+.home-letter{padding:3.5rem 0 0; overflow:hidden}
+.home-letter .wrap{display:grid; grid-template-columns:17rem minmax(0,1fr); gap:3.5rem; align-items:end}
+.home-letter img{display:block; width:100%; height:auto}
+.home-letter .say{padding-bottom:3.5rem}
+.home-letter .home-lede{max-width:52ch}
+.home-letter .bye{font-family:var(--hand); font-size:2.1rem; line-height:1.1; margin:1.5rem 0 0}
 @media (max-width:820px){
-  .home-hero{padding:2rem 0 2rem}
-  .home-hero .wrap{grid-template-columns:1fr; gap:2rem}
-  .home-photo{width:100%; max-width:26rem; justify-self:start; order:-1}
-  .home-photo img{aspect-ratio:4/3; object-fit:cover; object-position:50% 45%; transform:none}
-  .home-photo figcaption{text-align:left; margin-top:.7rem; font-size:.92rem}
-  .home-card{grid-template-columns:4.5rem minmax(0,1fr); gap:1rem; align-items:start}
-  .home-card .thumb{width:4.5rem; height:4.5rem}
-  .home-card h3{font-size:1.12rem}
-  .home-card p{display:none}
+  .home-hero .wrap,.home-us.one .wrap,.home-letter .wrap{grid-template-columns:minmax(0,1fr); gap:2rem}
+  .home-copy,.home-letter .say{padding-bottom:0}
+  .home-face{max-width:19rem}
+  .home-ask,.home-latest{padding:3.2rem 0}
+  .home-us{padding:3.2rem 0 3.6rem}
+  .home-ask ul{grid-template-columns:minmax(0,1fr)}
+  .home-ask li a{gap:1.4rem}
+  .home-prints,.home-us.two .home-prints{grid-template-columns:minmax(0,1fr); max-width:21rem; margin:2rem auto 0}
+  .home-letter img{order:2; width:15rem; margin:0 auto}
 }
 
 /* post list */
@@ -1458,17 +1491,45 @@ START_HERE_SLUGS = ["nobody-gets-paid-to-make-you-well", "why-you-feel-broke-on-
                     "is-bitcoin-saving-or-gambling"]
 
 
+# The homepage's topic cards: something a reader would say, per category.
+HOME_ASKS = {"money": "I make decent money. Where does it go?",
+             "health": "How is this bill real?",
+             "bitcoin": "Okay, what\u2019s the deal with bitcoin?"}
+
+HOME_FONT = ('<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap" '
+             'rel="stylesheet">\n')
+
+# Photos on the homepage beside the family one. Each appears once its file is in site/;
+# until then the page simply leaves it out. NT_PHOTO_SLOTS=1 shows a labelled space
+# instead, for previews only.
+HOME_PRINTS = [
+    ("home-stage.jpg", "Twelve albums, five continents.", "David Dewese playing music on stage.",
+     "Photo of David on stage or with a guitar"),
+    ("about-family-700.jpg", None, None, ""),
+    ("home-table.jpg", "Where these posts get written.", "A laptop on the family kitchen table.",
+     "Photo of your real kitchen table"),
+]
+
+
+def home_prints():
+    prints = []
+    for name, caption, alt, wanted in HOME_PRINTS:
+        if (SITE_DIR / name).exists():
+            family = name.startswith("about-family")
+            src = "/about/family-700.jpg" if family else f"/assets/{name}"
+            inner = (f'<img src="{src}{photo_v(name)}" width="700" height="875" loading="lazy" '
+                     f'alt="{html.escape(alt or ABOUT_PHOTO_ALT, quote=True)}">')
+        elif os.environ.get("NT_PHOTO_SLOTS"):
+            inner = f'<div class="slot">{wanted}</div>'
+        else:
+            continue
+        prints.append(f'<figure class="print">{inner}<figcaption>{html.escape(caption or ABOUT_PHOTO_CAPTION)}</figcaption></figure>')
+    return prints
+
+
 def render_home(posts):
     lookup = by_slug(posts)
-    photo = ""
-    if ABOUT_PHOTO.exists():
-        fv, fv_sm = photo_v("about-family.jpg"), photo_v("about-family-700.jpg")
-        srcset = f"/about/family.jpg{fv} 1400w"
-        if ABOUT_PHOTO_SM.exists():
-            srcset = f"/about/family-700.jpg{fv_sm} 700w, " + srcset
-        photo = f"""<figure class="home-photo"><img src="/about/family-700.jpg{fv_sm}" srcset="{srcset}"
-        sizes="(max-width:820px) 90vw, 22rem" alt="{html.escape(ABOUT_PHOTO_ALT, quote=True)}" width="1400" height="1750" fetchpriority="high">
-        <figcaption>{html.escape(ABOUT_PHOTO_CAPTION)}</figcaption></figure>"""
+    face = f"/assets/{HOME_FACE.name}{photo_v(HOME_FACE.name)}"
     hero = f"""<section class="home-hero"><div class="wrap">
       <div class="home-copy">
       <p class="hello">Hi, I&rsquo;m David.</p>
@@ -1476,31 +1537,46 @@ def render_home(posts):
       <p>I&rsquo;m a normal guy with a full-time job, a wife, and two little girls. Before we started a family, I spent twenty-five years making music and chasing creative work, and I learned how to thrive on an artist&rsquo;s income. Here I share the tips and tricks that still work. I&rsquo;m not a financial advisor.</p>
       <p class="home-actions"><a class="btn-soft" href="/start-here/">Start here</a> <a class="quiet" href="/about/">More about me</a></p>
       </div>
-      {photo}
+      <div class="home-face"><img src="{face}" alt="David Dewese, smiling, in a t-shirt" width="595" height="773" fetchpriority="high"></div>
     </div></section>"""
-    # One slim card per category: the hub link (keyword anchor text) and that topic's
-    # cornerstone post (START_HERE_SLUGS). The longer blurbs live on the hub pages.
+    # One card per category, linking to that topic's cornerstone post (START_HERE_SLUGS).
+    # The hub links (keyword anchor text) sit in the line below the cards.
     start_with = {lookup[s]["category"]: lookup[s] for s in START_HERE_SLUGS if s in lookup}
-    tile_html = []
-    for k, c in CATEGORIES.items():
-        first = start_with.get(k)
-        start = (f'<p>Start with <a href="/p/{first["slug"]}/">{html.escape(first["title"])}</a></p>'
-                 if first else "")
-        tile_html.append(f'<div class="topic"><h3><a href="/{k}/">{html.escape(c["title"])}</a></h3>{start}</div>')
-    feat_html = ""
-    tiles = ('<section class="featured"><div class="wrap"><h2 class="topics-title">New here? Pick whatever&rsquo;s on your mind.</h2>'
-             '<div class="topics">' + "".join(tile_html) + '</div></div></section>')
-    def home_card(p):
-        thumb = ""
-        if p["svg_name"] or p["png_name"]:
-            thumb = (f'<img class="thumb" src="/p/{p["slug"]}/{p["svg_name"] or p["png_name"]}" alt="" '
-                     f'width="1200" height="1200" loading="lazy">')
-        return (f'<a class="home-card" href="/p/{p["slug"]}/">{thumb}<div>'
-                f'<h3>{html.escape(p["title"])}</h3><p>{html.escape(p["meta"] or "")}</p>'
-                f'<span class="when">{CATEGORIES[p["category"]]["name"]} &middot; {fmt_date(p["date"])}</span></div></a>')
-    cards = "\n".join(home_card(p) for p in posts[:5])
-    more = f'<p class="home-more"><a href="/blog/">See all {len(posts)} posts</a></p>'
-    body = hero + feat_html + tiles + f'<section class="home-latest"><div class="wrap"><h2 class="topics-title">Fresh off the kitchen table</h2>{cards}{more}</div></section>'
+    asks = "".join(
+        f'<li><a href="/p/{start_with[k]["slug"]}/"><span class="q">&ldquo;{html.escape(q)}&rdquo;</span>'
+        f'<span class="go">Start with <u>{html.escape(start_with[k]["title"])}</u></span></a></li>'
+        for k, q in HOME_ASKS.items() if k in start_with)
+    hubs = " &middot; ".join(f'<a href="/{k}/">{html.escape(c["title"])}</a>' for k, c in CATEGORIES.items())
+    ask = f"""<section class="home-ask"><div class="wrap">
+      <h2>What&rsquo;s on your mind?</h2>
+      <p class="home-lede">Pick the one that sounds like something you&rsquo;d say.</p>
+      <ul>{asks}</ul>
+      <p class="hubs">Or see everything on a topic: {hubs}</p>
+    </div></section>"""
+    prints = home_prints()
+    size = {1: " one", 2: " two"}.get(len(prints), "")
+    us = f"""<section class="home-us{size}"><div class="wrap">
+      <div><h2>Who&rsquo;s doing the homework</h2>
+      <p class="home-lede">I use the stuff I write about. My family of four has been on CrowdHealth since 2022, and I write about what we actually do, not what a brochure says.</p></div>
+      <div class="home-prints">{"".join(prints)}</div>
+    </div></section>"""
+    rows = "".join(
+        f'<li><a href="/p/{p["slug"]}/"><span class="t">{html.escape(p["title"])}</span> '
+        f'<span class="when">{CATEGORIES[p["category"]]["name"]} &middot; {fmt_date(p["date"])}</span></a></li>'
+        for p in posts[:5])
+    latest = f"""<section class="home-latest"><div class="wrap">
+      <h2>Fresh off the kitchen table</h2>
+      <ul>{rows}</ul>
+      <p class="home-more"><a href="/blog/">See all {len(posts)} posts</a></p>
+    </div></section>"""
+    letter = f"""<section class="home-letter"><div class="wrap">
+      <img src="{face}" alt="" width="595" height="773" loading="lazy">
+      <div class="say"><h2>There&rsquo;s a real person on the other end of this.</h2>
+      <p class="home-lede">If something here helped, or I got something wrong, or you&rsquo;re staring at a bill that makes no sense, write to me. I read every message myself and answer the ones I can.</p>
+      <a class="btn-soft" href="/contact/">Write to David</a>
+      <p class="bye">Talk soon, David</p></div>
+    </div></section>"""
+    body = hero + ask + us + latest + letter
     schema = [website_schema(), org_schema(), person_schema(),
               {"@type": "CollectionPage", "@id": f"{SITE_URL}/#home", "url": SITE_URL + "/",
                "name": HOME_TITLE, "description": HOME_DESC,
@@ -1508,7 +1584,8 @@ def render_home(posts):
                "hasPart": [{"@type": "BlogPosting", "headline": p["title"], "url": p["url"],
                             "datePublished": p["date"].isoformat()} for p in posts[:20]]}]
     return layout(SITE_NAME, HOME_DESC, body, SITE_URL + "/", og_type="website",
-                  schema=schema, current="/", page_title=HOME_TITLE, body_class="home")
+                  schema=schema, current="/", page_title=HOME_TITLE, body_class="home",
+                  extra_head=HOME_FONT)
 
 
 BLOG_TITLE = "All Posts: Plain-English Money, Medical Bills, Health Sharing, and Bitcoin"
@@ -1785,6 +1862,7 @@ AUTHOR_HEADSHOT = SITE_DIR / "author-headshot.png"        # transparent colour c
 AUTHOR_HEADSHOT_SM = SITE_DIR / "author-headshot-240.png"  # 180x240 copy for the round author-box avatar
 HOME_HEADSHOT = SITE_DIR / "home-headshot.png"            # 850x850 round colour headshot, Person schema image
 HOME_HEADSHOT_XS = SITE_DIR / "home-headshot-96.png"      # 96x96 copy for the tiny avatar beside "In short"
+HOME_FACE = SITE_DIR / "home-david.webp"                   # 595x773 cutout, homepage (from author-headshot.png)
 HOME_HERO = SITE_DIR / "home-hero.jpg"                    # 659x850 colour portrait, homepage hero
 HOME_HERO_SM = SITE_DIR / "home-hero-400.jpg"             # 400x516 copy for the hero at 1x/2x
 HOME_HEADSHOT_ALT = "David Dewese smiling at the camera, in a black t-shirt against a warm cream wall."
@@ -2136,6 +2214,9 @@ def main(preview=False):
     og_default = SITE_DIR / "og-default.png"
     if og_default.exists():
         shutil.copy(og_default, DIST / "assets" / "og-default.png")
+    for name in [HOME_FACE.name] + [n for n, *_ in HOME_PRINTS if n.startswith("home-")]:
+        if (SITE_DIR / name).exists():
+            shutil.copy(SITE_DIR / name, DIST / "assets" / name)
 
     write(DIST / "index.html", render_home(posts))
     write(DIST / "blog" / "index.html", render_blog(posts))
