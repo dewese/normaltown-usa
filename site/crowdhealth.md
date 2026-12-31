@@ -35,9 +35,9 @@ On top of the $65, you chip in each month to fund other members' bills. That amo
 |---|---|---|
 | Ages 0 to 54 | $140 | **$205 per person** |
 | Ages 55 to 64 | $280 | **$345 per person** |
-| A family of four or more | $420 for the whole household | **$680 for the family** |
+| A family of four | $420 for the whole household | **$680 for the family** |
 
-That last row is the one people don't believe the first time. A family of four pays $260 in subscription and can be asked for at most $420 more. **Six hundred eighty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt.
+That last row is the one people don't believe the first time. A family of four pays $260 in subscription and can be asked for at most $420 more. **Six hundred eighty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt. Bigger families have the same $420 cap, plus $65 for each extra person.
 
 For a real month: in October 2026, CrowdHealth told members the all-in cost was $165 for a single member under 55, $270 for a single member 55 or older, and $555 for a family of four, before a small transaction fee. That was with the old $60 fee. With the same crowd ask, today's $65 fee makes those $170, $275, and $575.
 
@@ -155,7 +155,7 @@ It's a real, operating company with a long public record: 53,877 bills funded, 9
 
 ### How much does CrowdHealth cost per month?
 
-$65 per person, children included, plus a capped crowd contribution. Worst case is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four, all under 55. The crowd typically asks for less than the cap. The fee was $60 until January 1, 2027.
+$65 per person, children included, plus a capped crowd contribution. Worst case is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four. The crowd typically asks for less than the cap. The fee was $60 until January 1, 2027.
 
 ### Does CrowdHealth fund pre-existing conditions?
 
