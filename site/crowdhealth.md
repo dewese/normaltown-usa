@@ -1,6 +1,6 @@
 # CrowdHealth: An Honest Guide From a Family Who Actually Uses It
 
-> CrowdHealth costs $60 a month per person plus a crowd contribution that's hard-capped, so under 55 your worst possible month is $200. You cover the first $500 of a health event. It is **not insurance**, nobody is legally required to pay your bill, and no state regulator can help you if they don't. The community has funded 53,877 bills, and CrowdHealth says 99.9 percent of eligible bills have been funded to date. My family of four has used it since 2022. Here's the whole thing, including the parts that cost me money to tell you.
+> CrowdHealth costs $65 a month per person plus a crowd contribution that's hard-capped, so under 55 your worst possible month is $205. You cover the first $500 of a health event. It is **not insurance**, nobody is legally required to pay your bill, and no state regulator can help you if they don't. The community has funded 53,877 bills, and CrowdHealth says 99 percent of eligible bills have been funded. My family of four has used it since 2022. Here's the whole thing, including the parts that cost me money to tell you.
 
 I'm David. My family of four canceled our health insurance in 2022 and joined CrowdHealth. We're still there.
 
@@ -23,25 +23,25 @@ I still use the phrase "health sharing" on this site, because that's what people
 
 Two numbers, and then the one almost nobody tells you.
 
-**One. A flat $60 a month, per person.** Children included, so a family of four pays $240. That's the subscription. It pays for the app, the bill negotiators, and a Care Advocate who is a real human being. It does not change based on how sick you are.
+**One. A flat $65 a month, per person.** Children included, so a family of four pays $260. That's the subscription. It pays for the app, the bill negotiators, and a Care Advocate who is a real human being. It does not change based on how sick you are.
 
 **Two. A $500 member commitment per health event.** A health event is one thing that happens to you, like a broken arm or an appendix coming out. You cover the first $500. The community funds the rest of the eligible bill. This replaces a deductible, and it resets per event rather than per year.
 
 **Three, and this is the one that should decide it for you: the monthly crowd contribution is hard-capped.**
 
-On top of the $60, you chip in each month to fund other members' bills. That amount moves around. But it cannot exceed a published ceiling:
+On top of the $65, you chip in each month to fund other members' bills. That amount moves around. But it cannot exceed a published ceiling:
 
-| Who you are | Most the crowd can ask in one month | Your worst case, with the $60 |
+| Who you are | Most the crowd can ask in one month | Your worst case, with the $65 |
 |---|---|---|
-| Ages 0 to 54 | $140 | **$200 per person** |
-| Ages 55 to 64 | $280 | **$340 per person** |
-| A family of four or more | $420 for the whole household | **$660 for the family** |
+| Ages 0 to 54 | $140 | **$205 per person** |
+| Ages 55 to 64 | $280 | **$345 per person** |
+| A family of four or more | $420 for the whole household | **$680 for the family** |
 
-That last row is the one people don't believe the first time. A family of four pays $240 in subscription and can be asked for at most $420 more. **Six hundred sixty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt.
+That last row is the one people don't believe the first time. A family of four pays $260 in subscription and can be asked for at most $420 more. **Six hundred eighty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt.
 
-For a real month: in October 2026, CrowdHealth told members the all-in cost was $165 for a single member under 55, $270 for a single member 55 or older, and $555 for a family of four, before a small transaction fee.
+For a real month: in October 2026, CrowdHealth told members the all-in cost was $165 for a single member under 55, $270 for a single member 55 or older, and $555 for a family of four, before a small transaction fee. That was with the old $60 fee. With the same crowd ask, today's $65 fee makes those $170, $275, and $575.
 
-**One change is already announced.** On January 1, 2027, the subscription goes from $60 to $65 per person. If the crowd caps stay where they are, the worst cases become $205, $345, and $680.
+**What changed for 2027.** On January 1, 2027, the subscription went from $60 to $65 per person. The crowd caps stayed the same.
 
 And that's the ceiling, not the normal month. CrowdHealth has historically not asked for the full amount.
 
@@ -56,7 +56,7 @@ I'm not going to tell you the cap makes the rest of the risk disappear. It doesn
 ## The numbers, current as of September 2026
 
 - **53,877 bills funded.** Not a startup hoping it works.
-- **99.9 percent of eligible bills funded to date**, by CrowdHealth's count.
+- **99 percent of eligible bills funded**, by CrowdHealth's count. This page used to say 99.9 percent. CrowdHealth's home page said 99 percent when I checked in December 2026, so that's the number I'm using.
 - **About 35,000 members.** Fifty-three thousand bills across about thirty-five thousand people is **about three funded bills for every two members**. This isn't a crowd where a few people use it and everybody else just pays in.
 - **4.9 stars on Trustpilot.**
 - **About $100 million** saved versus traditional insurance, which is CrowdHealth's own figure and should be read as one.
@@ -93,9 +93,9 @@ If you have a real ongoing condition, read that again, slowly. Two years of noth
 
 - Dental and vision, beyond the annual wellness event
 - Cosmetic procedures
-- Mental health counseling (starting in 2027, talk therapy can count toward the $300 yearly wellness amount)
-- Type 2 diabetes care, starting January 1, 2027, when it moves to a separate program called Exit Diabetes
-- Physical therapy and chiropractic care past 15 visits per health event, starting in 2027, unless a clinical review approves more
+- Mental health counseling (talk therapy can count toward the $300 yearly wellness amount)
+- Type 2 diabetes care on the regular membership. Since January 1, 2027, it's in a separate membership called Exit Diabetes
+- Physical therapy and chiropractic care past 15 visits per health event, unless a clinical review approves more
 - Alternative therapies
 - Brand-name prescriptions when a generic exists
 - IVF
@@ -151,11 +151,11 @@ No, and it never claims to be. It's a healthcare crowdfunding platform. It does 
 
 ### Is CrowdHealth legit?
 
-It's a real, operating company with a long public record: 53,877 bills funded, 99.9 percent of eligible bills funded to date by CrowdHealth's count, 4.9 stars on Trustpilot. Legit and insurance are different questions, though. It's legitimately what it says it is, which is a crowdfunding community with no legal guarantee.
+It's a real, operating company with a long public record: 53,877 bills funded, 99 percent of eligible bills funded by CrowdHealth's count, 4.9 stars on Trustpilot. Legit and insurance are different questions, though. It's legitimately what it says it is, which is a crowdfunding community with no legal guarantee.
 
 ### How much does CrowdHealth cost per month?
 
-$60 per person, children included, plus a capped crowd contribution. Worst case is $200 a month under 55, $340 from 55 to 64, and $660 for a family of four or more. The crowd typically asks for less than the cap. The $60 goes to $65 on January 1, 2027.
+$65 per person, children included, plus a capped crowd contribution. Worst case is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four, all under 55. The crowd typically asks for less than the cap. The fee was $60 until January 1, 2027.
 
 ### Does CrowdHealth fund pre-existing conditions?
 
@@ -163,7 +163,7 @@ Not in years one and two, and then up to $25,000 a year from year three, for any
 
 ### What happens if the crowd doesn't fund my bill?
 
-You're responsible for it. That's the trade. CrowdHealth says 99.9 percent of eligible bills have been funded to date, but a rate is not a guarantee and I won't describe it as one. [The longer answer is here](/p/what-if-the-crowd-doesnt-fund-your-bill/).
+You're responsible for it. That's the trade. CrowdHealth says 99 percent of eligible bills have been funded, but a rate is not a guarantee and I won't describe it as one. [The longer answer is here](/p/what-if-the-crowd-doesnt-fund-your-bill/).
 
 ### Does CrowdHealth count as insurance on my taxes?
 
