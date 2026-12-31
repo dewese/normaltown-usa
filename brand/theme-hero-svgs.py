@@ -3,10 +3,12 @@
 
 Every hero is drawn with exactly three colours: #0F0F0F canvas, #FFFFFF line art,
 #4FC7B4 teal accent (older heroes used #2DD4FF turquoise, which is handled the same way). This rewrites each one to carry semantic classes plus a small internal
-stylesheet, so a single file renders warm on the light theme and dark on the dark one. Browsers honour a `prefers-color-scheme` query inside an SVG
+stylesheet, so a single file matches the light theme and the dark one. Browsers honour a `prefers-color-scheme` query inside an SVG
 even when it is loaded through <img>, so nothing needs a second file.
 
-Idempotent: a file that already has the stylesheet is skipped. Standard library only.
+Idempotent: a file that already has the stylesheet only has its colours refreshed, so to
+change the palette, edit PALETTE (and the variables in build.py) and run this again.
+Standard library only.
 Run from the repo root:  python3 brand/theme-hero-svgs.py
 """
 import re
@@ -25,8 +27,8 @@ LEGACY_ACCENT = "#2DD4FF"
 
 # light, dark
 PALETTE = {
-    "bg":  ("#F3EDE4", "#141210"),
-    "ink": ("#1B1917", "#F7F3EC"),
+    "bg":  ("#DCEEEE", "#12292F"),
+    "ink": ("#0B2F35", "#EAF6F6"),
     "ac":  ("#0E6F63", "#4FC7B4"),
 }
 # Bitcoin posts used to keep the cyan (#0E7490 / #2DD4FF). Since 2026-11-02 every post
@@ -64,14 +66,18 @@ def convert_tag(tag):
     if existing:
         merged = existing.group(1) + " " + " ".join(classes)
         return tag.replace(existing.group(0), f' class="{merged}"', 1)
-    return tag.replace("<", "<", 1).replace(
-        tag.split(None, 1)[0], tag.split(None, 1)[0] + f' class="{" ".join(classes)}"', 1)
+    return re.sub(r'^<[\w:-]+', lambda m: f'{m.group(0)} class="{" ".join(classes)}"', tag, count=1)
 
 
 def convert(path, pal):
     src = path.read_text(encoding="utf-8")
     if MARKER in src:
-        return False
+        # Already themed: only bring its colours up to date with PALETTE.
+        out = re.sub(rf'<style id="{MARKER}">.*?</style>', lambda m: stylesheet(pal), src, count=1, flags=re.S)
+        if out == src:
+            return False
+        path.write_text(out, encoding="utf-8")
+        return True
     out = re.sub(r'<[a-zA-Z][^>]*?/?>', lambda m: convert_tag(m.group(0)), src)
     # Root <svg> keeps fill="none"; drop the stylesheet in right after it.
     out = re.sub(r'(<svg\b[^>]*>)', r'\1\n' + stylesheet(pal).replace('\\', '\\\\'), out, count=1)
