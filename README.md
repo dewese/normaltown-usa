@@ -193,8 +193,11 @@ How one file serves both themes:
   python3 brand/theme-hero-svgs.py && python3 build.py
   ```
 
-  The `.png` beside it is still built and shipped, but only as the `og:image`, where a
-  fixed dark rendering is fine and an SVG would be rejected by most social scrapers.
+  The `.png` beside it is only the `og:image` (the picture shown when a post is shared),
+  because most social sites reject an SVG. The same script redraws it in the light palette
+  whenever it themes or recolours a hero; `--png` redraws them all.
+- **The default share image** `site/og-default.png` is a 1200×630 screenshot of
+  `brand/og-default.html`.
 
 One idea per graphic, lots of negative space.
 

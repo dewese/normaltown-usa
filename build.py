@@ -766,8 +766,8 @@ def load_posts(include_future=False):
 
         png = next(iter(sorted(folder.glob("*.png"))), None)
         # The vector twin of the hero carries its own light/dark stylesheet, so it is what
-        # the page shows. The PNG stays behind as the share image, where a fixed dark
-        # rendering is fine and an SVG would not be accepted.
+        # the page shows. The PNG stays behind as the share image, where an SVG would not
+        # be accepted. brand/theme-hero-svgs.py redraws it in the light palette.
         svg = next(iter(sorted(folder.glob("*.svg"))), None)
         ids = set()
         body_html = md_to_html(body_md, drop_email_cta=False, ids=ids)

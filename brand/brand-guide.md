@@ -32,8 +32,8 @@ cursing, **no em dashes, no ellipses**. Frame the system, not the people.
 Visualize-Value style: **one idea per graphic, reduced to geometry, with the point
 marked in one color.**
 > **V2 note (2026-09-21):** these three colours are now the **dark theme** and the
-> drawing spec for hero art. The site's light default is warm paper `#FBF8F3` with a
-> deep-teal accent `#0E6F63`; see `README.md`.
+> drawing spec for hero art. The site's light default is pale aqua with the
+> brand green `#0E6F63` and blue-side neighbours; see `README.md`.
 
 - **Colors (exactly three):** soft-black `#0F0F0F` (never true black), white
   `#FFFFFF`, teal `#4FC7B4` (the accent that marks "the point"). No gray, no orange.
