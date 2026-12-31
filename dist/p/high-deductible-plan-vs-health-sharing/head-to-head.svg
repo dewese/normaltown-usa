@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif">
-<style id="normaltown-theme">.f-bg{fill:#F3EDE4}.s-bg{stroke:#F3EDE4}.f-ink{fill:#1B1917}.s-ink{stroke:#1B1917}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#141210}.s-bg{stroke:#141210}.f-ink{fill:#F7F3EC}.s-ink{stroke:#F7F3EC}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+<style id="normaltown-theme">.f-bg{fill:#DCEEEE}.s-bg{stroke:#DCEEEE}.f-ink{fill:#0B2F35}.s-ink{stroke:#0B2F35}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#12292F}.s-bg{stroke:#12292F}.f-ink{fill:#EAF6F6}.s-ink{stroke:#EAF6F6}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
   <rect class="f-bg" width="1200" height="1200"/>
 
   <text class="f-ink" x="600" y="170" text-anchor="middle" font-size="44" font-weight="800">Same bet, better shape.</text>

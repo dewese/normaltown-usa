@@ -1,31 +1,39 @@
 
 :root{
-  /* Warm paper by default. Every pair below is checked against WCAG 2.1 AA on its own
-     background; the accessibility statement promises AA, so nothing here is by eye.
-     --accent teal on canvas 5.71:1, ink 16.55:1, muted 6.75:1, white on accent 6.05:1. */
-  --canvas:#FBF8F3; --ink:#1B1917; --accent:#0E6F63; --accent-hover:#0B5F55;
-  --accent-ink:#FFFFFF; --warm:#A54B24; --brand-mark:#0E6F63;
-  --muted:#5C5751; --faint:rgba(27,25,23,.14);
-  --panel:#F3EDE4; --measure:40rem;
+  /* Pale water, brand green, and its blue-side neighbours (2026-12-31). Every text pair is
+     checked against WCAG 2.1 AA on its own background; the accessibility statement promises
+     AA, so nothing here is by eye. brand/theme-hero-svgs.py carries the same values for the
+     illustrations: change both together. */
+  --canvas:#F4FAFA; --ink:#0B2F35; --accent:#0E6F63; --accent-hover:#0B5F55;
+  --accent-ink:#FFFFFF; --warm:#225F88; --brand-mark:#0E6F63;
+  --muted:#43626A; --faint:rgba(11,47,53,.16);
+  --panel:#DCEEEE; --measure:40rem;
+  --band:#0E6F63; --band-2:#0F697C; --band-3:#225F88; --foot:#0A3630;
+  --aqua:#9ADDE0; --shadow:rgba(6,40,44,.5);
   --serif:Fraunces,Georgia,'Times New Roman',serif;
   color-scheme:light dark;
 }
-/* Dark theme: near-black canvas with the light teal accent. One accent colour everywhere;
-   the old turquoise accent was retired 2026-11-02. */
+/* Dark theme: the same colours at night. */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --canvas:#141210; --ink:#F7F3EC; --accent:#4FC7B4; --accent-hover:#6FD8C7;
-    --accent-ink:#141210; --warm:#E8996A; --brand-mark:#4FC7B4;
-    --muted:#A8A199; --faint:rgba(247,243,236,.16);
-    --panel:#1C1917;
+    --canvas:#0A1C20; --ink:#EAF6F6; --accent:#4FC7B4; --accent-hover:#6FD8C7;
+    --accent-ink:#0A1C20; --warm:#8CC4EA; --brand-mark:#4FC7B4;
+    --muted:#A3BFC2; --faint:rgba(234,246,246,.16);
+    --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6);
   }
 }
 :root[data-theme="dark"]{
-  --canvas:#141210; --ink:#F7F3EC; --accent:#4FC7B4; --accent-hover:#6FD8C7;
-  --accent-ink:#141210; --warm:#E8996A; --brand-mark:#4FC7B4;
-  --muted:#A8A199; --faint:rgba(247,243,236,.16);
-  --panel:#1C1917;
+  --canvas:#0A1C20; --ink:#EAF6F6; --accent:#4FC7B4; --accent-hover:#6FD8C7;
+  --accent-ink:#0A1C20; --warm:#8CC4EA; --brand-mark:#4FC7B4;
+  --muted:#A3BFC2; --faint:rgba(234,246,246,.16);
+  --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6);
 }
+/* Coloured areas (header, home hero, topic cards, footer) re-point the same variables, so
+   the logo, links, buttons and focus rings inside them follow without rules of their own. */
+.site-head,.home-hero,.home .topic,.site-foot{
+  --ink:#F0F9F9; --muted:#DCEFEE; --accent:#BDEBED; --accent-hover:#F0F9F9; --accent-ink:#0A3630;
+  --warm:#BDEBED; --brand-mark:var(--aqua); --faint:rgba(240,249,249,.24); color:var(--ink)}
+.site-head,.home-hero{background:var(--band)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -149,11 +157,16 @@ nav.main a:hover,nav.main a[aria-current]{color:var(--ink); text-decoration:none
 .home-actions .quiet{color:var(--ink); font-weight:600; text-decoration:underline; text-underline-offset:.2em;
   text-decoration-color:var(--faint)}
 .home-photo{margin:0; justify-self:end; width:22rem}
-.home-photo img{border-radius:22px; transform:rotate(1.5deg); box-shadow:0 18px 40px -18px rgba(60,40,20,.45)}
+.home-photo img{border-radius:22px; transform:rotate(1.5deg); box-shadow:0 18px 40px -18px var(--shadow)}
 .home-photo figcaption{font-family:var(--serif); font-style:italic; color:var(--muted); font-size:1rem;
   margin:1.1rem 0 0; text-align:center}
-.home .featured{padding:1rem 0 1.5rem}
-.home .topic{border-top:0; border-radius:18px}
+.home .featured{padding:3rem 0 1.5rem}
+.home .topic{border-top:0; border-radius:18px; background:var(--band)}
+.home .topic:nth-child(2){background:var(--band-2)}
+.home .topic:nth-child(3){background:var(--band-3)}
+.home .site-head{border-bottom-color:transparent}
+.home-hero .btn-soft{background:var(--aqua); border-color:var(--aqua); color:var(--accent-ink)}
+.home-hero .btn-soft:hover{background:var(--ink); border-color:var(--ink)}
 .home-latest{padding:1.5rem 0 4rem}
 .home-card{display:grid; grid-template-columns:7rem minmax(0,1fr); gap:1.4rem; align-items:center;
   padding:1.1rem; margin:0 -1.1rem; border-radius:18px; color:var(--ink)}
@@ -359,7 +372,7 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 .about .body, .has-art .body{max-width:var(--measure)}
 .about-photo{margin:.4rem 0 0; isolation:isolate}
 .about-photo img{width:100%; border-radius:22px; background:var(--panel);
-  transform:rotate(1.5deg); box-shadow:0 18px 40px -18px rgba(60,40,20,.45)}
+  transform:rotate(1.5deg); box-shadow:0 18px 40px -18px var(--shadow)}
 .about-photo figcaption{margin:1.2rem 0 0; color:var(--muted); font-family:var(--serif);
   font-style:italic; font-size:1rem; line-height:1.5; text-align:center}
 /* page art (Start Here, CrowdHealth, Resources, FAQ, Contact) uses the same frame */
@@ -374,7 +387,7 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 }
 
 /* footer */
-.site-foot{border-top:1px solid var(--faint); padding:2.5rem 0; color:var(--muted);
+.site-foot{background:var(--foot); border-top:1px solid var(--faint); padding:2.5rem 0; color:var(--muted);
   font-size:.9rem}
 .site-foot .wrap{display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap}
 .site-foot a{color:var(--muted)}

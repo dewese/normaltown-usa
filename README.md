@@ -151,14 +151,23 @@ The site ships **two themes from one set of files**, following the reader's OS s
 
 |  | Light (default) | Dark |
 |---|---|---|
-| canvas | `#FBF8F3` warm paper | `#141210` warm near-black |
-| panel | `#F3EDE4` | `#1C1917` |
-| ink | `#1B1917` | `#F7F3EC` |
-| muted | `#5C5751` | `#A8A199` |
-| accent | `#0E6F63` deep teal | `#4FC7B4` |
-| warm | `#A54B24` clay | `#E8996A` |
+| canvas | `#F4FAFA` pale water | `#0A1C20` deep night teal |
+| panel | `#DCEEEE` pale aqua | `#12292F` |
+| ink | `#0B2F35` | `#EAF6F6` |
+| muted | `#43626A` | `#A3BFC2` |
+| accent | `#0E6F63` brand green | `#4FC7B4` |
+| warm | `#225F88` lake blue | `#8CC4EA` |
+| header + home hero band | `#0E6F63` | `#0B4A44` |
+| topic cards 2 and 3 | `#0F697C` lagoon, `#225F88` lake blue | same |
+| footer band | `#0A3630` | `#071417` |
 
-The dark theme keeps the soft-black canvas with the light teal accent. There is one
+Palette changed 2026-12-31 from warm paper to analogous colours: the brand green and its
+blue-side neighbours, with `#9ADDE0` aqua as the highlight on dark bands. The header, home
+hero, topic cards and footer re-point the same CSS variables, so the logo and links inside
+them follow. To change it again, edit the variables in `build.py` and `PALETTE` in
+`brand/theme-hero-svgs.py`, run that script, then `python3 build.py`.
+
+The dark theme is the same palette at night, with the light teal accent. There is one
 accent colour everywhere: the old turquoise `#2DD4FF` and the separate bitcoin colour
 were retired 2026-11-02, at David's request. Every pair in the table clears WCAG 2.1 AA on its own
 background, which the accessibility statement promises.
