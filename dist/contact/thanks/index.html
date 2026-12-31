@@ -9,8 +9,8 @@
 <title>Got it, thanks | Normaltown USA</title>
 <meta name="description" content="Your message is in my inbox. I&#x27;ll write back as soon as I can.">
 <meta name="author" content="David Dewese">
-<meta name="theme-color" content="#0E6F63" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B4A44" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4FAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1C20" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://www.normaltownusa.com/contact/thanks/">
 <meta property="og:site_name" content="Normaltown USA">
 <meta property="og:locale" content="en_US">
@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=40301c44">
+<link rel="stylesheet" href="/styles.css?v=f636f221">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.normaltownusa.com/#website","url":"https://www.normaltownusa.com/","name":"Normaltown USA","description":"Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.","publisher":{"@id":"https://www.normaltownusa.com/#organization"},"inLanguage":"en-US"},{"@type":"Organization","@id":"https://www.normaltownusa.com/#organization","name":"Normaltown USA","url":"https://www.normaltownusa.com/","logo":{"@type":"ImageObject","url":"https://www.normaltownusa.com/assets/og-default.png","width":1200,"height":630},"founder":{"@id":"https://www.normaltownusa.com/#david"},"description":"Keep more of your paycheck and pay less for health care. Plain-English help with money, medical bills, health insurance, health sharing, and bitcoin.","contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://www.normaltownusa.com/contact/","availableLanguage":"English"}},{"@type":"WebPage","@id":"https://www.normaltownusa.com/contact/thanks/#page","url":"https://www.normaltownusa.com/contact/thanks/","name":"Got it, thanks","description":"Your message is in my inbox. I'll write back as soon as I can.","isPartOf":{"@id":"https://www.normaltownusa.com/#website"},"author":{"@id":"https://www.normaltownusa.com/#david"}}]}</script>
 <script id="keak-script" src="https://script.keak.com/v1/3464" type="text/javascript" data-domain="3464"></script>
 </head>
@@ -82,7 +82,8 @@
 (function(){var h=document.querySelector('.site-head'),b=h.querySelector('.menu-btn');if(!b)return;b.hidden=false;
 function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');}
 b.addEventListener('click',function(){set(!h.classList.contains('open'));});
-h.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});})();
+h.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});
+document.addEventListener('click',function(e){if(!e.target.closest('.site-head .wrap'))set(false);});})();
 </script>
 </body>
 </html>

@@ -824,7 +824,7 @@ CSS = """
   --muted:#43626A; --faint:rgba(11,47,53,.16);
   --panel:#DCEEEE; --measure:40rem;
   --band:#0E6F63; --band-2:#0F697C; --band-3:#225F88; --foot:#0A3630;
-  --aqua:#9ADDE0; --shadow:rgba(6,40,44,.5);
+  --aqua:#9ADDE0; --shadow:rgba(6,40,44,.5); --pill:#FFFFFF; --bar:4.75rem;
   --serif:Fraunces,Georgia,'Times New Roman',serif;
   color-scheme:light dark;
 }
@@ -834,23 +834,23 @@ CSS = """
     --canvas:#0A1C20; --ink:#EAF6F6; --accent:#4FC7B4; --accent-hover:#6FD8C7;
     --accent-ink:#0A1C20; --warm:#8CC4EA; --brand-mark:#4FC7B4;
     --muted:#A3BFC2; --faint:rgba(234,246,246,.16);
-    --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6);
+    --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6); --pill:#17343B;
   }
 }
 :root[data-theme="dark"]{
   --canvas:#0A1C20; --ink:#EAF6F6; --accent:#4FC7B4; --accent-hover:#6FD8C7;
   --accent-ink:#0A1C20; --warm:#8CC4EA; --brand-mark:#4FC7B4;
   --muted:#A3BFC2; --faint:rgba(234,246,246,.16);
-  --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6);
+  --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6); --pill:#17343B;
 }
-/* Coloured areas (header, home hero, topic cards, footer) re-point the same variables, so
+/* Coloured areas (home hero, topic cards, footer) re-point the same variables, so
    the logo, links, buttons and focus rings inside them follow without rules of their own. */
-.site-head,.home-hero,.home .topic,.site-foot{
+.home-hero,.home .topic,.site-foot{
   --ink:#F0F9F9; --muted:#DCEFEE; --accent:#BDEBED; --accent-hover:#F0F9F9; --accent-ink:#0A3630;
   --warm:#BDEBED; --brand-mark:var(--aqua); --faint:rgba(240,249,249,.24); color:var(--ink)}
-.site-head,.home-hero{background:var(--band)}
+.home-hero{background:var(--band)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%; scroll-padding-top:calc(var(--bar) + 1rem)}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){*{transition:none !important}}
 body{
@@ -869,39 +869,46 @@ a:hover{text-decoration:underline}
 img{max-width:100%; height:auto; display:block}
 .wrap{width:100%; max-width:64rem; margin:0 auto; padding:0 1.5rem}
 .skip{position:absolute; left:-999px; top:0; background:var(--accent); color:var(--accent-ink); padding:.5rem 1rem}
-.skip:focus{left:1rem; z-index:10}
+.skip:focus{left:1rem; z-index:30}
 
-/* header */
-.site-head{border-bottom:1px solid var(--faint)}
-.site-head .wrap{display:flex; align-items:center; justify-content:space-between;
-  gap:1rem; padding-top:1.1rem; padding-bottom:1.1rem; flex-wrap:wrap}
+/* header: a floating pill that stays put while the page scrolls under it. The header is a
+   see-through strip of fixed height (--bar); the .wrap inside is the pill, and the phone
+   menu grows out of it over the page instead of pushing the page down. */
+.site-head{position:sticky; top:0; z-index:20; height:var(--bar); padding:.75rem 1rem 0; pointer-events:none}
+.site-head .wrap{display:flex; align-items:center; justify-content:space-between; gap:0 1rem;
+  min-height:3.75rem; max-width:61rem; padding:.4rem .7rem .4rem 1.5rem; pointer-events:auto;
+  background:var(--pill); border:1px solid var(--faint); border-radius:1.875rem;
+  box-shadow:0 14px 30px -14px var(--shadow)}
 .brand{display:flex; align-items:center; flex:none}
 .brand:hover{text-decoration:none}
-.brand .brand-logo{height:34px; width:auto; display:block; color:var(--ink)}
+.brand .brand-logo{height:28px; width:auto; display:block; color:var(--ink)}
 /* Headline serif. A geometric sans in every slot reads like a product; a warm serif on
    the headlines reads like a person wrote it, which is the whole positioning. */
 .hero h1,.page h1,.article-head h1,.body h2,.body h3,.post-card h2,.post-card h3,
 .tile h2,.tile h3,.topic h3,.post-cta h2,.contact-form h2{
   font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 8,"WONK" 1}
 .hero h1,.page h1,.article-head h1{font-weight:700}
-nav.main{display:flex; gap:1.3rem; font-size:.95rem; font-weight:600; flex-wrap:wrap}
-nav.main a{color:var(--muted)}
-nav.main a:hover,nav.main a[aria-current]{color:var(--ink); text-decoration:none}
-.menu-btn{display:none; background:none; border:1px solid var(--faint); border-radius:10px;
-  color:var(--ink); padding:.45rem .6rem; cursor:pointer; line-height:0}
-.menu-btn svg{width:22px; height:22px; display:block}
+nav.main{display:flex; gap:.1rem; font-size:.95rem; font-weight:600}
+nav.main a{color:var(--muted); padding:.4rem .75rem; border-radius:999px; white-space:nowrap}
+nav.main a:hover,nav.main a[aria-current]{color:var(--ink); background:var(--panel); text-decoration:none}
+.menu-btn{display:none; background:none; border:0; border-radius:999px;
+  color:var(--ink); padding:.7rem; cursor:pointer; line-height:0}
+.menu-btn svg{width:24px; height:24px; display:block}
 .menu-btn .x{display:none}
 .site-head.open .menu-btn .bars{display:none}
 .site-head.open .menu-btn .x{display:block}
-@media (max-width:720px){
-  .site-head .wrap{flex-wrap:nowrap}
+@media (max-width:920px){
   .menu-btn{display:block}
-  nav.main{display:none; flex-basis:100%; flex-direction:column; gap:0; padding:.4rem 0 .6rem}
-  nav.main a{padding:.7rem 0; border-top:1px solid var(--faint); font-size:1.05rem}
+  nav.main{display:none; flex-basis:100%; flex-direction:column; padding:.4rem 0 .5rem;
+    margin-left:-.8rem; max-height:calc(100vh - 6rem); overflow-y:auto}
+  nav.main a{padding:.55rem .8rem; font-size:1.05rem}
   .site-head.open .wrap{flex-wrap:wrap}
   .site-head.open nav.main{display:flex}
+  /* no JavaScript: the menu is always open, so it scrolls away with the page */
   .menu-btn[hidden]{display:none}
-  .menu-btn[hidden]~nav.main{display:flex}
+  .menu-btn[hidden]~nav.main{display:flex; max-height:none}
+  .site-head:has(.menu-btn[hidden]){position:static; height:auto}
+  .site-head:has(.menu-btn[hidden]) .wrap{flex-wrap:wrap}
 }
 
 /* hero */
@@ -979,7 +986,9 @@ nav.main a:hover,nav.main a[aria-current]{color:var(--ink); text-decoration:none
 .home .topic{border-top:0; border-radius:18px; background:var(--band)}
 .home .topic:nth-child(2){background:var(--band-2)}
 .home .topic:nth-child(3){background:var(--band-3)}
-.home .site-head{border-bottom-color:transparent}
+/* the home hero's green runs up behind the floating header */
+.home .site-head{margin-bottom:calc(-1 * var(--bar))}
+.home-hero{border-top:var(--bar) solid var(--band)}
 .home-hero .btn-soft{background:var(--aqua); border-color:var(--aqua); color:var(--accent-ink)}
 .home-hero .btn-soft:hover{background:var(--ink); border-color:var(--ink)}
 .home-latest{padding:1.5rem 0 4rem}
@@ -1191,7 +1200,7 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 .about-photo figcaption{margin:1.2rem 0 0; color:var(--muted); font-family:var(--serif);
   font-style:italic; font-size:1rem; line-height:1.5; text-align:center}
 /* page art (Start Here, CrowdHealth, Resources, FAQ, Contact) uses the same frame */
-.page-art{position:sticky; top:1.5rem}
+.page-art{position:sticky; top:calc(var(--bar) + 1.5rem)}
 .page-art figcaption .partner-mark{margin:.55rem auto 0}
 
 @media (max-width:820px){
@@ -1212,17 +1221,18 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 @media (max-width:640px){
   body{font-size:17px}
   .hero{padding:3rem 0 1.6rem}
-  nav.main{gap:.9rem; font-size:.9rem}
-  .brand .brand-logo{height:28px}
+  .brand .brand-logo{height:26px}
   .author-box{flex-direction:column}
 }
+@media (max-width:360px){.brand .brand-logo{height:22px}}
 """
 
 MENU_SCRIPT = """<script>
 (function(){var h=document.querySelector('.site-head'),b=h.querySelector('.menu-btn');if(!b)return;b.hidden=false;
 function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');}
 b.addEventListener('click',function(){set(!h.classList.contains('open'));});
-h.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});})();
+h.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});
+document.addEventListener('click',function(e){if(!e.target.closest('.site-head .wrap'))set(false);});})();
 </script>"""
 
 CSS_VERSION = hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8]
@@ -1376,6 +1386,8 @@ def layout(title, description, body, canonical, og_image=None, og_type="article"
         nav_items.append(f'    <a href="{href}"{cur}>{label}</a>')
     nav = "\n".join(nav_items)
     graph = {"@context": "https://schema.org", "@graph": schema} if schema else None
+    # The browser's own bar takes the colour at the top of the page: green on the home hero, canvas elsewhere.
+    bar_light, bar_dark = ("#0E6F63", "#0B4A44") if "home" in body_class.split() else ("#F4FAFA", "#0A1C20")
     BODY_CLASS = f' class="{html.escape(body_class, quote=True)}"' if body_class else ""
     return f"""<!doctype html>
 <html lang="en">
@@ -1386,8 +1398,8 @@ def layout(title, description, body, canonical, og_image=None, og_type="article"
 {ga}<title>{html.escape(page_title)}</title>
 <meta name="description" content="{desc}">
 <meta name="author" content="{AUTHOR}">
-<meta name="theme-color" content="#0E6F63" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B4A44" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="{bar_light}" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="{bar_dark}" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="{canonical}">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:locale" content="en_US">
