@@ -1,6 +1,6 @@
 # Health Sharing for the Self-Employed
 
-> Health sharing fits the self-employed because it's a flat, predictable cost ($60 per person a month plus a modest crowd contribution with CrowdHealth), it isn't tied to a job, and a care advocate guides you through the bills you'd otherwise fight alone. One honest catch: sharing contributions generally aren't tax-deductible the way self-employed insurance premiums can be.
+> Health sharing fits the self-employed because it's a flat, predictable cost ($65 per person a month plus a modest crowd contribution with CrowdHealth), it isn't tied to a job, and a care advocate guides you through the bills you'd otherwise fight alone. One honest catch: sharing contributions generally aren't tax-deductible the way self-employed insurance premiums can be.
 
 If you work for yourself, healthcare is one of the biggest, most annoying line items you deal with, and nobody hands you a group plan to make it easy. I've been there. When you're a 1099 worker, a freelancer, or running your own small shop, you feel the full price of coverage in a way employees never do. That's exactly why so many self-employed folks end up looking hard at health sharing. Let me walk through why it fits, and where to be careful.
 
@@ -14,7 +14,7 @@ That's a brutal number to cover out of your own revenue. So the search for somet
 
 A few reasons it lines up well with working for yourself:
 
-- **A flat, predictable cost.** With CrowdHealth, the service I use, it's $60 per person per month plus a modest crowd contribution ([the real monthly cost, month by month](/p/the-real-monthly-cost-of-health-sharing/)). When your income is lumpy, a flat, low base cost is a gift.
+- **A flat, predictable cost.** With CrowdHealth, the service I use, it's $65 per person per month plus a modest crowd contribution ([the real monthly cost, month by month](/p/the-real-monthly-cost-of-health-sharing/)). When your income is lumpy, a flat, low base cost is a gift.
 - **It's not tied to a job.** It's yours. It moves with you through good months and slow months, new clients and dropped ones.
 - **You're already the type it's built for.** Self-employed people are usually comfortable managing a bit of risk to keep costs sane. That's the health sharing mindset exactly.
 - **A human helps with the bills.** When you don't have an HR department, having a care advocate guide you, and a team that negotiates big bills down, is worth a lot. I wrote about [what care advocates do](https://www.normaltownusa.com/p/what-a-care-advocate-actually-does).
@@ -49,6 +49,6 @@ Yes. It isn't tied to any employer, so it moves with you through good months and
 
 Want to see your own number? Use my code **NORMAL**: [check CrowdHealth](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members get their first 3 months at $99 a month per member with code NORMAL.
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are now the 2027 ones.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, and I only refer you to things I would tell a friend about. Health sharing is not insurance, and nothing here is medical, tax, or financial advice.*

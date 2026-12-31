@@ -1,12 +1,12 @@
 # High-Deductible Plan vs. Health Sharing: The Head-to-Head
 
-> If you're healthy and already on a high-deductible plan to keep costs down, health sharing is usually the same bet made better: a lower monthly number ($60 per person plus a modest crowd contribution) and a $500 step per event instead of a $7,000 to $15,000 wall. The trade is giving up the legal guarantee and the hard out-of-pocket maximum.
+> If you're healthy and already on a high-deductible plan to keep costs down, health sharing is usually the same bet made better: a lower monthly number ($65 per person plus a modest crowd contribution) and a $500 step per event instead of a $7,000 to $15,000 wall. The trade is giving up the legal guarantee and the hard out-of-pocket maximum.
 
 A lot of responsible families end up on a high-deductible health plan because it has the lowest monthly bill on the menu. If that's you, you're already comfortable carrying some risk to keep your monthly cost down. That's exactly the mindset health sharing is built for. So let's put them side by side and do the actual math, no spin.
 
 ## What each one costs you monthly
 
-With a **high-deductible plan**, you pay a premium every month, and for a family that's often several hundred to over a thousand dollars, even before anyone gets sick. With **health sharing** through CrowdHealth, the service I use, you pay a flat $60 per person per month, plus a modest monthly contribution to the crowd. For most healthy families, the health sharing monthly number lands lower. I broke down [the real monthly math](https://www.normaltownusa.com/p/the-real-monthly-cost-of-health-sharing).
+With a **high-deductible plan**, you pay a premium every month, and for a family that's often several hundred to over a thousand dollars, even before anyone gets sick. With **health sharing** through CrowdHealth, the service I use, you pay a flat $65 per person per month, plus a modest monthly contribution to the crowd. For most healthy families, the health sharing monthly number lands lower. I broke down [the real monthly math](https://www.normaltownusa.com/p/the-real-monthly-cost-of-health-sharing).
 
 So round one, monthly cost, usually goes to health sharing for a healthy family.
 
@@ -51,6 +51,6 @@ On a high-deductible plan: a year of premiums plus the full $6,000, because you 
 
 Want to run your own comparison? Use my code **NORMAL**: [check CrowdHealth](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members get their first 3 months at $99 a month per member with code NORMAL.
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are now the 2027 ones.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, and I only refer you to things I would tell a friend about. Health sharing is not insurance, and nothing here is medical, tax, or financial advice.*

@@ -1,6 +1,6 @@
 # Why the CrowdHealth Bill Climbs Toward Year End
 
-> CrowdHealth's average monthly cost tends to rise in the fall. For a single member under 55 it went from $135 in July 2026 to $165 in October, counting the $60 fee. The last two times, it dropped back in January. That's a pattern, not a promise. The number that protects you is the cap: under 55, the crowd can never ask more than $140 a month, so your worst month is $200.
+> CrowdHealth's average monthly cost tends to rise in the fall. For a single member under 55 it went from $135 in July 2026 to $165 in October, counting the $60 fee. The last two times, it dropped back in January. That's a pattern, not a promise. The number that protects you is the cap: under 55, the crowd can never ask more than $140 a month, so with the 2027 fee of $65, your worst month is $205.
 
 I canceled my family's expensive insurance plan, and the four of us have been CrowdHealth members since 2022. So this is my bill too. If you're a CrowdHealth member, you've probably noticed the monthly number creeping up lately. You're not imagining it. And CrowdHealth says so too: the ask ticks up toward year end, same as past years.
 
@@ -48,9 +48,9 @@ Think of it like the electric bill in a Texas August. You don't know the exact n
 
 ## How I plan for it
 
-**Budget for the cap, not the average.** Under 55, the crowd can ask up to $140 a month. With the $60 fee, that's $200. From 55 to 64, it's $340. For a family of four or more, the crowd cap is $420 per family, so with four $60 fees it's $660. If your budget handles the cap, a high month is just a month. I walk through this in [how much CrowdHealth costs](/p/crowdhealth-cost/).
+**Budget for the cap, not the average.** Under 55, the crowd can ask up to $140 a month. With the $65 fee, that's $205. From 55 to 64, it's $345. For a family of four, the crowd cap is $420 per family, so with four $65 fees it's $680. If your budget handles the cap, a high month is just a month. I walk through this in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
-**Remember the fee goes up in January.** Starting January 1, 2027, the advocacy fee is $65 per member, not $60. If the crowd caps stay the same, the worst month becomes $205 under 55, $345 from 55 to 64, and $680 for a family of four. So even if the ask drops in January like it has before, part of that drop goes to the higher fee. The other 2027 changes are in [what changes at CrowdHealth on January 1, 2027](/p/crowdhealth-2027-changes/).
+**Remember the fee went up in January.** Since January 1, 2027, the advocacy fee is $65 per member, not $60. The crowd caps stayed the same. So even if the ask drops in January like it has before, part of that drop goes to the higher fee. The other 2027 changes are in [what changes at CrowdHealth on January 1, 2027](/p/crowdhealth-2027-changes/).
 
 **Look at the year, not the month.** A $165 October next to a $125 January averages out. Compare your yearly total to insurance, which I do in [the all-in yearly cost, side by side](/p/the-all-in-yearly-cost-side-by-side/).
 
@@ -66,11 +66,11 @@ That's the trade. Insurance gives you a fixed monthly bill and a big deductible.
 
 ### Is the October 2026 number the highest it's been?
 
-For a single member under 55, $165 matches December 2024 as the highest month on CrowdHealth's chart. It's still $35 under the $200 cap.
+For a single member under 55, $165 matches December 2024 as the highest month on CrowdHealth's chart. It's still $35 under the $200 worst month for 2026.
 
 ### Will it drop in January 2027?
 
-Nobody knows. It dropped the last two Januaries. The fee also goes up $5 per member on January 1, 2027, so the total may not drop as much even if the ask does.
+Nobody knows. It dropped the last two Januaries. The fee also went up $5 per member on January 1, 2027, so the total may not drop as much even if the ask does.
 
 ### Does the Longevity Discount help with this?
 

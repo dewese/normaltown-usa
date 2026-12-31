@@ -70,7 +70,7 @@ And the nice thing about plumbing is that it can be re-routed.
 
 If the real problem is how the money flows, then the fix is a setup where the company makes its money one honest way, a flat fee, and has no reason to deny you or run up your bill.
 
-That's the idea behind something called [health sharing](/p/what-is-health-sharing/). Instead of an insurance company, a big group of regular people agree to chip in for each other's large medical bills. One of these, called CrowdHealth, charges a flat $60 a month, plus your share of other members' bills as they come up. Because they make their money from that flat fee, and not from a cut of your bills, they have no reason to want your bills to grow. (Full honesty here. I'm a member, and I'll earn a small referral if you ever join through my link at the bottom. No pressure either way.)
+That's the idea behind something called [health sharing](/p/what-is-health-sharing/). Instead of an insurance company, a big group of regular people agree to chip in for each other's large medical bills. One of these, called CrowdHealth, charges a flat $65 a month, plus your share of other members' bills as they come up. Because they make their money from that flat fee, and not from a cut of your bills, they have no reason to want your bills to grow. (Full honesty here. I'm a member, and I'll earn a small referral if you ever join through my link at the bottom. No pressure either way.)
 
 If you want to see how it works before deciding, you can [look at CrowdHealth with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL).
 
@@ -110,7 +110,7 @@ No. Your doctor almost certainly wants you healthy. The problem is the plumbing,
 
 ### Is there a setup where the company isn't paid to run up your bill?
 
-Health sharing is one. My family of four uses CrowdHealth, which charges a flat $60 a month per person and makes its money from that fee, not a cut of your bills. It's not insurance, there's no legal guarantee a bill gets paid, and it's wrong for some people. Start with [What Is Health Sharing?](/p/what-is-health-sharing/).
+Health sharing is one. My family of four uses CrowdHealth, which charges a flat $65 a month per person and makes its money from that fee, not a cut of your bills. It's not insurance, there's no legal guarantee a bill gets paid, and it's wrong for some people. Start with [What Is Health Sharing?](/p/what-is-health-sharing/).
 
 ## Sources
 
@@ -122,6 +122,6 @@ Health sharing is one. My family of four uses CrowdHealth, which charges a flat 
 
 ---
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are now the 2027 ones.*
 
 *Nothing here is financial, medical, tax, or legal advice. I'm just a guy who did the homework, sharing what I learned. You make your own calls. This post contains an affiliate link to CrowdHealth. If you join through it, I may earn a referral at no extra cost to you.*

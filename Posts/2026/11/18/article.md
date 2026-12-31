@@ -44,7 +44,7 @@ You budget the maximum every month. Whatever the crowd didn't need goes to savin
 
 ## The honest part
 
-**It's your money, not a gift.** Nobody is handing you free bitcoin. The swept amount is money that would otherwise have stayed in your account. What this really does is set your health budget at the maximum: $200 a month for a single member under 55 with today's $60 fee, or $205 starting January 1, 2027, when the fee goes to $65 (if the crowd caps stay the same). If paying the max is a stretch, this makes your month tighter, not looser.
+**It's your money, not a gift.** Nobody is handing you free bitcoin. The swept amount is money that would otherwise have stayed in your account. What this really does is set your health budget at the maximum: $205 a month for a single member under 55, with the $65 fee that started January 1, 2027. If paying the max is a stretch, this makes your month tighter, not looser.
 
 **Bitcoin's price swings hard.** It can drop a lot and stay down for years. The $35 swept in October could be worth less by Christmas. Only sweep money you can leave alone, and keep your $500 member commitment in plain cash. I wrote about that in [why my $500 cushion lives in cash, not bitcoin](/p/why-my-500-cushion-lives-in-cash/).
 

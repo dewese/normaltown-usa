@@ -1,6 +1,6 @@
 # Where the Crowd's Money Actually Goes
 
-> Your CrowdHealth payment splits two ways. The flat $60 fee goes to CrowdHealth to run the thing. The monthly crowd ask goes to other members' medical bills. In September 2026, injuries were 44.0% of the health events members funded, pregnancy 25.4%, illness 13.9%, wellness 10.7%, and other 6.1%. CrowdHealth reports funding 100% of eligible bills that month, and about 4% of submitted bills were ruled ineligible.
+> Your CrowdHealth payment splits two ways. The flat $65 fee goes to CrowdHealth to run the thing. The monthly crowd ask goes to other members' medical bills. In September 2026, injuries were 44.0% of the health events members funded, pregnancy 25.4%, illness 13.9%, wellness 10.7%, and other 6.1%. CrowdHealth reports funding 100% of eligible bills that month, and about 4% of submitted bills were ruled ineligible.
 
 My family of four has been on CrowdHealth since 2022, ever since I canceled our expensive insurance plan. When you pay into a crowd every month, it's fair to ask where the money lands. Is it paying for somebody's yacht? For marketing? For my neighbor's knee?
 
@@ -12,7 +12,7 @@ Think of a road trip with friends. When the tank runs low, everybody chips in fo
 
 CrowdHealth works the same way.
 
-**The $60 advocacy fee** goes to CrowdHealth. It pays for the company: the app, the people who negotiate bills, and your Care Advocate. It's per member, children included. Starting January 1, 2027, it's $65.
+**The $65 advocacy fee** goes to CrowdHealth. It pays for the company: the app, the people who negotiate bills, and your Care Advocate. It's per member, children included. It was $60 until January 1, 2027.
 
 **The monthly crowd ask** goes to other members' bills. In September 2026, the average ask was $95 for members under 55, $190 for ages 55 to 64, and $285 for a family of four or more. That's the gas money, and it goes from member to member. CrowdHealth's pricing page describes the fee as the part that goes to CrowdHealth, and the contribution as what you're asked each month to help another member. The company's pay is the flat fee, not a cut of the bills, which is a big part of why I trust the setup.
 

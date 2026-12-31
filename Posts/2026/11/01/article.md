@@ -26,8 +26,8 @@ I canceled my family's expensive insurance plan, and the four of us have been Cr
 
 The monthly side has three numbers you can see before you join:
 
-- A flat $60 per member per month (it goes to $65 starting January 1, 2027).
-- A monthly crowd ask that moves around but has a hard cap: $140 per person under 55, $280 from 55 to 64, $420 per family for a family of four or more. Today the most a single member under 55 can pay in a month is $200, fee included.
+- A flat $65 per member per month (it was $60 until January 1, 2027).
+- A monthly crowd ask that moves around but has a hard cap: $140 per person under 55, $280 from 55 to 64, $420 per family for a family of four or more. Today the most a single member under 55 can pay in a month is $205, fee included.
 - CrowdHealth's own average for October 2026 was $165 a month for a single member under 55 and $555 for a family of four, before a 1% to 3% card or bank fee.
 
 I walk through the full math in [how much CrowdHealth costs](/p/crowdhealth-cost/) and compare it head to head in [health sharing vs. insurance](/p/health-sharing-vs-insurance-honest-trade-offs/). If those numbers beat your renewal, you can [join with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL) and get your first 3 months at $99 a month per member.
@@ -68,7 +68,7 @@ No. You can join any month. That's handy, but it doesn't change the insurance si
 ## Sources
 
 - [HealthCare.gov: dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): November 1 start, December 15 for January 1 coverage, January 15 end.
-- [CrowdHealth pricing calculator](https://www.joincrowdhealth.com/pricing?referral_code=NORMAL): the $60 fee and the monthly crowd cap for your household.
+- [CrowdHealth pricing calculator](https://www.joincrowdhealth.com/pricing?referral_code=NORMAL): the $65 fee and the monthly crowd cap for your household.
 - [CrowdHealth crowdfunding results](https://www.joincrowdhealth.com/crowdfunding-results?referral_code=NORMAL): 99.9% of eligible bills funded to date.
 - [CrowdHealth monthly cost history](https://www.joincrowdhealth.com/monthly-cost-insights?referral_code=NORMAL): October 2026 average costs.
 - [CrowdHealth FAQ](https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL): state insurance requirements and what CrowdHealth is not.

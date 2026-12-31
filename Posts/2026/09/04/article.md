@@ -12,7 +12,7 @@ Second, read the guidelines on what is eligible. Health sharing is not insurance
 
 ## Days 1 to 7: signing up
 
-Sign-up is mostly answering honest questions about your health and picking your household. You will see your monthly number, the flat $60 per person advocacy fee plus the community contribution. New members typically get a discount on their first few months, which softens the switch while you get your footing.
+Sign-up is mostly answering honest questions about your health and picking your household. You will see your monthly number, the flat $65 per person advocacy fee plus the community contribution. New members typically get a discount on their first few months, which softens the switch while you get your footing.
 
 One practical note: do not cancel your old coverage until your health sharing membership is active and you understand any waiting periods. Overlap by a few days on purpose. There is no prize for a scary gap.
 
@@ -52,6 +52,6 @@ A real person you can text, call, or email who helps you find fair-priced care a
 
 If you are ready to see your number and the new-member deal ($99 a month per member for your first 3 months), use my code **NORMAL**: [start at CrowdHealth](https://www.joincrowdhealth.com/?referral_code=NORMAL).
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are now the 2027 ones.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, and I only refer you to things I would tell a friend about. Health sharing is not insurance, and nothing here is medical, tax, or financial advice.*

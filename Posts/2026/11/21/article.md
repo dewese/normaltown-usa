@@ -24,7 +24,7 @@ Here's the most you'd be asked to chip in for other members each month. The Orig
 | Ages 55 to 64 | $280 | $50 |
 | Families of 4+ | $420 | $75 |
 
-The Black Swan guide says the advocacy fee is the same for everyone: $60 per member per month today, $65 starting January 1, 2027. So for a single member under 55, the worst case today is about $85 a month on Black Swan, against $200 on Original.
+The Black Swan guide says the advocacy fee is the same for everyone: $65 per member per month since January 1, 2027. So for a single member under 55, the worst case is about $90 a month on Black Swan, against $205 on Original.
 
 Prices change, so plug your own family into [the pricing calculator](https://www.joincrowdhealth.com/pricing?referral_code=NORMAL) and pick $15,000 before you decide.
 

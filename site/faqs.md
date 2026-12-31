@@ -18,7 +18,7 @@ No. I'm not a financial advisor, a doctor, a tax pro, or a lawyer. I'm a guy who
 
 ### How does Normaltown USA make money?
 
-Honestly, not much yet, and the site costs almost nothing to run. The one way it earns: my family uses a health sharing service called CrowdHealth, and if you join through my link with code **NORMAL**, you get your first 3 months at $99 a month per member and I earn a referral bonus if you stick around. It costs you nothing extra. I only point you to things I'd tell a friend about, and I always say when a link pays me.
+Honestly, not much yet, and the site costs almost nothing to run. The main way it earns: my family uses a health sharing service called CrowdHealth, and if you join through my link with code **NORMAL**, you get your first 3 months at $99 a month per member and I earn a referral bonus if you stick around. River, where I buy bitcoin, can also pay me a bonus when somebody signs up through my link. It costs you nothing extra. I only point you to things I'd tell a friend about, and I always say when a link pays me.
 
 ### How often do you post?
 

@@ -18,7 +18,7 @@ Nobody signed a contract. Nobody profits. It's just neighbors agreeing that one 
 
 Here's the plain mechanics, with a real example so it's not hand-wavy. I'll use CrowdHealth, since I'm a member and know it firsthand. (Full honesty up front: I'll earn a small referral if you ever join through [my link](https://www.joincrowdhealth.com/?referral_code=NORMAL). No pressure either way, and everything below is the honest version, warts included.)
 
-- **You pay a flat monthly amount.** With CrowdHealth it's about $60 a month for one adult (I break down [the full monthly cost](/p/the-real-monthly-cost-of-health-sharing/) separately). That fee runs the operation. It is not a pot of money betting on your health.
+- **You pay a flat monthly amount.** With CrowdHealth it's about $65 a month for one adult (I break down [the full monthly cost](/p/the-real-monthly-cost-of-health-sharing/) separately). That fee runs the operation. It is not a pot of money betting on your health.
 - **When something big happens, you cover the first $500.** A broken arm, a surgery, a scary trip to the ER. The first $500 of that event is yours to handle.
 - **The crowd funds the rest.** Past that first $500, your bill becomes a request the community funds. The barn goes back up.
 - **They fight the bill first.** Before anyone chips in, they push for the cash price, which is very often far lower than the "insurance" price for the exact same care. A smaller bill is easier on everyone.
@@ -73,7 +73,7 @@ No. Insurance is a legal contract where a company must pay covered claims. Healt
 
 ### How much does health sharing cost per month?
 
-With CrowdHealth it's a flat $60 a month per member for the service, plus a modest, variable amount that goes to other members' bills. When you have a health event, you cover the first $500 and the community shares the rest. I break the real numbers down in [What Health Sharing Actually Costs Each Month](/p/the-real-monthly-cost-of-health-sharing/).
+With CrowdHealth it's a flat $65 a month per member for the service, plus a modest, variable amount that goes to other members' bills. When you have a health event, you cover the first $500 and the community shares the rest. I break the real numbers down in [What Health Sharing Actually Costs Each Month](/p/the-real-monthly-cost-of-health-sharing/).
 
 ### Who is health sharing wrong for?
 
@@ -85,6 +85,6 @@ Yes. My wife, our two girls, and I are on CrowdHealth. I write about what we act
 
 ---
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are now the 2027 ones.*
 
 *Nothing here is financial, medical, tax, or legal advice. I'm just a guy who did the homework, sharing what I learned. You make your own calls. This post contains an affiliate link to [CrowdHealth](https://www.joincrowdhealth.com/?referral_code=NORMAL). If you join through it, I may earn a referral at no extra cost to you.*
