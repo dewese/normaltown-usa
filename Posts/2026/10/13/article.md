@@ -82,7 +82,7 @@ Other members' stories are less tidy. One husband wrote that the community paid 
 
 **Long-term care stops early.** Hospice or long-term care past 30 days isn't eligible. Neither is skilled nursing care.
 
-**Nobody has to pay.** CrowdHealth's homepage says 99% of eligible bills have been funded. That's a strong record, and it isn't a guarantee. CrowdHealth is not insurance. I walk through the bad version in [what if the crowd doesn't fund your bill](/p/what-if-the-crowd-doesnt-fund-your-bill/).
+**Nobody has to pay.** CrowdHealth's homepage says {{funded_rate}} of eligible bills have been funded. That's a strong record, and it isn't a guarantee. CrowdHealth is not insurance. I walk through the bad version in [what if the crowd doesn't fund your bill](/p/what-if-the-crowd-doesnt-fund-your-bill/).
 
 ## What about screenings?
 
@@ -145,7 +145,7 @@ CrowdHealth says there's no maximum for eligible bills. The $25,000 yearly limit
 - [CrowdHealth member guide](https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL): one $500 per health event, the 12-month closing rule, the five-year pre-existing rule, drug and care limits, clinical review, and screening colonoscopies.
 - [CrowdHealth 2027 member guide updates](https://www.joincrowdhealth.com/member-guide-updates?referral_code=NORMAL): the 2027 wellness rules and the $65 fee.
 - [CrowdHealth FAQ](https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL): no maximum on bills, and the 12-month prescription limit.
-- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): the largest funded bills and the 99% figure, read January 1, 2027.
+- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): the largest funded bills and the {{funded_rate}} figure, read {{facts_checked}}.
 - [HealthCare.gov on pre-existing conditions](https://www.healthcare.gov/coverage/pre-existing-conditions/): marketplace insurers can't refuse you or charge more because of your health.
 - [HealthCare.gov dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): the January 15 end of open enrollment.
 

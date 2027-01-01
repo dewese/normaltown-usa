@@ -2,9 +2,9 @@
 <style id="normaltown-theme">.f-bg{fill:#DCEEEE}.s-bg{stroke:#DCEEEE}.f-ink{fill:#0B2F35}.s-ink{stroke:#0B2F35}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#12292F}.s-bg{stroke:#12292F}.f-ink{fill:#EAF6F6}.s-ink{stroke:#EAF6F6}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
 <rect class="f-bg" width="1200" height="1200"/>
 <circle class="s-ink" cx="600" cy="560" r="230" stroke-width="3" fill="none"/>
-<path class="s-ac" d="M600.0 330.0 A230 230 0 1 1 597.1 330.0" stroke-width="26" fill="none" stroke-linecap="butt"/>
-<text class="f-ink" x="600" y="566" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="96" font-weight="600" text-anchor="middle">99.9%</text>
+<path class="s-ac" d="M600.0 330.0 A230 230 0 1 1 585.6 330.5" stroke-width="26" fill="none" stroke-linecap="butt"/>
+<text class="f-ink" x="600" y="566" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="96" font-weight="600" text-anchor="middle">99%</text>
 <text class="f-ink" x="600" y="626" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle">of eligible bills funded</text>
-<text class="f-ac" x="600" y="900" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="76" font-weight="600" text-anchor="middle">53,877</text>
+<text class="f-ac" x="600" y="900" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="76" font-weight="600" text-anchor="middle">70,000+</text>
 <text class="f-ink" x="600" y="950" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle">bills funded so far</text>
 </svg>

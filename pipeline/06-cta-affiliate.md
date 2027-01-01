@@ -123,11 +123,10 @@ rules) somewhere in the body of every referral post.
 - **About 35,000 members** (set by David 2026-09-30; CrowdHealth's CEO said "35,000
   members as of today" in the Sept 23, 2026 webinar, and 40,000 who have ever joined).
   The 15,000 to 17,000 figure used from 09-28 to 09-30 was too low and is corrected.
-- **53,877 bills funded**, and **99.8% of submitted bills get funded** (both verified
-  2026-09-28).
-- **Use the two together, carefully.** 53,877 bills across about 35,000 members is about
-  three funded bills for every two members. Do not use the old "more than three funded
-  bills per member" line, which was built on the 16,000 figure.
+- **Bills funded, funded rate, members and Trustpilot rating** live in `site/facts.txt`. Write
+  `{{bills_funded}}`, `{{funded_rate}}`, `{{members}}` and `{{trustpilot_rating}}` in posts, never the
+  number. The rate is for *eligible* bills, not submitted ones. Don't write bills-per-member ratios;
+  they go stale when either number changes.
 - ~7 days average from complete bill submission to fully funded; reimbursed ~2 days
   after approval.
 - **~$100 million** total saved vs. traditional insurance. CrowdHealth's own figure,
@@ -201,8 +200,7 @@ This time the pages loaded from David's Mac, so these were read from the page te
 
 1. **Member count. SETTLED 2026-09-30: David says 35,000.** Corrected in the hub, the
    09/02 and 09/25 posts (with a dated correction line), and the 10/03 post.
-2. **"99.8% of submitted bills get funded." SETTLED 2026-09-30: David is fine leaving
-   the 99.8% and 99% wordings as they are.** For reference, CrowdHealth's homepage says 99% of
+2. **Funded rate. SETTLED 2027-01-01: use the homepage figure, from `site/facts.txt`.** For reference, CrowdHealth's homepage says 99% of
    *eligible* bills, and its monthly results show 3% to 5% of *submitted* bills ruled
    ineligible. The October posts say "more than 99% of eligible bills". The "submitted"
    wording in older posts overstates it.

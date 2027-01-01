@@ -74,7 +74,7 @@ If you've read your records and you're in the clear, you can [join with my code 
 
 ## The part I have to say
 
-Even outside these rules, CrowdHealth is not insurance. There's no legal guarantee any bill gets funded, and no state regulator to call if one doesn't. The record is strong: CrowdHealth says 99.9 percent of eligible bills have been funded to date, 53,877 bills in all. But a record is not a promise.
+Even outside these rules, CrowdHealth is not insurance. There's no legal guarantee any bill gets funded, and no state regulator to call if one doesn't. The record is strong: CrowdHealth says {{funded_rate}} of eligible bills have been funded to date, {{bills_funded}} bills in all. But a record is not a promise.
 
 The whole picture, including costs and the monthly cap, is on my [CrowdHealth guide](/crowdhealth/).
 

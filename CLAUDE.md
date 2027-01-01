@@ -40,6 +40,9 @@ The scripts in `monitor/` expect the private repo at `monitor/private` (a git-ig
   (`git fetch --unshallow origin` if it's shallow), because "Updated" dates come from git history.
 - Pushing to `main` changes the live site. Push there when the owners ask for the change to go
   live; otherwise use a branch.
+- **Shared numbers live in `site/facts.txt`.** In posts, `publish.md` and pages, write `{{bills_funded}}`,
+  `{{funded_rate}}`, `{{members}}` or `{{trustpilot_rating}}`, never the number itself. To change one
+  everywhere, edit that file. Two pictures listed there need redrawing by hand.
 - CrowdHealth links keep `referral_code=NORMAL`. River signup links keep `r=EYL3QNCO`.
 
 ## Already automated

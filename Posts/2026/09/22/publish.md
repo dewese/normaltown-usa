@@ -5,7 +5,7 @@
 | **URL slug** | `is-health-sharing-legit` |
 | **Title tag** | `Is Health Sharing Legit? How to Tell a Real One From a Shady One` |
 | **Subtitle** | `Yes, and the good ones prove it by being upfront that they're not insurance.` |
-| **Meta description** | `Is health sharing legit? Yes: real, legal, decades old, and CrowdHealth has funded 53,877 bills. But legit isn't insurance. A checklist to vet any one.` |
+| **Meta description** | `Is health sharing legit? Yes: real, legal, decades old, and CrowdHealth has funded {{bills_funded}} bills. But legit isn't insurance. A checklist to vet any one.` |
 | **Category** | Health |
 | **Updated** | 2026-09-28 |
 
