@@ -71,7 +71,7 @@ Last updated 2026-09-30. On that date I corrected this page to say the $99 price
 
 ### Does using your link cost me more?
 
-No. It costs you less. The code **NORMAL** gets you 3 months at $99 per member, which is a discount off what you'd pay going direct. CrowdHealth pays me out of their own marketing budget, not out of your bill.
+No. It costs you less. The [CrowdHealth promo code **NORMAL**](/p/crowdhealth-promo-code/) gets you 3 months at $99 per member, which is a discount off what you'd pay going direct. CrowdHealth pays me out of their own marketing budget, not out of your bill.
 
 ### Would you still recommend CrowdHealth without the referral?
 

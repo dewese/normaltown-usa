@@ -117,6 +117,16 @@ Maryland's insurance regulator [published a consumer advisory about CrowdHealth]
 
 Some states also have their own insurance mandates that affect you, and my list of which ones is out of date, so check your own state before you cancel anything.
 
+## CrowdHealth reviews and complaints
+
+Members rate CrowdHealth 4.9 stars on [Trustpilot](https://www.trustpilot.com/review/joincrowdhealth.com). The unhappy reviews are worth your time too, because they show where it falls short:
+
+- **Routine care.** One member had six routine bills in a year and only one was shared. That's [how the rules work](/p/six-routine-visits-one-covered/), and it surprises people.
+- **Slow paybacks on small bills.** One $300 wellness bill took about five weeks over the holidays.
+- **No guarantee.** Health policy experts warn that payment isn't guaranteed and that long-term illness is the weak spot. I agree with a good part of that, and I went through it in [what the critics say about CrowdHealth](/p/what-the-critics-say-about-crowdhealth/).
+
+If you're still wondering whether it's a real company, I checked the record in [is CrowdHealth legit](/p/is-crowdhealth-legit/).
+
 ## Who should not join
 
 I'd rather you skip this than join and get hurt. Don't join if:
@@ -171,7 +181,7 @@ No. It isn't minimum essential coverage. There's no federal penalty for that any
 
 ### Is there a CrowdHealth discount code?
 
-Yes. Code **NORMAL** gets you your first 3 months at $99 a month per member. That's the standard member referral, and it's three months, not six, whatever the coupon sites claim. It's below.
+Yes. Code **NORMAL** gets you your first 3 months at $99 a month per member. That's the standard member referral, and it's three months, not six, whatever the coupon sites claim. Here's [how the CrowdHealth promo code works](/p/crowdhealth-promo-code/).
 
 ## If you decide it fits
 

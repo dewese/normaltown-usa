@@ -55,7 +55,7 @@ Yes. The fee is per member, children included. A family of four goes from $240 t
 
 ### Will the $99 intro price change?
 
-CrowdHealth hasn't announced a change. Right now, new members who join with a referral code get their first 3 months at $99 a month per member.
+CrowdHealth hasn't announced a change. Right now, new members who join with a [CrowdHealth promo code](/p/crowdhealth-promo-code/) get their first 3 months at $99 a month per member.
 
 ### Do I need to do anything on January 1?
 

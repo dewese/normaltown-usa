@@ -1530,6 +1530,9 @@ _JOIN_BEFORE_BABY = ("Planning a baby, not expecting one yet?",
                      "Timing decides this one. Your due date has to be at least 300 days after you join, "
                      "and a pregnancy that has already started isn't eligible.")
 OFFER_BY_SLUG = {
+    "crowdhealth-promo-code": ("Ready to use the code?",
+                               "My family of four has used CrowdHealth since 2022. The button opens CrowdHealth's "
+                               "site with code NORMAL already in the link."),
     "crowdhealth-pre-existing-conditions": (
         "Nothing in your chart from the last five years?",
         "Then CrowdHealth may fit, and my family of four has used it since 2022. If something is in there, "
@@ -1558,6 +1561,7 @@ OFFER_SKIP = {"who-health-sharing-is-wrong-for", "how-to-cancel-crowdhealth",
 # How many <h2> sections to show before the card, where the usual rule picks a bad spot.
 # Mostly numbered or list-style posts, where the card should follow the list, not split it.
 OFFER_AFTER = {
+    "crowdhealth-promo-code": 1,
     "crowdhealth-serious-diagnosis": 6, "what-the-critics-say-about-crowdhealth": 3,
     "crowdhealth-alternatives": 8, "health-insurance-alternatives": 6, "crowdhealth-year-end-checklist": 7,
     "crowdhealth-member-tools": 8, "sick-season-on-crowdhealth": 6, "health-sharing-myths-vs-facts": 6,
@@ -2380,8 +2384,8 @@ def main(preview=False):
         },
         "crowdhealth.md": {
             "slug": "crowdhealth",
-            "desc": ("An independent CrowdHealth guide from a family of four, members since 2022: real monthly costs, how bills get paid, pre-existing rules, and who shouldn't join."),
-            "page_title": "CrowdHealth Review: Costs, Caps, and the Honest Limits, From a Member",
+            "desc": ("A CrowdHealth review from a family of four, members since 2022: what it costs, how bills get paid, common complaints, and who shouldn't join."),
+            "page_title": "CrowdHealth Review 2027: Costs, Complaints, and Honest Limits",
             "toc": True,
         },
         "resources.md": {

@@ -58,7 +58,7 @@ It isn't magic, and it isn't the crowd being generous. Two things do the work.
 
 **Cash prices.** When you walk in as self-pay instead of insured, the price is often dramatically lower for the identical service. Discounts commonly run 25 to 85 percent off billed charges. CrowdHealth's team negotiates this for you before the crowd ever sees the bill, which means the crowd is funding a smaller number. I wrote about the mechanism in [why cash prices beat insured prices](/p/why-cash-prices-beat-insured-prices/).
 
-**Aligned incentives.** CrowdHealth makes its money on that flat $60, not on a slice of your bills. Nobody there gets a bonus for slow-walking your bill. That's the whole argument in [nobody gets paid to make you well](/p/nobody-gets-paid-to-make-you-well/).
+**Aligned incentives.** CrowdHealth makes its money on that flat $65, not on a slice of your bills. Nobody there gets a bonus for slow-walking your bill. That's the whole argument in [nobody gets paid to make you well](/p/nobody-gets-paid-to-make-you-well/).
 
 ## What the price does not buy you
 
@@ -66,7 +66,7 @@ I'd be selling you something if I stopped here.
 
 The low number is low partly because you're giving something up, and it's a real thing. **There is no legal guarantee your bill gets funded.** CrowdHealth is not insurance. No state insurance regulator can step in for you if a bill goes unfunded.
 
-CrowdHealth says 99.9 percent of eligible bills have been funded to date, 53,877 bills in all, which is a strong record. A record is not a promise, and I won't dress it up as one.
+CrowdHealth says 99 percent of eligible bills have been funded to date, more than 70,000 bills in all, which is a strong record. A record is not a promise, and I won't dress it up as one.
 
 You're also not getting funding for a condition you already have. Anything documented, diagnosed, or symptomatic within five years of joining gets nothing in years one and two, then up to $25,000 a year from year three. High cholesterol and high blood pressure are exempt. If that rule lands on you, the cheap monthly number is beside the point.
 
@@ -102,7 +102,7 @@ Yes, and it's published by age and household size. That cap is the direct answer
 
 ### Is there a CrowdHealth discount?
 
-Code **NORMAL** gets your first 3 months at $99 a month per member. It's three months, not six, whatever the coupon sites say.
+Code **NORMAL** gets your first 3 months at $99 a month per member. It's three months, not six, whatever the coupon sites say. Here's [how the CrowdHealth promo code works](/p/crowdhealth-promo-code/) and what it saves.
 
 ## Sources
 

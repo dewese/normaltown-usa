@@ -1,11 +1,12 @@
-# Publish — Six Routine Visits, One Shared
+# Publish — Does CrowdHealth Pay for Routine Care? One Member's Six Visits
 
 | Field | Value |
 |---|---|
 | **URL slug** | `six-routine-visits-one-covered` |
-| **Title tag** | `Does CrowdHealth Pay for Routine Care? Six Visits, One Shared` |
+| **Title tag** | `Does CrowdHealth Pay for Checkups and Routine Care? (2027)` |
 | **Subtitle** | `It's for the wreck, not the oil change.` |
-| **Meta description** | `A CrowdHealth member counted six routine bills in a year and one was shared. The membership funds up to $300 of wellness care per person per year.` |
+| **Meta description** | `Yes, up to $300 of preventive care per person per year, with no $500 to pay first. Past that, routine care is on you. See how one member's six visits went.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `six-visits-one-shared.png` — Alt text: `Six circles in a row representing routine visits in a year, with only one filled in to show the single visit CrowdHealth shares.`

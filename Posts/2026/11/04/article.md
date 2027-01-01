@@ -1,6 +1,6 @@
 # CrowdHealth's Longevity Discount: Up to 20% Off for Three Blood and Body Tests
 
-> CrowdHealth's new Longevity Discount Program takes up to 20% off your monthly crowdfunding contribution in 2027 if you pass health tests. There are three: fasting insulin, a blood test for inflammation called hs-CRP, and a DEXA scan for belly fat. Pass one and you get 10%. Pass two and you get 20%. Tests must be done and sent in between October 1, 2026 and January 31, 2027. If two adults are on the account, each has to complete at least one test, and both have to pass, or nobody gets it.
+> CrowdHealth's Longevity Discount Program takes up to 20% off your monthly crowdfunding contribution in 2027 if you pass health tests. There are three: fasting insulin, a blood test for inflammation called hs-CRP, and a DEXA scan for belly fat. Pass one and you get 10%. Pass two and you get 20%. Tests must be done and sent in between October 1, 2026 and January 31, 2027. If two adults are on the account, each has to complete at least one test, and both have to pass, or nobody gets it.
 
 Most insurance plans charge you the same whether you run marathons or live on the couch. I canceled my family's expensive insurance plan, and the four of us have been CrowdHealth members since 2022, so I read this one closely. CrowdHealth just launched something different. Get healthier on paper, and your monthly cost goes down.
 
@@ -32,7 +32,7 @@ Pass one test and you get 10% off. Pass two and you get 20% off. CrowdHealth wil
 
 **It's for the Original membership only.** Black Swan members, the ones with the $15,000 commitment, can't use it.
 
-**It doesn't stack with a referral code.** If you join with a promo or referral code, including mine, the Longevity Discount waits until that code runs out, then kicks in.
+**It doesn't stack with a referral code.** If you join with a promo or referral code, including mine, the Longevity Discount waits until that code runs out, then kicks in. Here's [how the promo code works](/p/crowdhealth-promo-code/).
 
 **The tests can be crowdfunded, up to a limit.** The tests themselves are eligible for crowdfunding, with a limit of 2 per eligible adult. January 31, 2027 is the last day to get them done and sent in, and it's also when enrollment in the program closes.
 

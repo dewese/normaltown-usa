@@ -3,9 +3,9 @@
 | Field | Value |
 |---|---|
 | **URL slug** | `crowdhealth-cost` |
-| **Title tag** | `How Much Does CrowdHealth Cost? Real Numbers and the Monthly Cap (2027)` |
+| **Title tag** | `CrowdHealth Cost in 2027: Monthly Price by Age and Family` |
 | **Subtitle** | `$65 a month per person, plus a crowd contribution with a published ceiling.` |
-| **Meta description** | `CrowdHealth costs $65/mo per person plus a capped crowd contribution. Worst case is $205/mo under 55, $345 at 55-64, $680 for a family of four. Real math.` |
+| **Meta description** | `CrowdHealth costs $65 a month per person, plus a capped crowd contribution. The most you'd pay in a month: $205 under 55, $345 at 55-64, $680 for a family of 4.` |
 | **Updated** | 2027-01-01 |
 | **Category** | Health |
 
