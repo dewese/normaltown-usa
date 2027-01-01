@@ -1,6 +1,6 @@
 # How Much Does CrowdHealth Cost? The Real Numbers, With the Cap
 
-> CrowdHealth costs $65 a month per person, children included, plus a crowd contribution that's hard-capped by age and household. Under 55 your worst possible month is $205. From 55 to 64 it's $345. For a family of four or more it's $680. On top of that you cover the first $500 of any health event. The crowd usually asks for less than the cap.
+> CrowdHealth costs $65 a month per person, children included, plus a crowd contribution that's hard-capped by age and household. Under 55 your worst possible month is $205. From 55 to 64 it's $345. For a family of four it's $680. On top of that you cover the first $500 of any health event. The crowd usually asks for less than the cap.
 
 Every time somebody asks me what CrowdHealth costs, I give them a number, and then I watch them not believe it. So let me do this the long way, with the arithmetic in the open.
 
@@ -30,9 +30,9 @@ A health event is one thing that happens to you. A broken wrist. An appendix. Yo
 |---|---|---|
 | Ages 0 to 54 | $140 | **$205 per person** |
 | Ages 55 to 64 | $280 | **$345 per person** |
-| A family of four or more | $420 for the whole household | **$680 for the family** |
+| A family of four | $420 for the whole household | **$680 for the family** |
 
-Read the bottom row twice. A family of four pays $260 in subscription, and the crowd can ask for at most $420 more. **Six hundred eighty dollars is the worst month that family can possibly have.** Then $500 on top if somebody actually gets hurt that month.
+Read the bottom row twice. A family of four pays $260 in subscription, and the crowd can ask for at most $420 more. **Six hundred eighty dollars is the worst month that family can possibly have.** Then $500 on top if somebody actually gets hurt that month. Bigger families have the same $420 cap, plus $65 for each extra person.
 
 :::calculator
 
@@ -84,7 +84,7 @@ For somebody with an ongoing condition, or somebody getting a large ACA subsidy,
 
 ### How much is CrowdHealth per month?
 
-$65 per person in subscription, children included, plus a capped crowd contribution. Worst case all in is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four or more. Most months come in under the cap.
+$65 per person in subscription, children included, plus a capped crowd contribution. Worst case all in is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four. Most months come in under the cap.
 
 ### Does CrowdHealth cost more as you get older?
 

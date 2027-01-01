@@ -28,9 +28,9 @@ It has a hard cap. The crowd cannot ask you for more than a set amount in a mont
 |---|---|---|
 | Ages 0 to 54 | $140 | **$205 per person** |
 | Ages 55 to 64 | $280 | **$345 per person** |
-| A family of four or more | $420 for the whole household | **$680 for the family** |
+| A family of four | $420 for the whole household | **$680 for the family** |
 
-Read that last row again, because it is the one that surprised people I have explained this to. A family of four pays $260 in subscription, four people at $60, and the crowd can ask for at most $420 more. Six hundred eighty dollars is the worst month that family can possibly have, before the $500 if somebody actually gets hurt.
+Read that last row again, because it is the one that surprised people I have explained this to. A family of four pays $260 in subscription, four people at $60, and the crowd can ask for at most $420 more. Six hundred eighty dollars is the worst month that family can possibly have, before the $500 if somebody actually gets hurt. Bigger families have the same $420 cap, plus $65 for each extra person.
 
 And that is the ceiling, not the normal month. CrowdHealth has historically not asked for the full amount. The cap is what protects you on a bad month, the same way a guardrail is not where you normally drive.
 

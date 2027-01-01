@@ -48,7 +48,7 @@ Think of it like the electric bill in a Texas August. You don't know the exact n
 
 ## How I plan for it
 
-**Budget for the cap, not the average.** Under 55, the crowd can ask up to $140 a month. With the $65 fee, that's $205. From 55 to 64, it's $345. For a family of four or more, the crowd cap is $420 per family, so with four $65 fees it's $680. If your budget handles the cap, a high month is just a month. I walk through this in [how much CrowdHealth costs](/p/crowdhealth-cost/).
+**Budget for the cap, not the average.** Under 55, the crowd can ask up to $140 a month. With the $65 fee, that's $205. From 55 to 64, it's $345. For a family of four, the crowd cap is $420 per family, so with four $65 fees it's $680. If your budget handles the cap, a high month is just a month. I walk through this in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
 **Remember the fee went up in January.** Since January 1, 2027, the advocacy fee is $65 per member, not $60. The crowd caps stayed the same. So even if the ask drops in January like it has before, part of that drop goes to the higher fee. The other 2027 changes are in [what changes at CrowdHealth on January 1, 2027](/p/crowdhealth-2027-changes/).
 
