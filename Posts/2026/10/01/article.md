@@ -34,6 +34,8 @@ A health event is one thing that happens to you. A broken wrist. An appendix. Yo
 
 Read the bottom row twice. A family of four pays $260 in subscription, and the crowd can ask for at most $420 more. **Six hundred eighty dollars is the worst month that family can possibly have.** Then $500 on top if somebody actually gets hurt that month.
 
+:::calculator
+
 That's the ceiling. It is not the normal month. CrowdHealth has historically not asked for the full amount, and in a quiet month the ask is a good bit lower.
 
 For a real month: in October 2026, CrowdHealth told members the all-in cost was $165 for a single member under 55, $270 for a single member 55 or older, and $555 for a family of four, before a small transaction fee.

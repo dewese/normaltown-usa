@@ -150,7 +150,7 @@ A real person on your side when you have a health event. They help you find fair
 
 ### What about having a baby on health sharing?
 
-Maternity is its own event with a set commitment of about $3,000 for the whole pregnancy and delivery. The rule you can't skip: you have to join before you're pregnant. If you're already expecting when you sign up, that pregnancy counts as pre-existing and won't be shared. Plan ahead and it works well. Full post: [Maternity on Health Sharing](/p/maternity-on-health-sharing/).
+Maternity is its own event with a set commitment of about $3,000 for the whole pregnancy and delivery. The rule you can't skip: your due date has to be at least 300 days after you join. If you're already expecting when you sign up, that pregnancy won't be shared. Plan ahead and it works well. Full post: [CrowdHealth and Pregnancy](/p/having-a-baby-on-crowdhealth/).
 
 ### What do I do about the dentist and glasses?
 

@@ -46,6 +46,11 @@ The scripts in `monitor/` expect the private repo at `monitor/private` (a git-ig
 - **Shared numbers live in `site/facts.txt`.** In posts, `publish.md` and pages, write `{{bills_funded}}`,
   `{{funded_rate}}`, `{{members}}` or `{{trustpilot_rating}}`, never the number itself. To change one
   everywhere, edit that file. Two pictures listed there need redrawing by hand.
+- **CrowdHealth landing pages** (improve these instead of adding a competing post): pre-existing conditions, cancer
+  (`cancer-a-few-months-after-joining`), `crowdhealth-review`, `crowdhealth-cost`, `crowdhealth-promo-code`,
+  `crowdhealth-states`, pregnancy (`having-a-baby-on-crowdhealth`). Keep their slugs.
+- `:::calculator` puts the price calculator on a page (prices in `CALC_PRICES`). `/crowdhealth/questions/` builds
+  itself from the `## Questions I get about this` section of every CrowdHealth post.
 - CrowdHealth links keep `referral_code=NORMAL`. River signup links keep `r=EYL3QNCO`.
 
 ## Already automated

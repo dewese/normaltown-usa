@@ -330,6 +330,31 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 .offer-end{max-width:var(--measure); margin:2.2rem 0; padding:1.3rem 1.5rem 1.4rem; border-radius:14px; background:var(--panel)}
 .offer-end p{margin:0 0 .6rem; font-size:1rem; line-height:1.55}
 .body .offer-line{margin:2rem 0 0; padding-top:1.2rem; border-top:1px solid var(--faint)}
+.calc{max-width:var(--measure); margin:2rem 0; padding:1.4rem 1.5rem 1.5rem; border-radius:18px; background:var(--panel)}
+.body .calc p{margin:0 0 .7rem}
+.body .calc .calc-title{font-family:var(--serif); font-weight:600; font-size:1.4rem; line-height:1.2}
+.calc-in{display:grid; grid-template-columns:1fr auto; gap:.8rem 1rem; align-items:center; margin:0 0 1rem}
+.calc label,.qfilter label{font-weight:600; font-size:1rem; line-height:1.4}
+.calc select,.calc input,.qfilter input{font:inherit; color:var(--ink); background:var(--canvas); border:1.5px solid var(--muted);
+  border-radius:10px; padding:.55rem .7rem; min-height:44px}
+.calc select{min-width:5rem}
+.calc-money{display:flex; align-items:center; gap:.3rem}
+.calc-money input{width:6rem}
+.calc-out{padding:1rem 1.1rem .4rem; border-radius:12px; background:var(--canvas); margin:0 0 1rem}
+.body .calc-out p{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.1rem 1rem}
+.calc-out strong{font-size:1.2rem; color:var(--accent)}
+.body .calc .calc-small,.body .calc .calc-note{font-size:.9rem; line-height:1.5; color:var(--muted)}
+.body .calc .calc-save{font-weight:700}
+.body .calc .calc-go{margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:.7rem 1.2rem}
+.calc-go span{font-size:.85rem; color:var(--muted); line-height:1.4}
+.body .calc-go a.btn{display:inline-block; font-weight:800; font-size:1.05rem; color:var(--accent-ink); background:var(--accent);
+  border-radius:999px; padding:.9rem 1.7rem; text-decoration:none; line-height:1.2; text-align:center}
+.body .calc-go a.btn:hover{background:var(--accent-hover)}
+.body .calc-go a.btn span{color:inherit}
+.qfilter{margin:1.5rem 0; display:grid; gap:.5rem; max-width:var(--measure)}
+.qfilter input{width:100%; font-size:1.1rem}
+.body .qf-count{margin:0; font-size:.95rem; color:var(--muted)}
+.body [hidden]{display:none}
 .home-popular{padding:3rem 0 1rem}
 .home-popular ul{list-style:none; margin:0; padding:0; max-width:46rem}
 .home-popular li{padding:.95rem 0; border-top:1px solid var(--faint)}

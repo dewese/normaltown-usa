@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif">
+<style id="normaltown-theme">.f-bg{fill:#DCEEEE}.s-bg{stroke:#DCEEEE}.f-ink{fill:#0B2F35}.s-ink{stroke:#0B2F35}.f-ac{fill:#0E6F63}.s-ac{stroke:#0E6F63}@media (prefers-color-scheme:dark){.f-bg{fill:#12292F}.s-bg{stroke:#12292F}.f-ink{fill:#EAF6F6}.s-ink{stroke:#EAF6F6}.f-ac{fill:#4FC7B4}.s-ac{stroke:#4FC7B4}}</style>
+  <rect class="f-bg" width="1200" height="1200"/>
+  <text class="f-ink" x="600" y="200" text-anchor="middle" font-size="50" font-weight="800">CrowdHealth, scored by a member</text>
+  <path class="s-ac" d="M300 320 l16 18 l32 -38" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="f-ink" x="400" y="333" font-size="40" font-weight="700">a monthly limit</text>
+  <path class="s-ac" d="M300 416 l16 18 l32 -38" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="f-ink" x="400" y="429" font-size="40" font-weight="700">big surprise bills</text>
+  <path class="s-ac" d="M300 512 l16 18 l32 -38" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="f-ink" x="400" y="525" font-size="40" font-weight="700">any doctor you want</text>
+  <path class="s-ac" d="M300 608 l16 18 l32 -38" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="f-ink" x="400" y="621" font-size="40" font-weight="700">a real person to call</text>
+  <path class="s-ink" d="M304 688 l34 34 M338 688 l-34 34" stroke-width="8" fill="none" stroke-linecap="round" stroke-opacity="0.65"/>
+  <text class="f-ink" x="400" y="717" font-size="40" font-weight="700">small everyday bills</text>
+  <path class="s-ink" d="M304 784 l34 34 M338 784 l-34 34" stroke-width="8" fill="none" stroke-linecap="round" stroke-opacity="0.65"/>
+  <text class="f-ink" x="400" y="813" font-size="40" font-weight="700">the paperwork</text>
+  <path class="s-ink" d="M304 880 l34 34 M338 880 l-34 34" stroke-width="8" fill="none" stroke-linecap="round" stroke-opacity="0.65"/>
+  <text class="f-ink" x="400" y="909" font-size="40" font-weight="700">old conditions</text>
+  <path class="s-ink" d="M304 976 l34 34 M338 976 l-34 34" stroke-width="8" fill="none" stroke-linecap="round" stroke-opacity="0.65"/>
+  <text class="f-ink" x="400" y="1005" font-size="40" font-weight="700">a legal guarantee</text>
+</svg>

@@ -37,7 +37,9 @@ On top of the $65, you chip in each month to fund other members' bills. That amo
 | Ages 55 to 64 | $280 | **$345 per person** |
 | A family of four or more | $420 for the whole household | **$680 for the family** |
 
-That last row is the one people don't believe the first time. A family of four pays $260 in subscription and can be asked for at most $420 more. **Six hundred eighty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt.
+:::calculator
+
+That last row of the table is the one people don't believe the first time. A family of four pays $260 in subscription and can be asked for at most $420 more. **Six hundred eighty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt.
 
 For a real month: in October 2026, CrowdHealth told members the all-in cost was $165 for a single member under 55, $270 for a single member 55 or older, and $555 for a family of four, before a small transaction fee.
 
@@ -127,6 +129,8 @@ Members rate CrowdHealth {{trustpilot_rating}} stars on [Trustpilot](https://www
 - **Slow paybacks on small bills.** One $300 wellness bill took about five weeks over the holidays.
 - **No guarantee.** Health policy experts warn that payment isn't guaranteed and that long-term illness is the weak spot. I agree with a good part of that, and I went through it in [what the critics say about CrowdHealth](/p/what-the-critics-say-about-crowdhealth/).
 
+The full version, with a scorecard, is in [my CrowdHealth review](/p/crowdhealth-review/).
+
 If you're still wondering whether it's a real company, I checked the record in [is CrowdHealth legit](/p/is-crowdhealth-legit/).
 
 ## Who should not join
@@ -151,7 +155,7 @@ Reasonably healthy people who can absorb a bad month, especially:
 
 ## Every CrowdHealth post, by question
 
-Everything I've written about CrowdHealth, sorted by the question you probably came with. New posts land here automatically.
+Everything I've written about CrowdHealth, sorted by the question you probably came with. New posts land here automatically. Looking for one specific answer? [Search every question](/crowdhealth/questions/) instead.
 
 <!-- crowdhealth-index -->
 
