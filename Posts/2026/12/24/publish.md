@@ -6,6 +6,7 @@
 | **Title tag** | `ACA Subsidy Income Limits 2027: Table by Household Size` |
 | **Subtitle** | `100% to 400% of the poverty line, in dollars, for households of one to six.` |
 | **Meta description** | `2027 ACA subsidy income limits: 100% to 400% of the 2026 poverty line. $21,640 to $86,560 for two, $33,000 to $132,000 for four. Table and deadlines.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Money |
 
 - **Image:** `income-ladder.png` — Alt text: `Six bars of rising height, one per household size, each topped by a dashed line, with the fourth bar highlighted and labeled 132 thousand dollars.`

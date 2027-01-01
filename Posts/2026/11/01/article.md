@@ -1,8 +1,8 @@
 # Open Enrollment Starts Today. Read This Before You Auto-Renew
 
-> Open enrollment on HealthCare.gov runs from November 1 to January 15. Pick a plan by December 15 if you want it to start January 1. Before you let last year's plan roll over, look at the new price and ask whether you even need the same thing. For some families, healthcare crowdfunding like CrowdHealth is a fit. For others, keeping insurance is the right call, and I'll tell you who.
+> Open enrollment on HealthCare.gov runs from November 1 to {{enrollment_deadline}}. For 2027, a plan you pick now starts February 1. Before you let last year's plan roll over, look at the new price and ask whether you even need the same thing. For some families, healthcare crowdfunding like CrowdHealth is a fit. For others, keeping insurance is the right call, and I'll tell you who.
 
-Today the door opens. On HealthCare.gov, open enrollment starts November 1 and ends January 15. If you want a plan that starts January 1, you need to pick it by December 15. If your state runs its own exchange, the dates can be different, so check your state's site.
+The door opened November 1. On HealthCare.gov, open enrollment starts November 1 and ends {{enrollment_deadline}}. The cutoff for a January 1 start has passed, so a plan you pick now starts February 1. If your state runs its own exchange, the dates can be different, so check your state's site.
 
 Here's my one ask: don't just let it auto-renew without looking.
 
@@ -55,7 +55,7 @@ So treat this as a once-a-year decision. Make it on purpose. If you do switch, l
 
 ### When does open enrollment end?
 
-On HealthCare.gov it runs November 1 to January 15. Choose by December 15 for coverage that starts January 1. A plan picked between December 16 and January 15 starts February 1. State exchanges can set their own dates.
+On HealthCare.gov it runs November 1 to {{enrollment_deadline}}. HealthCare.gov moved the end date from January 15 to January 31 for 2027 plans. The cutoff for a January 1 start has passed, so a plan picked now starts February 1. State exchanges can set their own dates.
 
 ### Can I have insurance and CrowdHealth at the same time?
 
@@ -67,7 +67,7 @@ No. You can join any month. That's handy, but it doesn't change the insurance si
 
 ## Sources
 
-- [HealthCare.gov: dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): November 1 start, December 15 for January 1 coverage, January 15 end.
+- [HealthCare.gov: dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): November 1 start and {{enrollment_deadline}} end.
 - [CrowdHealth pricing calculator](https://www.joincrowdhealth.com/pricing?referral_code=NORMAL): the $65 fee and the monthly crowd cap for your household.
 - [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): {{funded_rate}} of eligible bills funded to date, as of {{facts_checked}}.
 - [CrowdHealth monthly cost history](https://www.joincrowdhealth.com/monthly-cost-insights?referral_code=NORMAL): October 2026 average costs.

@@ -1,6 +1,6 @@
 # Lost Your ACA Subsidy? CrowdHealth vs Obamacare, by the Numbers
 
-> If your ACA subsidy shrank or disappeared for 2027, you're not imagining it. The extra subsidies Congress added in 2021 ended after 2025, so households earning more than 400% of the poverty line (about $132,000 for a family of four) get no help at all again. CrowdHealth isn't insurance, but for a healthy family under 55 it has a hard monthly ceiling: $65 per member plus at most $420 a month in crowdfunding for a family of four or more. Compare that number to your new marketplace quote before December 15.
+> If your ACA subsidy shrank or disappeared for 2027, you're not imagining it. The extra subsidies Congress added in 2021 ended after 2025, so households earning more than 400% of the poverty line (about $132,000 for a family of four) get no help at all again. CrowdHealth isn't insurance, but for a healthy family under 55 it has a hard monthly ceiling: $65 per member plus at most $420 a month in crowdfunding for a family of four or more. Compare that number to your new marketplace quote before open enrollment ends {{enrollment_deadline}}.
 
 A lot of families opened their 2027 renewal notice this fall and felt their stomach drop. Same plan, same family, and the monthly price went way up.
 
@@ -56,7 +56,7 @@ Most months the crowdfunding request comes in under the max. And there's no dedu
 | Is it insurance? | Yes | No. Bills are funded by members, not guaranteed |
 | Pre-existing conditions | Covered from day one | Not eligible years 1–2, then up to $25,000 a year |
 | Satisfies state mandates (CA, DC, MA, NJ, RI, VT) | Yes | No |
-| Enrollment | Nov 1 – Jan 15, or a life event | Join or cancel any month |
+| Enrollment | Nov 1 to {{enrollment_deadline}}, or a life event | Join or cancel any month |
 
 That fourth row is the one to sit with. Insurance is a contract. CrowdHealth is a community that has funded {{funded_rate}} of eligible bills, which is a great record and still not a promise.
 
@@ -80,7 +80,7 @@ Being honest about this is the whole point. I wrote a full list in [who health s
 2. **Estimate your 2027 income honestly.** If you're near $132,000 (family of four), small changes like a retirement contribution can move you under the cliff. A tax pro can help here.
 3. **Run the CrowdHealth math** above for your ages.
 4. **Check the deal-breakers:** mandate state, tobacco, weight, age, pregnancy, ongoing conditions.
-5. **Pick by December 15** if you want insurance to start January 1. Open enrollment ends January 15 on HealthCare.gov. CrowdHealth has no enrollment window, so you can start any month.
+5. **Pick soon** if you want insurance. A plan chosen now starts February 1. Open enrollment ends {{enrollment_deadline}} on HealthCare.gov. CrowdHealth has no enrollment window, so you can start any month.
 
 ## Questions I get about this
 

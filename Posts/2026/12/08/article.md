@@ -44,7 +44,7 @@ Each member has a Crowdfunding Bank Account that crowdfunded money flows through
 Don't leave a gap. If you're going back to insurance:
 
 - **Through a job:** ask HR when the new plan starts, and cancel CrowdHealth to end after that date.
-- **On the ACA marketplace:** losing CrowdHealth is not a qualifying event for a special enrollment period, because CrowdHealth isn't insurance. So you'll generally need open enrollment (November 1 to January 15 on HealthCare.gov) or a different life event like a move, a new baby, or losing job-based coverage. Pick a plan by December 15 for a January 1 start.
+- **On the ACA marketplace:** losing CrowdHealth is not a qualifying event for a special enrollment period, because CrowdHealth isn't insurance. So you'll generally need open enrollment (November 1 to {{enrollment_deadline}} on HealthCare.gov) or a different life event like a move, a new baby, or losing job-based coverage. A plan picked in January starts February 1.
 - **Turning 65:** you don't need to cancel. Membership ends on its own at 65, and CrowdHealth reaches out before your birthday about the transition.
 
 If you're leaving because the ACA price dropped for you, good. That's the right call. I walk through who should stay on insurance in [CrowdHealth vs Obamacare](/p/crowdhealth-vs-obamacare-aca-subsidy/).

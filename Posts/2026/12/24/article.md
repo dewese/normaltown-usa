@@ -1,6 +1,6 @@
 # ACA Subsidy Income Limits for 2027, by Household Size
 
-> For 2027 marketplace coverage, you can get a premium tax credit if your household income is between 100% and 400% of the 2026 federal poverty guidelines. For a family of four that's $33,000 to $132,000. For a couple it's $21,640 to $86,560. Over 400%, the subsidy is zero, and open enrollment ends January 15.
+> For 2027 marketplace coverage, you can get a premium tax credit if your household income is between 100% and 400% of the 2026 federal poverty guidelines. For a family of four that's $33,000 to $132,000. For a couple it's $21,640 to $86,560. Over 400%, the subsidy is zero, and open enrollment ends {{enrollment_deadline}}.
 
 The search I keep seeing this month is "ACA subsidy income limits 2027," often with "family of 2" tacked on the end. That makes sense. The extra subsidies from 2021 to 2025 are gone, so the income line matters again.
 
@@ -49,8 +49,8 @@ If you're well over the line, there's no trick that fixes it. That's when people
 
 ## The dates that matter
 
-- **January 15, 2027:** open enrollment ends for HealthCare.gov states. After that you need a special enrollment period.
-- **February 1, 2027:** coverage starts if you enroll between December 16 and January 15 and pay the first premium.
+- **{{enrollment_deadline}}, 2027:** open enrollment ends for HealthCare.gov states. After that you need a special enrollment period.
+- **February 1, 2027:** coverage starts if you enroll by {{enrollment_deadline}} and pay the first premium.
 - Some states run their own exchange with different deadlines. Check yours.
 
 If Congress changes the subsidy rules, HealthCare.gov's numbers win over this table. As of mid-December 2026, it still lists the 100% to 400% range.
@@ -78,7 +78,7 @@ Not for 2027 marketplace coverage. Marketplace savings use the prior year's guid
 - [HHS poverty guidelines](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines): 2026 guidelines by household size, including Alaska and Hawaii.
 - [HealthCare.gov: Federal poverty level](https://www.healthcare.gov/glossary/federal-poverty-level-fpl/): the 100%, 138% and 400% ranges, and prior-year guidelines for marketplace savings.
 - [HealthCare.gov: Income levels and savings](https://www.healthcare.gov/lower-costs/): who counts in your household and starting from adjusted gross income.
-- [HealthCare.gov: Dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): January 15 end of open enrollment and February 1 start date.
+- [HealthCare.gov: Dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): {{enrollment_deadline}} end of open enrollment and February 1 start date.
 - [IRS: Health coverage documentation](https://www.irs.gov/affordable-care-act/individuals-and-families/gathering-your-health-coverage-documentation-for-the-tax-filing-season): Form 1095-A and reconciling advance credits on Form 8962.
 
 ---

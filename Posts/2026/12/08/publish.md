@@ -6,6 +6,7 @@
 | **Title tag** | `How to Cancel CrowdHealth (and What Happens to Open Bills)` |
 | **Subtitle** | `Easy to leave, with one rule that can cost you if you rush it.` |
 | **Meta description** | `How to cancel CrowdHealth: no contract, effective at the end of your billing cycle, 1 day notice, 180-day wait to rejoin, and why open bills need you active.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `open-door.png` — Alt text: `An open door outline beside a short checklist, the top item checked and highlighted.`

@@ -218,7 +218,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/crowdhealth-open-enrollment/
 Published: 2026-12-30
-Updated: 2026-12-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -226,9 +226,9 @@ Author: David Dewese
 
 **In short:** CrowdHealth has no open enrollment period. You can sign up any month of the year, and you can cancel any month too, with no contract. Your membership starts once your bank identity check clears and your first payment goes through. The catch: if you cancel, you have to wait 180 days before you can rejoin, and a few rules (pre-existing conditions, pregnancy) run on a clock that starts the day you join.
 
-This time of year, everybody is talking about open enrollment. The HealthCare.gov window closes January 15, and after that most people can't buy a marketplace plan until next November unless something big changes in their life.
+This time of year, everybody is talking about open enrollment. The HealthCare.gov window closes January 31, and after that most people can't buy a marketplace plan until next November unless something big changes in their life.
 
-So a fair question I get: is there a CrowdHealth open enrollment too? Do I have to decide before January 15? No. Here's how joining actually works, and the few dates that do matter. My family of four has been on CrowdHealth since 2022.
+So a fair question I get: is there a CrowdHealth open enrollment too? Do I have to decide before January 31? No. Here's how joining actually works, and the few dates that do matter. My family of four has been on CrowdHealth since 2022.
 
 ## Is there a CrowdHealth open enrollment period?
 
@@ -236,7 +236,7 @@ No. CrowdHealth says it plainly on its referral program page: it "does not have 
 
 That's the big difference from insurance. Insurance is like a gym that only lets you sign up in January. CrowdHealth is more like a gym that takes you any Tuesday you walk in. There's no window to miss.
 
-That also means there's no rush. If you're comparing it with an ACA quote, you can buy the ACA plan by January 15 and still look at CrowdHealth later. I lay out that math in [CrowdHealth vs Obamacare](https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/).
+That also means there's no rush. If you're comparing it with an ACA quote, you can buy the ACA plan by January 31 and still look at CrowdHealth later. I lay out that math in [CrowdHealth vs Obamacare](https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/).
 
 ## When does CrowdHealth membership start?
 
@@ -781,13 +781,13 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/aca-subsidy-income-limits-2027/
 Published: 2026-12-24
-Updated: 2026-12-24
+Updated: 2027-01-01
 Category: Money
 Author: David Dewese
 
 *100% to 400% of the poverty line, in dollars, for households of one to six.*
 
-**In short:** For 2027 marketplace coverage, you can get a premium tax credit if your household income is between 100% and 400% of the 2026 federal poverty guidelines. For a family of four that's $33,000 to $132,000. For a couple it's $21,640 to $86,560. Over 400%, the subsidy is zero, and open enrollment ends January 15.
+**In short:** For 2027 marketplace coverage, you can get a premium tax credit if your household income is between 100% and 400% of the 2026 federal poverty guidelines. For a family of four that's $33,000 to $132,000. For a couple it's $21,640 to $86,560. Over 400%, the subsidy is zero, and open enrollment ends January 31.
 
 The search I keep seeing this month is "ACA subsidy income limits 2027," often with "family of 2" tacked on the end. That makes sense. The extra subsidies from 2021 to 2025 are gone, so the income line matters again.
 
@@ -836,8 +836,8 @@ If you're well over the line, there's no trick that fixes it. That's when people
 
 ## The dates that matter
 
-- **January 15, 2027:** open enrollment ends for HealthCare.gov states. After that you need a special enrollment period.
-- **February 1, 2027:** coverage starts if you enroll between December 16 and January 15 and pay the first premium.
+- **January 31, 2027:** open enrollment ends for HealthCare.gov states. After that you need a special enrollment period.
+- **February 1, 2027:** coverage starts if you enroll by January 31 and pay the first premium.
 - Some states run their own exchange with different deadlines. Check yours.
 
 If Congress changes the subsidy rules, HealthCare.gov's numbers win over this table. As of mid-December 2026, it still lists the 100% to 400% range.
@@ -2422,7 +2422,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/how-to-cancel-crowdhealth/
 Published: 2026-12-08
-Updated: 2026-12-08
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -2472,7 +2472,7 @@ Each member has a Crowdfunding Bank Account that crowdfunded money flows through
 Don't leave a gap. If you're going back to insurance:
 
 - **Through a job:** ask HR when the new plan starts, and cancel CrowdHealth to end after that date.
-- **On the ACA marketplace:** losing CrowdHealth is not a qualifying event for a special enrollment period, because CrowdHealth isn't insurance. So you'll generally need open enrollment (November 1 to January 15 on HealthCare.gov) or a different life event like a move, a new baby, or losing job-based coverage. Pick a plan by December 15 for a January 1 start.
+- **On the ACA marketplace:** losing CrowdHealth is not a qualifying event for a special enrollment period, because CrowdHealth isn't insurance. So you'll generally need open enrollment (November 1 to January 31 on HealthCare.gov) or a different life event like a move, a new baby, or losing job-based coverage. A plan picked in January starts February 1.
 - **Turning 65:** you don't need to cancel. Membership ends on its own at 65, and CrowdHealth reaches out before your birthday about the transition.
 
 If you're leaving because the ACA price dropped for you, good. That's the right call. I walk through who should stay on insurance in [CrowdHealth vs Obamacare](https://www.normaltownusa.com/p/crowdhealth-vs-obamacare-aca-subsidy/).
@@ -3066,7 +3066,7 @@ Author: David Dewese
 
 *The 400% cliff is back. Here's what a family of four pays on each side.*
 
-**In short:** If your ACA subsidy shrank or disappeared for 2027, you're not imagining it. The extra subsidies Congress added in 2021 ended after 2025, so households earning more than 400% of the poverty line (about $132,000 for a family of four) get no help at all again. CrowdHealth isn't insurance, but for a healthy family under 55 it has a hard monthly ceiling: $65 per member plus at most $420 a month in crowdfunding for a family of four or more. Compare that number to your new marketplace quote before December 15.
+**In short:** If your ACA subsidy shrank or disappeared for 2027, you're not imagining it. The extra subsidies Congress added in 2021 ended after 2025, so households earning more than 400% of the poverty line (about $132,000 for a family of four) get no help at all again. CrowdHealth isn't insurance, but for a healthy family under 55 it has a hard monthly ceiling: $65 per member plus at most $420 a month in crowdfunding for a family of four or more. Compare that number to your new marketplace quote before open enrollment ends January 31.
 
 A lot of families opened their 2027 renewal notice this fall and felt their stomach drop. Same plan, same family, and the monthly price went way up.
 
@@ -3122,7 +3122,7 @@ Most months the crowdfunding request comes in under the max. And there's no dedu
 | Is it insurance? | Yes | No. Bills are funded by members, not guaranteed |
 | Pre-existing conditions | Covered from day one | Not eligible years 1–2, then up to $25,000 a year |
 | Satisfies state mandates (CA, DC, MA, NJ, RI, VT) | Yes | No |
-| Enrollment | Nov 1 – Jan 15, or a life event | Join or cancel any month |
+| Enrollment | Nov 1 to January 31, or a life event | Join or cancel any month |
 
 That fourth row is the one to sit with. Insurance is a contract. CrowdHealth is a community that has funded 99% of eligible bills, which is a great record and still not a promise.
 
@@ -3146,7 +3146,7 @@ Being honest about this is the whole point. I wrote a full list in [who health s
 2. **Estimate your 2027 income honestly.** If you're near $132,000 (family of four), small changes like a retirement contribution can move you under the cliff. A tax pro can help here.
 3. **Run the CrowdHealth math** above for your ages.
 4. **Check the deal-breakers:** mandate state, tobacco, weight, age, pregnancy, ongoing conditions.
-5. **Pick by December 15** if you want insurance to start January 1. Open enrollment ends January 15 on HealthCare.gov. CrowdHealth has no enrollment window, so you can start any month.
+5. **Pick soon** if you want insurance. A plan chosen now starts February 1. Open enrollment ends January 31 on HealthCare.gov. CrowdHealth has no enrollment window, so you can start any month.
 
 ## Questions I get about this
 
@@ -5891,9 +5891,9 @@ Author: David Dewese
 
 *The door opens once a year. Walk through it on purpose.*
 
-**In short:** Open enrollment on HealthCare.gov runs from November 1 to January 15. Pick a plan by December 15 if you want it to start January 1. Before you let last year's plan roll over, look at the new price and ask whether you even need the same thing. For some families, healthcare crowdfunding like CrowdHealth is a fit. For others, keeping insurance is the right call, and I'll tell you who.
+**In short:** Open enrollment on HealthCare.gov runs from November 1 to January 31. For 2027, a plan you pick now starts February 1. Before you let last year's plan roll over, look at the new price and ask whether you even need the same thing. For some families, healthcare crowdfunding like CrowdHealth is a fit. For others, keeping insurance is the right call, and I'll tell you who.
 
-Today the door opens. On HealthCare.gov, open enrollment starts November 1 and ends January 15. If you want a plan that starts January 1, you need to pick it by December 15. If your state runs its own exchange, the dates can be different, so check your state's site.
+The door opened November 1. On HealthCare.gov, open enrollment starts November 1 and ends January 31. The cutoff for a January 1 start has passed, so a plan you pick now starts February 1. If your state runs its own exchange, the dates can be different, so check your state's site.
 
 Here's my one ask: don't just let it auto-renew without looking.
 
@@ -5946,7 +5946,7 @@ So treat this as a once-a-year decision. Make it on purpose. If you do switch, l
 
 ### When does open enrollment end?
 
-On HealthCare.gov it runs November 1 to January 15. Choose by December 15 for coverage that starts January 1. A plan picked between December 16 and January 15 starts February 1. State exchanges can set their own dates.
+On HealthCare.gov it runs November 1 to January 31. HealthCare.gov moved the end date from January 15 to January 31 for 2027 plans. The cutoff for a January 1 start has passed, so a plan picked now starts February 1. State exchanges can set their own dates.
 
 ### Can I have insurance and CrowdHealth at the same time?
 
@@ -7639,7 +7639,7 @@ That last row catches people. The rule isn't only about a diagnosis. It includes
 
 Please keep your insurance, or go get some. I earn money when people join CrowdHealth, and I'm telling you not to.
 
-A marketplace insurer can't turn you down or charge you more because you have cancer. CrowdHealth can't match that. For 2027, open enrollment on HealthCare.gov runs through **January 15, 2027**, and some states set their own dates. Losing other insurance can open a window later in the year too. I lay out the choices in [health insurance alternatives for 2027](https://www.normaltownusa.com/p/health-insurance-alternatives/).
+A marketplace insurer can't turn you down or charge you more because you have cancer. CrowdHealth can't match that. For 2027, open enrollment on HealthCare.gov runs through **January 31**, and some states set their own dates. Losing other insurance can open a window later in the year too. I lay out the choices in [health insurance alternatives for 2027](https://www.normaltownusa.com/p/health-insurance-alternatives/).
 
 ## What you'd pay for a new cancer
 

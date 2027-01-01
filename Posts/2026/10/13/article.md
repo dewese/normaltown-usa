@@ -22,7 +22,7 @@ That last row catches people. The rule isn't only about a diagnosis. It includes
 
 Please keep your insurance, or go get some. I earn money when people join CrowdHealth, and I'm telling you not to.
 
-A marketplace insurer can't turn you down or charge you more because you have cancer. CrowdHealth can't match that. For 2027, open enrollment on HealthCare.gov runs through **January 15, 2027**, and some states set their own dates. Losing other insurance can open a window later in the year too. I lay out the choices in [health insurance alternatives for 2027](/p/health-insurance-alternatives/).
+A marketplace insurer can't turn you down or charge you more because you have cancer. CrowdHealth can't match that. For 2027, open enrollment on HealthCare.gov runs through **{{enrollment_deadline}}**, and some states set their own dates. Losing other insurance can open a window later in the year too. I lay out the choices in [health insurance alternatives for 2027](/p/health-insurance-alternatives/).
 
 ## What you'd pay for a new cancer
 
@@ -145,7 +145,7 @@ CrowdHealth says there's no maximum for eligible bills. The $25,000 yearly limit
 - [CrowdHealth FAQ](https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL): no maximum on bills, and the 12-month prescription limit.
 - [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): the largest funded bills and the {{funded_rate}} figure, read {{facts_checked}}.
 - [HealthCare.gov on pre-existing conditions](https://www.healthcare.gov/coverage/pre-existing-conditions/): marketplace insurers can't refuse you or charge more because of your health.
-- [HealthCare.gov dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): the January 15 end of open enrollment.
+- [HealthCare.gov dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): the {{enrollment_deadline}} end of open enrollment.
 
 ---
 

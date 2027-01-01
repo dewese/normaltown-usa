@@ -1,14 +1,14 @@
-# Health Insurance Alternatives for 2027: Your Real Options Before January 15
+# Health Insurance Alternatives for 2027: Your Real Options Before {{enrollment_deadline}}
 
-> The main health insurance alternatives for 2027 are a cheaper marketplace plan (bronze or catastrophic), a spouse's job-based plan, COBRA, a short-term plan, or a non-insurance option like CrowdHealth, often paired with a direct primary care doctor. Open enrollment on HealthCare.gov ends January 15, and plans picked by then start February 1. Each option trades a lower monthly price for a different kind of risk, so pick the risk your family can live with.
+> The main health insurance alternatives for 2027 are a cheaper marketplace plan (bronze or catastrophic), a spouse's job-based plan, COBRA, a short-term plan, or a non-insurance option like CrowdHealth, often paired with a direct primary care doctor. Open enrollment on HealthCare.gov ends {{enrollment_deadline}}, and plans picked by then start February 1. Each option trades a lower monthly price for a different kind of risk, so pick the risk your family can live with.
 
 January is when a lot of families open the renewal, see the new price, and ask the same thing: what else is there?
 
 So here's the honest list of health insurance alternatives for 2027, what each one really costs you in risk, and who each one fits. My family of four has used CrowdHealth since 2022, so I'll say up front which door we walked through. It isn't the right door for everybody.
 
-## The deadline first: January 15
+## The deadline first: {{enrollment_deadline}}
 
-If you want real insurance and you don't have a job-based plan, the date that matters is **January 15**. HealthCare.gov says plans picked between December 16 and January 15 start **February 1**, as long as you pay the first premium. Some states run their own exchanges with their own dates, so check yours.
+If you want real insurance and you don't have a job-based plan, the date that matters is **{{enrollment_deadline}}**. HealthCare.gov says plans picked now start **February 1**, as long as you pay the first premium. Some states run their own exchanges with their own dates, so check yours.
 
 Miss it and you usually wait until next November, unless you have a life event. Losing other coverage, moving, marriage or a new baby can open a Special Enrollment Period, and HealthCare.gov says you generally have **60 days** from the event to pick a plan.
 
@@ -47,7 +47,7 @@ As of January 2027, the cost has a ceiling:
 
 So a family of four under 55 pays at most **$680 a month** before any health event. My full breakdown is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
-The honest downsides: nothing is guaranteed (members have funded {{funded_rate}} of eligible bills, which is a record, not a promise), pre-existing conditions aren't eligible in years one and two, and membership ends at 65. You can also join any month, so January 15 doesn't apply. If your family is healthy and that ceiling beats your quote, you can [see your price with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members pay $99 a month per member for the first 3 months.
+The honest downsides: nothing is guaranteed (members have funded {{funded_rate}} of eligible bills, which is a record, not a promise), pre-existing conditions aren't eligible in years one and two, and membership ends at 65. You can also join any month, so {{enrollment_deadline}} doesn't apply. If your family is healthy and that ceiling beats your quote, you can [see your price with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members pay $99 a month per member for the first 3 months.
 
 ## Option 6: Add a direct primary care doctor
 
@@ -74,13 +74,13 @@ Yes. The marketplace, a spouse's plan, short-term plans and CrowdHealth all work
 
 There's no federal penalty. A few states (California, DC, Massachusetts, New Jersey, Rhode Island and Vermont) have their own requirements, so check your state.
 
-### Can I still get insurance after January 15?
+### Can I still get insurance after {{enrollment_deadline}}?
 
 Only with a qualifying life event, like losing other coverage, moving or having a baby. HealthCare.gov generally gives you 60 days from the event.
 
 ## Sources
 
-- [HealthCare.gov: Dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): January 15 end of open enrollment, February 1 start for plans picked December 16 to January 15.
+- [HealthCare.gov: Dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): {{enrollment_deadline}} end of open enrollment, February 1 start for plans picked now.
 - [HealthCare.gov: Special Enrollment Period](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/): the 60-day window after a life event.
 - [HealthCare.gov: Catastrophic health plans](https://www.healthcare.gov/glossary/catastrophic-health-plan/): under-30 or hardship rule, 3 primary care visits before the deductible.
 - [U.S. Department of Labor: COBRA](https://www.dol.gov/general/topic/health-plans/cobra): premiums of up to 102% of the plan's cost.

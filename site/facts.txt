@@ -20,3 +20,6 @@ members: 35,000
 
 # Source: Trustpilot, as shown on the CrowdHealth homepage
 trustpilot_rating: 4.9
+
+# Source: HealthCare.gov. Extended from January 15 in December 2026. Update every November.
+enrollment_deadline: January 31
