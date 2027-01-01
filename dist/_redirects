@@ -6,3 +6,4 @@
 /forms / 301
 /forms/* / 301
 /archive /blog/ 301
+/c/* /c.gif 200
