@@ -87,6 +87,8 @@ Their own examples, and they say the list isn't exhaustive: asthma, congenital c
 
 **High cholesterol and high blood pressure are explicitly exempt.** Those two don't count against you. I'm calling that out because they're the most common thing a 45-year-old is quietly worried about, and almost every write-up I've read leaves the exemption out.
 
+Cancer has its own page, because it's the question that matters most: [CrowdHealth and cancer](/p/cancer-a-few-months-after-joining/).
+
 If you have a real ongoing condition, read that again, slowly. Two years of nothing, then a $25,000 ceiling, is a very different product from insurance. For a lot of people it's disqualifying, and it should be.
 
 ## What isn't eligible
