@@ -35,11 +35,22 @@ The scripts in `monitor/` expect the private repo at `monitor/private` (a git-ig
 - **Posts:** add `Posts/YYYY/MM/DD/` with `article.md`, `publish.md` and the image files, copying the
   structure of a recent post. Commit the post folder only, not `dist/`. The "Daily publish" GitHub
   Action rebuilds each day and releases posts whose date has arrived, so writing ahead is safe.
+- **CrowdHealth offer card:** `build.py` adds it to CrowdHealth and Health posts, the homepage and the
+  guide, so don't write one into `article.md`. Its words, 2027 prices and the posts that skip it are
+  in the `OFFER_*` settings, and the homepage's popular questions are in `HOME_POPULAR`.
 - **Site changes** (`build.py`, `site/`, `brand/`): run `python3 build.py`, check the result, and
   commit `dist/` along with the source. Build from a clone with full history
   (`git fetch --unshallow origin` if it's shallow), because "Updated" dates come from git history.
 - Pushing to `main` changes the live site. Push there when the owners ask for the change to go
   live; otherwise use a branch.
+- **Shared numbers live in `site/facts.txt`.** In posts, `publish.md` and pages, write `{{bills_funded}}`,
+  `{{funded_rate}}`, `{{members}}` or `{{trustpilot_rating}}`, never the number itself. To change one
+  everywhere, edit that file. Two pictures listed there need redrawing by hand.
+- **CrowdHealth landing pages** (improve these instead of adding a competing post): pre-existing conditions, cancer
+  (`cancer-a-few-months-after-joining`), `crowdhealth-review`, `crowdhealth-cost`, `crowdhealth-promo-code`,
+  `crowdhealth-states`, pregnancy (`having-a-baby-on-crowdhealth`). Keep their slugs.
+- `:::calculator` puts the price calculator on a page, once per page (`:::calculator 0 2` opens on two people 55 to 64; prices in `CALC_PRICES`). `/crowdhealth/questions/` builds
+  itself from the `## Questions I get about this` section of every CrowdHealth post.
 - CrowdHealth links keep `referral_code=NORMAL`. River signup links keep `r=EYL3QNCO`.
 
 ## Already automated

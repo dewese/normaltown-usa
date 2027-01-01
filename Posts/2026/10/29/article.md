@@ -24,7 +24,7 @@ I can't tell you who's right about the phone calls. I can tell you the rules.
 
 **4. The intro price is per member.** The $99 a month for three months is per person. Two people is $198. Three is $297. CrowdHealth's log shows one new member who expected $35 total and cancelled when it wasn't.
 
-**5. The monthly cost moves.** One member was upset to be charged $250 to $400 in a month. Another said it made budgeting hard. The amount changes each month up to a ceiling. For a family of four, that ceiling is $660 all in. I break down the ceilings in [how much CrowdHealth costs](/p/crowdhealth-cost/).
+**5. The monthly cost moves.** One member was upset to be charged $250 to $400 in a month. Another said it made budgeting hard. The amount changes each month up to a ceiling. For a family of four, that ceiling is $680 all in. I break down the ceilings in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
 **6. Declining to help others can hurt you.** CrowdHealth tracks how often you fund requests. Fall below 90% and your own bills can be flagged, which makes them less likely to be fully funded.
 
@@ -34,7 +34,7 @@ I can't tell you who's right about the phone calls. I can tell you the rules.
 
 **9. Some states still expect insurance.** CrowdHealth's FAQ says it doesn't satisfy the insurance requirement in California, Massachusetts, New Jersey, Rhode Island, Vermont, or Washington, D.C. Check your own state before you rely on that list.
 
-**10. The fee goes up in January.** The monthly fee rises from $60 to $65 per member on January 1, 2027. For a family of four, that moves the worst-case month from $660 to $680, if the ceiling on the crowd's ask stays where it is.
+**10. The fee went up in January.** The monthly fee rose from $60 to $65 per member on January 1, 2027. For a family of four, that moved the worst-case month from $660 to $680.
 
 ## Why does it work this way?
 

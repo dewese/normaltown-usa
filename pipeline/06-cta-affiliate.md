@@ -28,18 +28,18 @@ be worth reading. If it isn't, the pitch was the point — start over.
   ongoing condition. (See member guide; keep current.)
 - Never bolt a pitch onto an unrelated article. No fake urgency. No "act now."
 
-## CrowdHealth quick-facts (verified from joincrowdhealth.com — last checked 2026-09-03)
-- Flat **$60/mo** subscription **per person, children included** (a family of four pays
-  $240/mo in subscription). Covers admin, the app, the bill negotiators, and a Care
+## CrowdHealth quick-facts (verified from joincrowdhealth.com — prices last checked 2027-01-01)
+- Flat **$65/mo** (was $60 in 2026) subscription **per person, children included** (a family of four pays
+  $260/mo in subscription). Covers admin, the app, the bill negotiators, and a Care
   Advocate. Members get 2 days to approve/deny each funding request.
 - **The monthly crowd ask is hard-capped.** This is the single most under-used fact on
   the site. Verified by David from his own member account, 2026-09-21:
 
-  | Who | Most the crowd can ask per month | Worst case all in, with the $60 |
+  | Who | Most the crowd can ask per month | Worst case all in, with the $65 |
   |---|---|---|
-  | Ages 0 to 54 | $140 | **$200** per person |
-  | Ages 55 to 64 | $280 | **$340** per person |
-  | Family of 4+ | $420 for the household | **$660** for a family of four |
+  | Ages 0 to 54 | $140 | **$205** per person |
+  | Ages 55 to 64 | $280 | **$345** per person |
+  | Family of 4+ | $420 for the household | **$680** for a family of four |
 
   **Historically CrowdHealth rarely asks for the full share**, so the cap is the ceiling,
   not the typical month. Never present the cap as the normal cost, and never quote a
@@ -49,10 +49,10 @@ be worth reading. If it isn't, the pitch was the point — start over.
   out-of-pocket maximum and sharing has nothing." On the monthly side that is simply not
   true, and a reader can see the ceiling before joining. Use this wherever cost comes up.
 
-  **Writing rule:** the $60 base fee is flat at every age, but the *total* is not. Never
+  **Writing rule:** the $65 base fee is flat at every age, but the *total* is not. Never
   write "the cost doesn't rise with age" or "flat pricing that doesn't punish you for your
-  age" on its own. The cap doubles at 55, so a 60-year-old's worst case is $340 against a
-  30-year-old's $200. Any age-flat claim must name the step-up in the same breath. This
+  age" on its own. The cap doubles at 55, so a 60-year-old's worst case is $345 against a
+  30-year-old's $205. Any age-flat claim must name the step-up in the same breath. This
   matters most for the early-retiree audience, who sit exactly on that line.
 - Makes money from the flat fee, **not** a percentage of claims → aligned incentive.
 - **$500 member commitment** per health event (instead of a deductible). Maternity
@@ -123,11 +123,10 @@ rules) somewhere in the body of every referral post.
 - **About 35,000 members** (set by David 2026-09-30; CrowdHealth's CEO said "35,000
   members as of today" in the Sept 23, 2026 webinar, and 40,000 who have ever joined).
   The 15,000 to 17,000 figure used from 09-28 to 09-30 was too low and is corrected.
-- **53,877 bills funded**, and **99.8% of submitted bills get funded** (both verified
-  2026-09-28).
-- **Use the two together, carefully.** 53,877 bills across about 35,000 members is about
-  three funded bills for every two members. Do not use the old "more than three funded
-  bills per member" line, which was built on the 16,000 figure.
+- **Bills funded, funded rate, members and Trustpilot rating** live in `site/facts.txt`. Write
+  `{{bills_funded}}`, `{{funded_rate}}`, `{{members}}` and `{{trustpilot_rating}}` in posts, never the
+  number. The rate is for *eligible* bills, not submitted ones. Don't write bills-per-member ratios;
+  they go stale when either number changes.
 - ~7 days average from complete bill submission to fully funded; reimbursed ~2 days
   after approval.
 - **~$100 million** total saved vs. traditional insurance. CrowdHealth's own figure,
@@ -202,7 +201,7 @@ This time the pages loaded from David's Mac, so these were read from the page te
 1. **Member count. SETTLED 2026-09-30: David says 35,000.** Corrected in the hub, the
    09/02 and 09/25 posts (with a dated correction line), and the 10/03 post.
 2. **"99.8% of submitted bills get funded." SETTLED 2026-09-30: David is fine leaving
-   the 99.8% and 99% wordings as they are.** For reference, CrowdHealth's homepage says 99% of
+   the 99.8% and 99% wordings as they are.** Replaced 2027-01-01 by 99% of eligible bills. For reference, CrowdHealth's homepage says 99% of
    *eligible* bills, and its monthly results show 3% to 5% of *submitted* bills ruled
    ineligible. The October posts say "more than 99% of eligible bills". The "submitted"
    wording in older posts overstates it.

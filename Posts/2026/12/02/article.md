@@ -1,6 +1,6 @@
 # Lost Your ACA Subsidy? CrowdHealth vs Obamacare, by the Numbers
 
-> If your ACA subsidy shrank or disappeared for 2027, you're not imagining it. The extra subsidies Congress added in 2021 ended after 2025, so households earning more than 400% of the poverty line (about $132,000 for a family of four) get no help at all again. CrowdHealth isn't insurance, but for a healthy family under 55 it has a hard monthly ceiling: $65 per member plus at most $420 a month in crowdfunding for a family of four or more. Compare that number to your new marketplace quote before December 15.
+> If your ACA subsidy shrank or disappeared for 2027, you're not imagining it. The extra subsidies Congress added in 2021 ended after 2025, so households earning more than 400% of the poverty line (about $132,000 for a family of four) get no help at all again. CrowdHealth isn't insurance, but for a healthy family under 55 it has a hard monthly ceiling: $65 per member plus at most $420 a month in crowdfunding for a family of four or more. Compare that number to your new marketplace quote before open enrollment ends {{enrollment_deadline}}.
 
 A lot of families opened their 2027 renewal notice this fall and felt their stomach drop. Same plan, same family, and the monthly price went way up.
 
@@ -47,6 +47,8 @@ So for a family of four, both parents under 55:
 
 Most months the crowdfunding request comes in under the max. And there's no deductible to climb before help starts. After your first $500 on an event, eligible bills go to the crowd. I explain why that $500 feels so different from a deductible in [the $500 you pay vs. the deductible you don't](/p/the-500-you-pay-vs-the-deductible-you-dont/).
 
+:::calculator
+
 ## Side by side for a family of four
 
 | | ACA, over the cliff | CrowdHealth |
@@ -56,9 +58,9 @@ Most months the crowdfunding request comes in under the max. And there's no dedu
 | Is it insurance? | Yes | No. Bills are funded by members, not guaranteed |
 | Pre-existing conditions | Covered from day one | Not eligible years 1–2, then up to $25,000 a year |
 | Satisfies state mandates (CA, DC, MA, NJ, RI, VT) | Yes | No |
-| Enrollment | Nov 1 – Jan 15, or a life event | Join or cancel any month |
+| Enrollment | Nov 1 to {{enrollment_deadline}}, or a life event | Join or cancel any month |
 
-That fourth row is the one to sit with. Insurance is a contract. CrowdHealth is a community that has funded 99.9% of eligible bills, which is a great record and still not a promise.
+That fourth row is the one to sit with. Insurance is a contract. CrowdHealth is a community that has funded {{funded_rate}} of eligible bills, which is a great record and still not a promise.
 
 If your family is healthy and the ACA quote made you wince, the math above is why I made the switch. You can see the details with [my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL): your first 3 months are $99 a month per member.
 
@@ -74,13 +76,13 @@ I'm a fan, and I still tell some people to keep the ACA:
 
 Being honest about this is the whole point. I wrote a full list in [who health sharing is wrong for](/p/who-health-sharing-is-wrong-for/).
 
-## What to do before December 15
+## What to do before open enrollment ends
 
 1. **Price your real household** on HealthCare.gov. Write down premium and deductible.
 2. **Estimate your 2027 income honestly.** If you're near $132,000 (family of four), small changes like a retirement contribution can move you under the cliff. A tax pro can help here.
 3. **Run the CrowdHealth math** above for your ages.
 4. **Check the deal-breakers:** mandate state, tobacco, weight, age, pregnancy, ongoing conditions.
-5. **Pick by December 15** if you want insurance to start January 1. Open enrollment ends January 15 on HealthCare.gov. CrowdHealth has no enrollment window, so you can start any month.
+5. **Pick soon** if you want insurance. A plan chosen now starts February 1. Open enrollment ends {{enrollment_deadline}} on HealthCare.gov. CrowdHealth has no enrollment window, so you can start any month.
 
 ## Questions I get about this
 

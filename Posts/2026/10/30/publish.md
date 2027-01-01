@@ -6,6 +6,7 @@
 | **Title tag** | `CrowdHealth Criticism: What Experts Say and Where They're Right` |
 | **Subtitle** | `The best case against it, in plain English, from a fan.` |
 | **Meta description** | `Experts call CrowdHealth "rolling the dice": no guarantee, no regulator, and a gap for long-term illness. Where I agree, and where I push back.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `handshake-vs-contract.png` — Alt text: `Two circles comparing insurance as a contract with a legal guarantee and CrowdHealth as a handshake with a track record.`

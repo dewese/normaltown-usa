@@ -157,12 +157,13 @@ The site ships **two themes from one set of files**, following the reader's OS s
 | muted | `#43626A` | `#A3BFC2` |
 | accent | `#0E6F63` brand green | `#4FC7B4` |
 | warm | `#225F88` lake blue | `#8CC4EA` |
-| header + home hero band | `#0E6F63` | `#0B4A44` |
+| floating header pill | `#FFFFFF` | `#17343B` |
+| home hero band | `#0E6F63` | `#0B4A44` |
 | topic cards 2 and 3 | `#0F697C` lagoon, `#225F88` lake blue | same |
 | footer band | `#0A3630` | `#071417` |
 
 Palette changed 2026-12-31 from warm paper to analogous colours: the brand green and its
-blue-side neighbours, with `#9ADDE0` aqua as the highlight on dark bands. The header, home
+blue-side neighbours, with `#9ADDE0` aqua as the highlight on dark bands. The home
 hero, topic cards and footer re-point the same CSS variables, so the logo and links inside
 them follow. To change it again, edit the variables in `build.py` and `PALETTE` in
 `brand/theme-hero-svgs.py`, run that script, then `python3 build.py`.
@@ -196,6 +197,8 @@ How one file serves both themes:
   The `.png` beside it is only the `og:image` (the picture shown when a post is shared),
   because most social sites reject an SVG. The same script redraws it in the light palette
   whenever it themes or recolours a hero; `--png` redraws them all.
+- **Homepage photos:** `site/home-stage.jpg` and `site/home-table.jpg` (700×875) appear on the
+  homepage beside the family photo as soon as the files exist; captions are in `HOME_PRINTS`.
 - **The default share image** `site/og-default.png` is a 1200×630 screenshot of
   `brand/og-default.html`.
 

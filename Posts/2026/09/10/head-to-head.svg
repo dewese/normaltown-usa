@@ -16,7 +16,7 @@
 
   <!-- RIGHT: health sharing -->
   <text class="f-ac" x="860" y="330" text-anchor="middle" font-size="32" font-weight="800">HEALTH SHARING</text>
-  <text class="f-ink" x="860" y="470" text-anchor="middle" font-size="30" font-weight="700">flat $60/mo</text>
+  <text class="f-ink" x="860" y="470" text-anchor="middle" font-size="30" font-weight="700">flat $65/mo</text>
   <text class="f-ink" x="860" y="560" text-anchor="middle" font-size="30" font-weight="700">$500 per event</text>
   <text class="f-ink" x="860" y="650" text-anchor="middle" font-size="30" font-weight="700">crowd funds the rest</text>
   <text class="f-ink" x="860" y="800" text-anchor="middle" font-size="30" font-weight="700" fill-opacity="0.55">no legal guarantee</text>

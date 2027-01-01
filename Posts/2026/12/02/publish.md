@@ -6,6 +6,7 @@
 | **Title tag** | `Lost Your ACA Subsidy? CrowdHealth vs Obamacare for 2027` |
 | **Subtitle** | `The 400% cliff is back. Here's what a family of four pays on each side.` |
 | **Meta description** | `ACA enhanced subsidies ended, so the 400% cliff ($132,000 for four) is back for 2027. CrowdHealth's monthly max vs a marketplace quote, and who should stay.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `the-cliff.png` — Alt text: `A row of rising subsidy bars that stops at a dashed line marked 400 percent, and past the line a single flat line labeled 680 dollars a month, CrowdHealth max.`

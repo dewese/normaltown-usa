@@ -1,6 +1,6 @@
-# Six Routine Visits, One Shared
+# Does CrowdHealth Pay for Routine Care? One Member's Six Visits
 
-> A CrowdHealth member counted their household's routine care for a year: two dental checkups, two doctor visits, and standard blood work. That's six bills. CrowdHealth shared one. The standard membership funds one wellness visit per person per year, up to $300. In 2027 that $300 can be split across several visits. If you want routine care paid for, this isn't the tool.
+> CrowdHealth pays for some routine care: up to $300 of preventive care per person per year, without paying the $500 first. In 2027 you can split that $300 across several visits. Past $300, checkups, cleanings, and blood work are yours to pay. One member counted six routine bills in a year, under the older one-visit rule, and only one was shared.
 
 I'm a fan, and this is one of the places CrowdHealth is weakest. Better you hear it from me.
 
@@ -18,15 +18,15 @@ Their conclusion was direct. If you're someone who likes routine preventive care
 
 Yes. That member read the rules right.
 
-On the standard membership, each person gets one wellness event a year. The crowd shares up to $300 of it, and you don't pay the $500 first. You pick what to use it on: a checkup, a kid's well visit, a women's health exam, a dental cleaning, or an eye exam.
+Under the 2026 rules, each person on the standard membership got one wellness event a year. The crowd shared up to $300 of it, and you didn't pay the $500 first. You picked what to use it on: a checkup, a kid's well visit, a women's health exam, a dental cleaning, or an eye exam.
 
 One. Per person. Per year.
 
-There's a change coming that helps a little. Starting January 1, 2027, you can turn in more than one preventive visit in a year, up to the same combined $300. So two $150 cleanings could both count. The ceiling doesn't move. Talk therapy sessions will count toward that same $300 too. I list the rest in [what changes on January 1, 2027](/p/crowdhealth-2027-changes/).
+The 2027 rules help a little. Since January 1, 2027, you can turn in more than one preventive visit in a year, up to the same combined $300. So two $150 cleanings could both count. The ceiling didn't move. Talk therapy sessions count toward that same $300 too. The details are in [what the $300 annual wellness amount pays for](/p/crowdhealth-annual-wellness/), and the other new rules are in [what changed on January 1, 2027](/p/crowdhealth-2027-changes/).
 
 Everything else that's routine is yours to pay, at whatever cash price you can find.
 
-Think about car insurance. It doesn't pay for oil changes or new wiper blades. It's there for the wreck. CrowdHealth is built the same way, with one free oil change a year thrown in.
+Think about car insurance. It doesn't pay for oil changes or new wiper blades. It's there for the wreck. CrowdHealth is built the same way, with $300 a year of oil changes thrown in.
 
 ## Does the one visit work well?
 
@@ -50,21 +50,21 @@ And if you choose the cheaper membership with the $15,000 commitment, there's no
 
 ## The takeaway
 
-CrowdHealth is for the wreck, not the oil change. You get one shared wellness visit a year and good cash prices on the rest. If you count on routine care being paid for, you'll be disappointed, and that two-star review will be yours. If you're fine paying for routine care yourself, the math can still work out well ahead. If that's you, you can [join with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL).
+CrowdHealth is for the wreck, not the oil change. You get up to $300 of shared preventive care a year and good cash prices on the rest. If you count on routine care being paid for, you'll be disappointed, and that two-star review will be yours. If you're fine paying for routine care yourself, the math can still work out well ahead. If that's you, you can [join with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL).
 
 ## Questions I get about this
 
 ### Does CrowdHealth pay for annual checkups?
 
-In 2026, one per person per year, up to $300, with no $500 commitment first. You choose one: a physical, a child's well visit, a women's health exam, a dental exam and cleaning, or a vision exam. Starting in 2027 you can submit several preventive visits, up to the same $300 combined. Anything past $300 is yours to pay.
+Yes, up to $300 per person per year, with no $500 commitment first. That can go toward a physical, a child's well visit, a women's health exam, a dental exam and cleaning, or a vision exam. In 2027 you can submit several preventive visits, up to the same $300 combined. Anything past $300 is yours to pay.
 
 ### Does CrowdHealth pay for dental cleanings?
 
-Only if you use your one yearly wellness event on it. Larger dental work, like crowns, root canals, and implants, isn't shared at all. I cover how to handle that in [dental and vision without insurance](/p/dental-and-vision-without-insurance/).
+Yes, for an exam and cleaning, out of your $300 for the year. Larger dental work, like crowns, root canals, and implants, isn't shared at all. I cover how to handle that in [dental and vision without insurance](/p/dental-and-vision-without-insurance/).
 
 ### How much should I budget for routine care?
 
-Add up last year's routine visits for everyone at home, then call for cash prices. Subtract one $300 visit per person. That's your number. Mine goes in the monthly budget next to the membership cost, which I break down in [the real monthly cost of health sharing](/p/the-real-monthly-cost-of-health-sharing/).
+Add up last year's routine visits for everyone at home, then call for cash prices. Subtract up to $300 per person. That's your number. Mine goes in the monthly budget next to the membership cost, which I break down in [the real monthly cost of health sharing](/p/the-real-monthly-cost-of-health-sharing/).
 
 ## Sources
 

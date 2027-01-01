@@ -48,7 +48,7 @@ Insurance is the catered dinner: reliable, regulated, and pricey. Health sharing
 
 ### Is health sharing cheaper than insurance?
 
-Usually, a lot cheaper month to month, and that's the big draw. With CrowdHealth it's a flat $60 a month per person plus a modest community contribution, and $500 when you have a health event. No five-figure deductible. Real numbers in [What Health Sharing Actually Costs Each Month](/p/the-real-monthly-cost-of-health-sharing/).
+Usually, a lot cheaper month to month, and that's the big draw. With CrowdHealth it's a flat $65 a month per person plus a modest community contribution, and $500 when you have a health event. No five-figure deductible. Real numbers in [What Health Sharing Actually Costs Each Month](/p/the-real-monthly-cost-of-health-sharing/).
 
 ### What does insurance pay for that health sharing doesn't?
 
@@ -60,4 +60,4 @@ If you need a broad, legally guaranteed safety net, especially with an ongoing c
 
 ---
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are the 2027 ones.*

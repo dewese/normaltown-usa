@@ -24,7 +24,7 @@ Both groups are comfortable with a little more responsibility in exchange for fe
 
 This is the one I love most.
 
-CrowdHealth publishes its monthly cost history. You can see that in 2026 a single member under 55 paid between $125 and $165 a month, before card fees. It also publishes Transparency Files on how bills got funded. CrowdHealth says 99.9% of eligible bills have been funded to date, and its results page lets you look for yourself. I dig into those in [where the crowd's money goes](/p/where-the-crowds-money-goes/).
+CrowdHealth publishes its monthly cost history. You can see that in 2026 a single member under 55 paid between $125 and $165 a month, before card fees. It also publishes Transparency Files on how bills got funded. CrowdHealth says {{funded_rate}} of eligible bills have been funded to date, and its results page lets you look for yourself. I dig into those in [where the crowd's money goes](/p/where-the-crowds-money-goes/).
 
 River publishes a proof of reserves every month. Its October 6, 2026 proof showed 33,404.73 bitcoin in assets against 33,332.42 bitcoin owed to customers. You can even look up your own balance on the list. More on that in [proof of reserves, explained](/p/proof-of-reserves-explained/).
 

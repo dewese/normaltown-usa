@@ -1,12 +1,21 @@
 # CrowdHealth Promo Code NORMAL: What It Gets You (and What It Doesn't)
 
-> The CrowdHealth promo code NORMAL brings your first 3 months to $99 a month per member, everything included. After that you pay the regular price: a $65 advocacy fee per member plus a monthly crowdfunding amount with a set ceiling. Any member's referral code gives the same discount, and it can't be stacked with the Longevity Discount, which starts automatically once the code's 3 months end.
+> The CrowdHealth promo code is **NORMAL**. It brings your first 3 months to $99 a month per member, with the monthly fee and crowdfunding both included. After that you pay the regular price: a $65 advocacy fee per member plus a monthly crowdfunding amount with a set ceiling. Any member's referral code gives the same discount, and it can't be stacked with the Longevity Discount, which starts automatically once the code's 3 months end.
 
-People search "CrowdHealth promo code" a lot, and most pages just shout a code at you. So here's the honest version: what my code does, what it costs me nothing to tell you, and what it doesn't do.
+Looking for a CrowdHealth discount code or coupon? It's the same thing as a referral code, and this one is for new members.
 
 Full disclosure up top: NORMAL is my referral code. My family of four has been on CrowdHealth since 2022, and I earn a referral bonus when someone joins with it. I publish [exactly what I earn](/what-i-earn/).
 
-## What the CrowdHealth promo code gets you
+## How to use the CrowdHealth promo code
+
+1. Go to [joincrowdhealth.com with code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL), or enter **NORMAL** when the sign-up form asks for a referral code.
+2. **Add your whole family when you sign up.** That's the simplest way to make sure everyone is on the discount from day one. If you plan to add someone later, ask CrowdHealth first how the discount works for them.
+3. Check your first bill. It should show $99 per member.
+4. Put a reminder in your phone for month 4, when the regular price starts. No surprises that way.
+
+What I get: CrowdHealth pays me $250 per person who joins with my code, after they've been an active member for 3 months. It costs you nothing extra.
+
+## What the CrowdHealth discount code saves you
 
 With code **NORMAL**, each new member pays **$99 a month for the first 3 months**. That's the total. It replaces both the advocacy fee and the monthly crowdfunding amount during those months.
 
@@ -20,6 +29,8 @@ Here's what that looks like next to the regular 2027 price, using CrowdHealth's 
 
 The "most you'd save" column assumes the crowdfunding request hits its ceiling every month. Most months it comes in under the max, so your real savings will usually be a bit smaller. If you want the full breakdown of the regular price, I wrote it up in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
+:::calculator
+
 ## What the code doesn't change
 
 A discount is nice. It's not magic. The code doesn't touch any of these:
@@ -27,13 +38,15 @@ A discount is nice. It's not magic. The code doesn't touch any of these:
 - **Your share of a health event.** You still pay the first $500 of each illness or injury ($3,000 for a pregnancy) before bills go to the crowd. That's explained in [the $500 you pay vs. the deductible you don't](/p/the-500-you-pay-vs-the-deductible-you-dont/).
 - **Pre-existing conditions.** Anything diagnosed, treated or showing symptoms in the 5 years before you join isn't eligible in years 1 and 2, then up to $25,000 a year after that. Read [CrowdHealth and pre-existing conditions](/p/crowdhealth-pre-existing-conditions/) before you sign up.
 - **Who can join.** No tobacco users (by CrowdHealth's definition), weight limits of 220 pounds for women and 260 for men, adults must be under 65.
-- **What it is.** CrowdHealth is healthcare crowdfunding, not insurance. Members have funded 99.9% of eligible bills, which is a great record and still not a guarantee.
+- **What it is.** CrowdHealth is healthcare crowdfunding, not insurance. CrowdHealth says {{funded_rate}} of eligible bills have been funded to date, which is a great record and still not a guarantee.
 
 It's like a coupon for the first three boxes of a meal kit. Great deal, same food. Make sure you like the food.
 
 ## Every member code gives the same discount
 
 This is the part most promo-code pages skip. CrowdHealth's referral program gives the same deal to anyone who joins with **any** member's code: $99 a month per new member for the first 3 months. There's no secret better code out there, as far as I can find.
+
+Coupon sites list other CrowdHealth codes, and some promise 6 months or a big percentage off. I couldn't confirm any of those. [CrowdHealth's own referral page](https://www.joincrowdhealth.com/resources/referral-program?referral_code=NORMAL), checked January 1, 2027, lists one deal for new members who use a member's code: $99 a month for 3 months. If a site promises you more, make sure the discount shows up in your total before you pay.
 
 So pick a code from someone whose writing actually helped you decide. If that's me, thank you. If it's a friend or a coworker who's a member, use theirs. They earn the same bonus I do.
 
@@ -45,20 +58,15 @@ CrowdHealth's Longevity Discount takes up to 20% off the monthly crowdfunding am
 
 The two don't stack. CrowdHealth says the Longevity Discount can't be used at the same time as a referral or promo code, and it **applies automatically once your code's 3 months end**. So you don't lose anything by using the code first. I explained the tests in [CrowdHealth's Longevity Discount](/p/crowdhealth-longevity-discount/).
 
-## How to use the code
-
-1. Go to [joincrowdhealth.com with code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL), or enter **NORMAL** when the sign-up form asks for a referral code.
-2. **Add your whole family when you sign up.** That's the simplest way to make sure everyone is on the discount from day one. If you plan to add someone later, ask CrowdHealth first how the discount works for them.
-3. Check your first bill. It should show $99 per member.
-4. Put a reminder in your phone for month 4, when the regular price starts. No surprises that way.
-
-What I get: CrowdHealth pays me $250 per person who joins with my code, after they've been an active member for 3 months. It costs you nothing extra.
-
 ## Questions I get about this
 
 ### Is there a CrowdHealth promo code for 2027?
 
 Yes. Any member's referral code, including NORMAL, gives new members $99 a month per member for their first 3 months. Check the sign-up page for the current offer before you join.
+
+### Is there a CrowdHealth coupon for current members?
+
+Not that I can find. Referral codes are for new members. If you're already in, the discount to look at is the [Longevity Discount](/p/crowdhealth-longevity-discount/), up to 20% off your monthly crowdfunding amount.
 
 ### Does the $99 include the crowdfunding contributions?
 

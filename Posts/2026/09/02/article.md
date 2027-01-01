@@ -1,6 +1,6 @@
 # Can You Trust Health Sharing With a Big Bill?
 
-> CrowdHealth's community has funded 53,877 bills, including a single $3 million NICU bill, and complete submissions get funded in about a week on average. It profits from a flat $60 fee, not from denying you. But it's not insurance and funding isn't legally guaranteed, so read the guidelines before you trust it with anything.
+> CrowdHealth's community has funded {{bills_funded}} bills, including a single $3 million NICU bill, and complete submissions get funded in about a week on average. It profits from a flat $65 fee, not from denying you. But it's not insurance and funding isn't legally guaranteed, so read the guidelines before you trust it with anything.
 
 This is the question that stops most people. The monthly cost looks great, the idea sounds nice, and then your gut says the quiet part out loud: "But will it actually be there when I really need it?" That is the right question to ask. Here is the honest answer, with the parts that should reassure you and the parts that should keep you careful.
 
@@ -8,7 +8,7 @@ This is the question that stops most people. The monthly cost looks great, the i
 
 Trust is not a feeling. It is a track record plus a clear understanding of the rules. So let us look at both.
 
-On the track record: CrowdHealth's community has funded 53,877 bills for a community of about 35,000 members. The largest single bill the crowd has funded was a $3 million NICU bill for a member's baby. Bills get fully funded in about a week on average once they are submitted, and the money reaches members a couple of days after approval. On Trustpilot, it carries a 4.9 star rating across more than a thousand reviews. Those are not my numbers, they are theirs, and they are public so you can check them.
+On the track record: CrowdHealth's community has funded {{bills_funded}} bills for a community of about {{members}} members. The largest single bill the crowd has funded was a $3 million NICU bill for a member's baby. Bills get fully funded in about a week on average once they are submitted, and the money reaches members a couple of days after approval. On Trustpilot, it carries a {{trustpilot_rating}} star rating across more than a thousand reviews. Those are not my numbers, they are theirs, and they are public so you can check them.
 
 ## The part that should keep you careful
 
@@ -20,7 +20,7 @@ There are also real limits. [Pre-existing conditions have waiting rules](/p/crow
 
 Here is the thing that made me comfortable. Traditional insurance makes more money when it pays out less. That is [the built-in conflict I wrote about](https://www.normaltownusa.com/p/health-insurances-conflict-of-interest). The people deciding whether to cover you profit when they do not.
 
-Health sharing flips that. CrowdHealth makes its money on a flat $60 monthly fee, not a slice of your bills. So when their team negotiates your $40,000 bill down to $12,000, nobody at the company pockets the difference. Their incentive is to keep members happy so the community stays healthy, not to deny you. Think of it like a barn raising instead of a casino. The house is not playing against you.
+Health sharing flips that. CrowdHealth makes its money on a flat $65 monthly fee, not a slice of your bills. So when their team negotiates your $40,000 bill down to $12,000, nobody at the company pockets the difference. Their incentive is to keep members happy so the community stays healthy, not to deny you. Think of it like a barn raising instead of a casino. The house is not playing against you.
 
 ## How to test the trust yourself
 
@@ -48,6 +48,6 @@ If you want to look at the guidelines and see your own cost, use my code **NORMA
 
 *Correction, September 30, 2026: an earlier version of this post put CrowdHealth at roughly 16,000 members. That was too low. CrowdHealth's CEO gave the figure as 35,000 current members in a September 2026 webinar, and I've updated it here.*
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are the 2027 ones.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, and I only refer you to things I would tell a friend about. Health sharing is not insurance, and nothing here is medical, tax, or financial advice.*

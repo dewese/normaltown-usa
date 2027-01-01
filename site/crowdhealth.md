@@ -1,6 +1,6 @@
 # CrowdHealth: An Honest Guide From a Family Who Actually Uses It
 
-> CrowdHealth costs $60 a month per person plus a crowd contribution that's hard-capped, so under 55 your worst possible month is $200. You cover the first $500 of a health event. It is **not insurance**, nobody is legally required to pay your bill, and no state regulator can help you if they don't. The community has funded 53,877 bills, and CrowdHealth says 99.9 percent of eligible bills have been funded to date. My family of four has used it since 2022. Here's the whole thing, including the parts that cost me money to tell you.
+> CrowdHealth costs $65 a month per person plus a crowd contribution that's hard-capped, so under 55 your worst possible month is $205. You cover the first $500 of a health event. It is **not insurance**, nobody is legally required to pay your bill, and no state regulator can help you if they don't. The community has funded {{bills_funded}} bills, and CrowdHealth says {{funded_rate}} of eligible bills have been funded to date. My family of four has used it since 2022. Here's the whole thing, including the parts that cost me money to tell you.
 
 I'm David. My family of four canceled our health insurance in 2022 and joined CrowdHealth. We're still there.
 
@@ -23,25 +23,27 @@ I still use the phrase "health sharing" on this site, because that's what people
 
 Two numbers, and then the one almost nobody tells you.
 
-**One. A flat $60 a month, per person.** Children included, so a family of four pays $240. That's the subscription. It pays for the app, the bill negotiators, and a Care Advocate who is a real human being. It does not change based on how sick you are.
+**One. A flat $65 a month, per person.** Children included, so a family of four pays $260. That's the subscription. It pays for the app, the bill negotiators, and a Care Advocate who is a real human being. It does not change based on how sick you are.
 
 **Two. A $500 member commitment per health event.** A health event is one thing that happens to you, like a broken arm or an appendix coming out. You cover the first $500. The community funds the rest of the eligible bill. This replaces a deductible, and it resets per event rather than per year.
 
 **Three, and this is the one that should decide it for you: the monthly crowd contribution is hard-capped.**
 
-On top of the $60, you chip in each month to fund other members' bills. That amount moves around. But it cannot exceed a published ceiling:
+On top of the $65, you chip in each month to fund other members' bills. That amount moves around. But it cannot exceed a published ceiling:
 
-| Who you are | Most the crowd can ask in one month | Your worst case, with the $60 |
+| Who you are | Most the crowd can ask in one month | Your worst case, with the $65 |
 |---|---|---|
-| Ages 0 to 54 | $140 | **$200 per person** |
-| Ages 55 to 64 | $280 | **$340 per person** |
-| A family of four or more | $420 for the whole household | **$660 for the family** |
+| Ages 0 to 54 | $140 | **$205 per person** |
+| Ages 55 to 64 | $280 | **$345 per person** |
+| A family of four | $420 for the whole household | **$680 for the family** |
 
-That last row is the one people don't believe the first time. A family of four pays $240 in subscription and can be asked for at most $420 more. **Six hundred sixty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt.
+:::calculator
+
+That last row of the table is the one people don't believe the first time. A family of four pays $260 in subscription and can be asked for at most $420 more. **Six hundred eighty dollars is the worst month that family can have**, before the $500 if somebody actually gets hurt. Bigger families have the same $420 cap, plus $65 for each extra person.
 
 For a real month: in October 2026, CrowdHealth told members the all-in cost was $165 for a single member under 55, $270 for a single member 55 or older, and $555 for a family of four, before a small transaction fee.
 
-**One change is already announced.** On January 1, 2027, the subscription goes from $60 to $65 per person. If the crowd caps stay where they are, the worst cases become $205, $345, and $680.
+**What changed for 2027.** On January 1, 2027, the subscription went from $60 to $65 per person. The crowd caps stayed the same, so the worst cases moved from $200, $340, and $660 to the numbers above.
 
 And that's the ceiling, not the normal month. CrowdHealth has historically not asked for the full amount.
 
@@ -53,13 +55,15 @@ On the monthly side, that argument is simply wrong. There is a maximum. It's pub
 
 I'm not going to tell you the cap makes the rest of the risk disappear. It doesn't. There's still no legal guarantee a big bill gets funded, and that's the real trade. But anybody who tells you this has no ceiling hasn't read the terms.
 
-## The numbers, current as of September 2026
+## The numbers, checked {{facts_checked}}
 
-- **53,877 bills funded.** Not a startup hoping it works.
-- **99.9 percent of eligible bills funded to date**, by CrowdHealth's count.
-- **About 35,000 members.** Fifty-three thousand bills across about thirty-five thousand people is **about three funded bills for every two members**. This isn't a crowd where a few people use it and everybody else just pays in.
-- **4.9 stars on Trustpilot.**
-- **About $100 million** saved versus traditional insurance, which is CrowdHealth's own figure and should be read as one.
+- **{{bills_funded}} bills funded.** Not a startup hoping it works.
+- **{{funded_rate}} of eligible bills funded to date**, by CrowdHealth's count.
+- **About {{members}} members** as of September 2026. The crowd has funded **more bills than it has members**. This isn't a crowd where a few people use it and everybody else just pays in.
+- **{{trustpilot_rating}} stars on Trustpilot.**
+- **About $100 million** saved versus traditional insurance as of September 2026, which is CrowdHealth's own figure and should be read as one.
+
+Updated January 1, 2027. This page used to say 53,877 bills funded and 99.9 percent of eligible bills. CrowdHealth's homepage now shows 70,000+ and 99%, so those are the numbers I use.
 
 A correction, made September 30, 2026. For a few days this page said roughly 15,000 to 17,000 members. That was too low. CrowdHealth's CEO gave the figure as 35,000 current members in a September 2026 webinar, with about 40,000 who have ever joined.
 
@@ -117,6 +121,18 @@ Maryland's insurance regulator [published a consumer advisory about CrowdHealth]
 
 Some states also have their own insurance mandates that affect you, and my list of which ones is out of date, so check your own state before you cancel anything.
 
+## CrowdHealth reviews and complaints
+
+Members rate CrowdHealth {{trustpilot_rating}} stars on [Trustpilot](https://www.trustpilot.com/review/joincrowdhealth.com). The unhappy reviews are worth your time too, because they show where it falls short:
+
+- **Routine care.** One member had six routine bills in a year and only one was shared. That's [how the rules work](/p/six-routine-visits-one-covered/), and it surprises people.
+- **Slow paybacks on small bills.** One $300 wellness bill took about five weeks over the holidays.
+- **No guarantee.** Health policy experts warn that payment isn't guaranteed and that long-term illness is the weak spot. I agree with a good part of that, and I went through it in [what the critics say about CrowdHealth](/p/what-the-critics-say-about-crowdhealth/).
+
+The full version, with a scorecard, is in [my CrowdHealth review](/p/crowdhealth-review/).
+
+If you're still wondering whether it's a real company, I checked the record in [is CrowdHealth legit](/p/is-crowdhealth-legit/).
+
 ## Who should not join
 
 I'd rather you skip this than join and get hurt. Don't join if:
@@ -139,7 +155,7 @@ Reasonably healthy people who can absorb a bad month, especially:
 
 ## Every CrowdHealth post, by question
 
-Everything I've written about CrowdHealth, sorted by the question you probably came with. New posts land here automatically.
+Everything I've written about CrowdHealth, sorted by the question you probably came with. New posts land here automatically. Looking for one specific answer? [Search every question](/crowdhealth/questions/) instead.
 
 <!-- crowdhealth-index -->
 
@@ -151,11 +167,11 @@ No, and it never claims to be. It's a healthcare crowdfunding platform. It does 
 
 ### Is CrowdHealth legit?
 
-It's a real, operating company with a long public record: 53,877 bills funded, 99.9 percent of eligible bills funded to date by CrowdHealth's count, 4.9 stars on Trustpilot. Legit and insurance are different questions, though. It's legitimately what it says it is, which is a crowdfunding community with no legal guarantee.
+It's a real, operating company with a long public record: {{bills_funded}} bills funded, {{funded_rate}} of eligible bills funded to date by CrowdHealth's count, {{trustpilot_rating}} stars on Trustpilot. Legit and insurance are different questions, though. It's legitimately what it says it is, which is a crowdfunding community with no legal guarantee.
 
 ### How much does CrowdHealth cost per month?
 
-$60 per person, children included, plus a capped crowd contribution. Worst case is $200 a month under 55, $340 from 55 to 64, and $660 for a family of four or more. The crowd typically asks for less than the cap. The $60 goes to $65 on January 1, 2027.
+$65 per person, children included, plus a capped crowd contribution. Worst case is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four. The crowd typically asks for less than the cap. The subscription went up from $60 on January 1, 2027.
 
 ### Does CrowdHealth fund pre-existing conditions?
 
@@ -163,7 +179,7 @@ Not in years one and two, and then up to $25,000 a year from year three, for any
 
 ### What happens if the crowd doesn't fund my bill?
 
-You're responsible for it. That's the trade. CrowdHealth says 99.9 percent of eligible bills have been funded to date, but a rate is not a guarantee and I won't describe it as one. [The longer answer is here](/p/what-if-the-crowd-doesnt-fund-your-bill/).
+You're responsible for it. That's the trade. CrowdHealth says {{funded_rate}} of eligible bills have been funded to date, but a rate is not a guarantee and I won't describe it as one. [The longer answer is here](/p/what-if-the-crowd-doesnt-fund-your-bill/).
 
 ### Does CrowdHealth count as insurance on my taxes?
 
@@ -171,7 +187,7 @@ No. It isn't minimum essential coverage. There's no federal penalty for that any
 
 ### Is there a CrowdHealth discount code?
 
-Yes. Code **NORMAL** gets you your first 3 months at $99 a month per member. That's the standard member referral, and it's three months, not six, whatever the coupon sites claim. It's below.
+Yes. Code **NORMAL** gets you your first 3 months at $99 a month per member. That's the standard member referral, and it's three months, not six, whatever the coupon sites claim. Here's [how the CrowdHealth promo code works](/p/crowdhealth-promo-code/).
 
 ## If you decide it fits
 

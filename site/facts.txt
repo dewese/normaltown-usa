@@ -1,0 +1,25 @@
+# Numbers used all over the site. Change one here and it changes everywhere.
+#
+# How it works: a post or page says {{bills_funded}} and the build swaps in the value below.
+# After a change is saved to the main branch, the site picks it up at the next daily publish
+# (about 9am Eastern), or sooner from GitHub: Actions > Daily publish > Run workflow.
+#
+# Two pictures have numbers drawn into them and must be redrawn by hand when these change:
+#   Posts/2026/09/25/by-the-numbers      (bills_funded)
+#   Posts/2026/10/03/the-funding-record  (bills_funded, funded_rate)
+#
+# Only put a number here if the source shows it today. Update facts_checked when you check.
+
+# Source: joincrowdhealth.com homepage
+bills_funded: 70,000+
+funded_rate: 99%
+facts_checked: January 1, 2027
+
+# Source: CrowdHealth's CEO, September 2026 webinar
+members: 35,000
+
+# Source: Trustpilot, as shown on the CrowdHealth homepage
+trustpilot_rating: 4.9
+
+# Source: HealthCare.gov. Extended from January 15 in December 2026. Update every November.
+enrollment_deadline: January 31

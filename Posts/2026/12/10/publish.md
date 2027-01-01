@@ -3,9 +3,10 @@
 | Field | Value |
 |---|---|
 | **URL slug** | `crowdhealth-promo-code` |
-| **Title tag** | `CrowdHealth Promo Code: What NORMAL Gets You in 2027` |
+| **Title tag** | `CrowdHealth Promo Code NORMAL: $99 a Month for 3 Months (2027)` |
 | **Subtitle** | `$99 a month for three months, the honest math, and why any member's code works.` |
-| **Meta description** | `CrowdHealth promo code NORMAL: first 3 months at $99 a month per member, all in. What you save, what it doesn't change, and how it works with Longevity.` |
+| **Meta description** | `CrowdHealth promo code for 2027: use NORMAL and pay $99 a month per member for your first 3 months. How to apply the discount code, and what it can save you.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `price-tag.png` — Alt text: `A price tag reading 99 dollars a month with three small calendar pages beside it, the third one marked with a check.`

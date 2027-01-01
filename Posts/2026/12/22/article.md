@@ -8,7 +8,7 @@ My family of four has been on CrowdHealth since 2022, and I'm a referrer, so I'l
 
 ## How does CrowdHealth make money? The advocacy fee
 
-Every CrowdHealth member pays a flat monthly advocacy fee. It's **$60 per member in 2026 and $65 starting January 1, 2027.** That's CrowdHealth's money.
+Every CrowdHealth member pays a flat monthly advocacy fee. It's **$65 per member as of January 1, 2027, up from $60 in 2026.** That's CrowdHealth's money.
 
 The member guide says it plainly: CrowdHealth receives revenue from members' monthly advocacy fees, and because it doesn't make money as a percentage of crowdfunding, it has no interest in denying members' bills to increase profits.
 
@@ -57,7 +57,7 @@ I'd still take this setup over a premium-funded one for my family. But you shoul
 
 ### How does CrowdHealth make money?
 
-From the monthly advocacy fee each member pays: $60 in 2026 and $65 starting in 2027. CrowdHealth says it doesn't take a percentage of the crowdfunded money.
+From the monthly advocacy fee each member pays: $65 in 2027, up from $60 in 2026. CrowdHealth says it doesn't take a percentage of the crowdfunded money.
 
 ### Is CrowdHealth for profit?
 

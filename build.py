@@ -147,7 +147,7 @@ CH_HUB_GROUPS = [
         "crowdhealth-pre-existing-conditions", "pre-existing-conditions-and-health-sharing",
         "what-crowdhealth-doesnt-cover", "crowdhealth-dental", "six-routine-visits-one-covered",
         "the-fine-print-that-catches-new-members", "health-sharing-and-prescriptions",
-        "having-a-baby-on-crowdhealth", "maternity-on-health-sharing", "crowdhealth-therapy",
+        "having-a-baby-on-crowdhealth", "crowdhealth-therapy",
         "crowdhealth-annual-wellness", "crowdhealth-diabetes",
         "crowdhealth-physical-therapy", "crowdhealth-prescriptions"]),
     ("Real member stories", [
@@ -166,7 +166,7 @@ CH_HUB_GROUPS = [
         "hurt-over-the-holidays", "crowdhealth-year-end-checklist",
         "crowdhealth-serious-diagnosis", "crowdhealth-app", "crowdhealth-urgent-care"]),
     ("Is it legit, and is it right for you?", [
-        "is-crowdhealth-legit", "what-the-critics-say-about-crowdhealth", "why-im-a-crowdhealth-fanboy",
+        "crowdhealth-review", "is-crowdhealth-legit", "what-the-critics-say-about-crowdhealth",
         "what-is-health-sharing", "is-health-sharing-legit", "health-sharing-myths-vs-facts",
         "health-sharing-vs-insurance-honest-trade-offs", "can-you-trust-health-sharing-with-a-big-bill",
         "what-if-the-crowd-doesnt-fund-your-bill", "what-the-health-sharing-numbers-say",
@@ -177,10 +177,35 @@ CH_HUB_GROUPS = [
         "health-insurance-alternatives", "crowdhealth-alternatives"]),
 ]
 CH_HUB_MARKER = "<!-- crowdhealth-index -->"
+CH_QUESTIONS_MARKER = "<!-- crowdhealth-questions -->"
 
 
 def is_crowdhealth_post(title, body_md):
     return (title + body_md).count("CrowdHealth") >= 3
+
+
+def crowdhealth_questions_md(posts):
+    """Every question answered in a live CrowdHealth post, linked to its answer, for
+    /crowdhealth/questions/. New posts add theirs by themselves; repeats show once."""
+    by_slug = {p["slug"]: p for p in posts if p["is_ch"]}
+    grouped = {s for _, ss in CH_HUB_GROUPS for s in ss}
+    groups = [(h, [by_slug[s] for s in ss if s in by_slug]) for h, ss in CH_HUB_GROUPS]
+    groups.append(("More questions", [p for p in posts if p["is_ch"] and p["slug"] not in grouped]))
+    seen, out = set(), []
+    for heading, items in groups:
+        rows = []
+        for p in items:
+            ids = {plain_text(re.sub(r"<[^>]+>", "", html.unescape(t))): i
+                   for i, t in re.findall(r'<h3 id="([^"]+)">(.*?)</h3>', p["body_html"])}
+            for q, _ in p["faqs"]:
+                key = re.sub(r"[^a-z0-9 ]", "", q.lower())
+                if key in seen or q not in ids:
+                    continue
+                seen.add(key)
+                rows.append(f"- [{q}](/p/{p['slug']}/#{ids[q]})")
+        if rows:
+            out += [f"## {heading}", ""] + rows + [""]
+    return "\n".join(out)
 
 
 def crowdhealth_index_md(posts):
@@ -314,6 +339,12 @@ def md_to_html(md, drop_email_cta=True, ids=None):
         elif CTA_BLOCK.match(stripped):
             flush_para()
             blocks.append(cta_block(CTA_BLOCK.match(stripped).group(1)))
+        elif CALC_LINE.match(stripped):
+            flush_para()
+            blocks.append(calculator_block(*[int(n) for n in CALC_LINE.match(stripped).groups() if n]))
+        elif stripped.startswith(":::filter "):
+            flush_para()
+            blocks.append(filter_block(stripped[10:].strip()))
         elif PARTNER_OPEN.match(stripped):
             flush_para()
             header = PARTNER_OPEN.match(stripped).group(1)
@@ -508,6 +539,49 @@ def honest_sections(inner_md, ids):
             f'{md_to_html(rest, drop_email_cta=False, ids=ids)}</div>')
 
 
+# CrowdHealth's published 2027 prices, used by `:::calculator`. Check them with OFFER_POINTS.
+# The crowd limits are per member under 55, per member 55 to 64, and for any household of 4 or more.
+CALC_LINE = re.compile(r'^:::calculator(?: (\d) (\d))?$')
+CALC_PRICES = {"fee": 65, "under55": 140, "over55": 280, "family4": 420, "promo": 99}
+
+
+def calculator_block(under55=4, over55=0):
+    """`:::calculator`, or `:::calculator 0 2` to open on 0 people under 55 and 2 over -- works out a household's monthly CrowdHealth cost in the browser."""
+    opts = lambda n: "".join(f'<option value="{i}"{" selected" if i == n else ""}>{i}</option>' for i in range(9))
+    data = " ".join(f'data-{k}="{v}"' for k, v in CALC_PRICES.items())
+    return f"""<div class="calc" role="group" aria-labelledby="calc-title" {data}>
+        <p class="calc-title" id="calc-title">What would your family pay?</p>
+        <noscript><p>Turn on JavaScript to use the calculator, or use the prices on this page.</p></noscript>
+        <div class="calc-in">
+          <label for="calc-a">People under 55, kids included</label><select id="calc-a">{opts(under55)}</select>
+          <label for="calc-b">People 55 to 64</label><select id="calc-b">{opts(over55)}</select>
+          <label for="calc-i">What you pay for insurance now, each month (optional)</label>
+          <span class="calc-money"><span aria-hidden="true">$</span><input id="calc-i" type="text" inputmode="numeric" autocomplete="off"></span>
+        </div>
+        <div class="calc-out" aria-live="polite"></div>
+        <p class="calc-note">2027 prices, before a small transaction fee. You also pay the first $500 of each health event ($3,000 for a pregnancy). It&rsquo;s not insurance, and funding isn&rsquo;t guaranteed.</p>
+        <p class="calc-go"><a class="btn" href="{html.escape(OFFER_URL, quote=True)}" target="_blank" rel="noopener nofollow sponsored">{html.escape(OFFER_BUTTON)}{NEW_TAB}</a> <span>Paid link. I earn $250 per person who joins and stays 3 months.</span></p>
+      </div>
+      <script>(function(){{var c=document.querySelector('.calc');if(!c)return;var d=c.dataset,q=function(s){{return c.querySelector(s)}},m=function(n){{return '$'+Math.round(n).toLocaleString('en-US')}};
+      function go(){{var a=+q('#calc-a').value,b=+q('#calc-b').value,n=a+b,o=q('.calc-out');if(!n){{o.innerHTML='<p>Pick at least one person.</p>';return}}
+      var fee=n*d.fee,crowd=n>=4?+d.family4:a*d.under55+b*d.over55,max=fee+crowd,ins=parseFloat(q('#calc-i').value.replace(/[^0-9.]/g,''))||0;
+      var h='<p><span>First 3 months with code NORMAL ($'+d.promo+' each)</span><strong>'+m(n*d.promo)+' a month</strong></p><p><span>After that, the most any month can be</span><strong>'+m(max)+'</strong></p><p class="calc-small">That&rsquo;s '+m(fee)+' in fees, plus up to '+m(crowd)+' for other members&rsquo; bills. Many months come in lower.</p>';
+      if(ins){{var s=(ins-max)*12;h+=s>0?'<p class="calc-save">Even if every month hit the limit, that&rsquo;s '+m(s)+' a year less than your insurance bill.</p>':'<p class="calc-save">At the monthly limit, this wouldn&rsquo;t beat your insurance bill. Insurance may be the better deal for you.</p>'}}
+      o.innerHTML=h}}
+      c.addEventListener('input',go);c.addEventListener('change',go);go()}})();</script>"""
+
+
+def filter_block(label):
+    """`:::filter Label` -- a search box that narrows the list items below it on the page."""
+    return f"""<div class="qfilter"><label for="qf">{html.escape(label)}</label><input id="qf" type="search" autocomplete="off"><p class="qf-count" role="status"></p></div>
+      <script>(function(){{var i=document.getElementById('qf'),b=document.querySelector('.qfilter'),out=b.querySelector('.qf-count');
+      function go(){{var w=i.value.toLowerCase().split(/\\s+/).filter(Boolean),n=0,all=b.parentNode.querySelectorAll('li');
+      all.forEach(function(l){{var t=l.textContent.toLowerCase(),ok=w.every(function(x){{return t.indexOf(x)>-1}});l.hidden=!ok;if(ok)n++}});
+      b.parentNode.querySelectorAll('ul').forEach(function(u){{var any=u.querySelector('li:not([hidden])');u.hidden=!any;var h=u.previousElementSibling;if(h&&h.tagName==='H2')h.hidden=!any}});
+      out.textContent=w.length?(n?n+(n===1?' question':' questions')+' found':'Nothing matches. Try a shorter word, or send me your question.'):all.length+' questions answered so far'}}
+      document.addEventListener('DOMContentLoaded',go);i.addEventListener('input',go)}})();</script>"""
+
+
 CTA_BLOCK = re.compile(r'^:::cta\s+(.+)$')
 
 
@@ -658,6 +732,35 @@ def git_modified(path):
 _ARTICLE_HISTORY = None
 
 
+def load_facts():
+    """site/facts.txt: `name: value` lines, the numbers shared across the whole site."""
+    facts = {}
+    for line in (SITE_DIR / "facts.txt").read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            name, _, value = line.partition(":")
+            if not value.strip():
+                raise SystemExit(f"site/facts.txt: no value on the line: {line}")
+            facts[name.strip()] = value.strip()
+    return facts
+
+
+_FACTS = None
+
+
+def read_md(path):
+    """Read a post or page, swapping each {{name}} for its value in site/facts.txt.
+    An unknown name stops the build, so a typo never reaches the live site."""
+    global _FACTS
+    if _FACTS is None:
+        _FACTS = load_facts()
+
+    def value(m):
+        if m.group(1) not in _FACTS:
+            raise SystemExit(f"{path}: {m.group(0)} is not in site/facts.txt")
+        return _FACTS[m.group(1)]
+    return re.sub(r"\{\{\s*(\w+)\s*\}\}", value, path.read_text(encoding="utf-8"))
+
+
 def article_history():
     """{repo-relative article path: [(commit date, was_created_here, n_articles_in_commit), ...]}
     newest first, from a single git call. Empty when git/history is unavailable."""
@@ -715,7 +818,7 @@ def load_posts(include_future=False):
         parts = article.parent.parts
         if date(int(parts[-3]), int(parts[-2]), int(parts[-1])) > TODAY and not include_future:
             pub_file = article.parent / "publish.md"
-            pub = pub_file.read_text(encoding="utf-8") if pub_file.exists() else ""
+            pub = read_md(pub_file) if pub_file.exists() else ""
             UNPUBLISHED.add(_row_value(pub, "slug") or "")
     for article in sorted(POSTS_DIR.glob("*/*/*/article.md")):
         folder = article.parent
@@ -724,7 +827,7 @@ def load_posts(include_future=False):
         pub_date = date(y, m, d)
         if pub_date > TODAY and not include_future:
             continue  # future-dated: written ahead, not published yet
-        raw = article.read_text(encoding="utf-8")
+        raw = read_md(article)
 
         title = folder.name
         body_md = raw
@@ -736,7 +839,7 @@ def load_posts(include_future=False):
         body_md = strip_email_cta(body_md)
 
         pub_file = folder / "publish.md"
-        pub = pub_file.read_text(encoding="utf-8") if pub_file.exists() else ""
+        pub = read_md(pub_file) if pub_file.exists() else ""
 
         slug = _row_value(pub, "slug") or slugify(title)
         subtitle = _row_value(pub, "Subtitle")
@@ -825,7 +928,7 @@ CSS = """
   --muted:#43626A; --faint:rgba(11,47,53,.16);
   --panel:#DCEEEE; --measure:40rem;
   --band:#0E6F63; --band-2:#0F697C; --band-3:#225F88; --foot:#0A3630;
-  --aqua:#9ADDE0; --shadow:rgba(6,40,44,.5);
+  --aqua:#9ADDE0; --shadow:rgba(6,40,44,.5); --pill:#FFFFFF; --bar:4.75rem;
   --serif:Fraunces,Georgia,'Times New Roman',serif;
   color-scheme:light dark;
 }
@@ -835,23 +938,23 @@ CSS = """
     --canvas:#0A1C20; --ink:#EAF6F6; --accent:#4FC7B4; --accent-hover:#6FD8C7;
     --accent-ink:#0A1C20; --warm:#8CC4EA; --brand-mark:#4FC7B4;
     --muted:#A3BFC2; --faint:rgba(234,246,246,.16);
-    --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6);
+    --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6); --pill:#17343B;
   }
 }
 :root[data-theme="dark"]{
   --canvas:#0A1C20; --ink:#EAF6F6; --accent:#4FC7B4; --accent-hover:#6FD8C7;
   --accent-ink:#0A1C20; --warm:#8CC4EA; --brand-mark:#4FC7B4;
   --muted:#A3BFC2; --faint:rgba(234,246,246,.16);
-  --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6);
+  --panel:#12292F; --band:#0B4A44; --foot:#071417; --shadow:rgba(0,0,0,.6); --pill:#17343B;
 }
-/* Coloured areas (header, home hero, topic cards, footer) re-point the same variables, so
+/* Coloured areas (home hero, topic cards, footer) re-point the same variables, so
    the logo, links, buttons and focus rings inside them follow without rules of their own. */
-.site-head,.home-hero,.home-ask li a,.home-letter,.site-foot{
+.home-hero,.home-ask li a,.home-letter,.site-foot{
   --ink:#F0F9F9; --muted:#DCEFEE; --accent:#BDEBED; --accent-hover:#F0F9F9; --accent-ink:#0A3630;
   --warm:#BDEBED; --brand-mark:var(--aqua); --faint:rgba(240,249,249,.24); color:var(--ink)}
-.site-head,.home-hero,.home-letter{background:var(--band)}
+.home-hero,.home-letter{background:var(--band)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%; scroll-padding-top:calc(var(--bar) + 1rem)}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){*{transition:none !important}}
 body{
@@ -870,39 +973,46 @@ a:hover{text-decoration:underline}
 img{max-width:100%; height:auto; display:block}
 .wrap{width:100%; max-width:64rem; margin:0 auto; padding:0 1.5rem}
 .skip{position:absolute; left:-999px; top:0; background:var(--accent); color:var(--accent-ink); padding:.5rem 1rem}
-.skip:focus{left:1rem; z-index:10}
+.skip:focus{left:1rem; z-index:30}
 
-/* header */
-.site-head{border-bottom:1px solid var(--faint)}
-.site-head .wrap{display:flex; align-items:center; justify-content:space-between;
-  gap:1rem; padding-top:1.1rem; padding-bottom:1.1rem; flex-wrap:wrap}
+/* header: a floating pill that stays put while the page scrolls under it. The header is a
+   see-through strip of fixed height (--bar); the .wrap inside is the pill, and the phone
+   menu grows out of it over the page instead of pushing the page down. */
+.site-head{position:sticky; top:0; z-index:20; height:var(--bar); padding:.75rem 1rem 0; pointer-events:none}
+.site-head .wrap{display:flex; align-items:center; justify-content:space-between; gap:0 1rem;
+  min-height:3.75rem; max-width:61rem; padding:.4rem .7rem .4rem 1.5rem; pointer-events:auto;
+  background:var(--pill); border:1px solid var(--faint); border-radius:1.875rem;
+  box-shadow:0 14px 30px -14px var(--shadow)}
 .brand{display:flex; align-items:center; flex:none}
 .brand:hover{text-decoration:none}
-.brand .brand-logo{height:34px; width:auto; display:block; color:var(--ink)}
+.brand .brand-logo{height:28px; width:auto; display:block; color:var(--ink)}
 /* Headline serif. A geometric sans in every slot reads like a product; a warm serif on
    the headlines reads like a person wrote it, which is the whole positioning. */
 .hero h1,.page h1,.article-head h1,.body h2,.body h3,.post-card h2,.post-card h3,
 .tile h2,.tile h3,.topic h3,.post-cta h2,.contact-form h2{
   font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 8,"WONK" 1}
 .hero h1,.page h1,.article-head h1{font-weight:700}
-nav.main{display:flex; gap:1.3rem; font-size:.95rem; font-weight:600; flex-wrap:wrap}
-nav.main a{color:var(--muted)}
-nav.main a:hover,nav.main a[aria-current]{color:var(--ink); text-decoration:none}
-.menu-btn{display:none; background:none; border:1px solid var(--faint); border-radius:10px;
-  color:var(--ink); padding:.45rem .6rem; cursor:pointer; line-height:0}
-.menu-btn svg{width:22px; height:22px; display:block}
+nav.main{display:flex; gap:.1rem; font-size:.95rem; font-weight:600}
+nav.main a{color:var(--muted); padding:.4rem .75rem; border-radius:999px; white-space:nowrap}
+nav.main a:hover,nav.main a[aria-current]{color:var(--ink); background:var(--panel); text-decoration:none}
+.menu-btn{display:none; background:none; border:0; border-radius:999px;
+  color:var(--ink); padding:.7rem; cursor:pointer; line-height:0}
+.menu-btn svg{width:24px; height:24px; display:block}
 .menu-btn .x{display:none}
 .site-head.open .menu-btn .bars{display:none}
 .site-head.open .menu-btn .x{display:block}
-@media (max-width:720px){
-  .site-head .wrap{flex-wrap:nowrap}
+@media (max-width:920px){
   .menu-btn{display:block}
-  nav.main{display:none; flex-basis:100%; flex-direction:column; gap:0; padding:.4rem 0 .6rem}
-  nav.main a{padding:.7rem 0; border-top:1px solid var(--faint); font-size:1.05rem}
+  nav.main{display:none; flex-basis:100%; flex-direction:column; padding:.4rem 0 .5rem;
+    margin-left:-.8rem; max-height:calc(100vh - 6rem); overflow-y:auto}
+  nav.main a{padding:.55rem .8rem; font-size:1.05rem}
   .site-head.open .wrap{flex-wrap:wrap}
   .site-head.open nav.main{display:flex}
+  /* no JavaScript: the menu is always open, so it scrolls away with the page */
   .menu-btn[hidden]{display:none}
-  .menu-btn[hidden]~nav.main{display:flex}
+  .menu-btn[hidden]~nav.main{display:flex; max-height:none}
+  .site-head:has(.menu-btn[hidden]){position:static; height:auto}
+  .site-head:has(.menu-btn[hidden]) .wrap{flex-wrap:wrap}
 }
 
 /* hero */
@@ -960,15 +1070,17 @@ nav.main a:hover,nav.main a[aria-current]{color:var(--ink); text-decoration:none
 
 /* homepage: "kitchen table" layout. --hand is loaded on the homepage only (HOME_FONT). */
 .home{--hand:'Gochi Hand','Segoe Print','Bradley Hand',cursive}
-.home .site-head{border-bottom-color:transparent}
-.home main h2{font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 50,"WONK" 1;
+/* the home hero's green runs up behind the floating header */
+.home .site-head{margin-bottom:calc(-1 * var(--bar))}
+.home-hero{border-top:var(--bar) solid var(--band)}
+.home :is(.home-popular,.home-ask,.home-us,.home-latest,.home-letter) h2{font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 50,"WONK" 1;
   font-size:clamp(1.75rem,3.8vw,2.6rem); line-height:1.12; letter-spacing:-.02em; margin:0 0 .7rem; text-wrap:balance}
 .home-lede{font-size:1.12rem; line-height:1.6; color:var(--muted); margin:0 0 1.9rem; max-width:44ch}
 .btn-soft{display:inline-block; font-weight:700; color:var(--accent-ink); background:var(--aqua); border:1.5px solid var(--aqua);
   border-radius:999px; padding:.8rem 1.6rem; line-height:1.2}
 .btn-soft:hover{background:var(--ink); border-color:var(--ink); color:var(--accent-ink); text-decoration:none}
 
-.home-hero{padding:1.5rem 0 0; overflow:hidden}
+.home-hero{padding:2.5rem 0 0; overflow:hidden}
 .home-hero .wrap{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:3rem; align-items:end}
 .home-copy{padding-bottom:3.5rem}
 .home-hero .hello{font-family:var(--hand); font-size:2.4rem; line-height:1; color:var(--warm); margin:0 0 .8rem}
@@ -1147,6 +1259,66 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
     max-width:22rem}
 }
 
+/* the CrowdHealth offer card, its short repeat, and the homepage list */
+.offer{max-width:var(--measure); margin:2.4rem 0; padding:1.6rem 1.7rem 1.7rem; border-radius:18px;
+  background:var(--panel); border:2px solid var(--accent)}
+.offer-head{display:flex; align-items:center; gap:.9rem; margin:0 0 .8rem}
+.offer .avatar{width:48px; height:48px; border-radius:50%; border:2px solid var(--accent); flex:none}
+.offer .offer-head h2{font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 8,"WONK" 1;
+  font-size:1.4rem; line-height:1.2; letter-spacing:-.02em; margin:0}
+.offer p{margin:0 0 .9rem; font-size:1rem; line-height:1.6}
+.offer p.offer-deal{font-size:1.15rem; line-height:1.45}
+.offer ul{margin:0 0 1.1rem; padding-left:1.15rem; font-size:.97rem; line-height:1.55}
+.offer li{margin:.4rem 0}
+.offer p.offer-note,.offer-end p.offer-note{margin:0 0 .8rem; font-size:.85rem; line-height:1.45; color:var(--muted)}
+.offer p.offer-go,.offer-end p.offer-go{margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:.9rem 1.3rem}
+.offer .offer-go a.btn,.offer-end .offer-go a.btn{display:inline-block; font-weight:800; font-size:1.05rem;
+  color:var(--accent-ink); background:var(--accent); border:1px solid var(--accent); border-radius:999px;
+  padding:.9rem 1.7rem; text-decoration:none; line-height:1.2; text-align:center}
+.offer .offer-go a.btn:hover,.offer-end .offer-go a.btn:hover{background:var(--accent-hover); border-color:var(--accent-hover)}
+.offer .offer-go a.quiet{font-size:.95rem; font-weight:600; text-decoration:underline; text-underline-offset:.2em}
+.offer-end{max-width:var(--measure); margin:2.2rem 0; padding:1.3rem 1.5rem 1.4rem; border-radius:14px; background:var(--panel)}
+.offer-end p{margin:0 0 .6rem; font-size:1rem; line-height:1.55}
+.body .offer-line{margin:2rem 0 0; padding-top:1.2rem; border-top:1px solid var(--faint)}
+.calc{max-width:var(--measure); margin:2rem 0; padding:1.4rem 1.5rem 1.5rem; border-radius:18px; background:var(--panel)}
+.body .calc p{margin:0 0 .7rem}
+.body .calc .calc-title{font-family:var(--serif); font-weight:600; font-size:1.4rem; line-height:1.2}
+.calc-in{display:grid; grid-template-columns:1fr auto; gap:.8rem 1rem; align-items:center; margin:0 0 1rem}
+.calc label,.qfilter label{font-weight:600; font-size:1rem; line-height:1.4}
+.calc select,.calc input,.qfilter input{font:inherit; color:var(--ink); background:var(--canvas); border:1.5px solid var(--muted);
+  border-radius:10px; padding:.55rem .7rem; min-height:44px}
+.calc select{min-width:5rem}
+.calc-money{display:flex; align-items:center; gap:.3rem}
+.calc-money input{width:6rem}
+.calc-out{padding:1rem 1.1rem .4rem; border-radius:12px; background:var(--canvas); margin:0 0 1rem}
+.body .calc-out p{display:flex; flex-wrap:wrap; justify-content:space-between; gap:.1rem 1rem}
+.calc-out strong{font-size:1.2rem; color:var(--accent)}
+.body .calc .calc-small,.body .calc .calc-note{font-size:.9rem; line-height:1.5; color:var(--muted)}
+.body .calc .calc-save{font-weight:700}
+.body .calc .calc-go{margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:.7rem 1.2rem}
+.calc-go span{font-size:.85rem; color:var(--muted); line-height:1.4}
+.body .calc-go a.btn{display:inline-block; font-weight:800; font-size:1.05rem; color:var(--accent-ink); background:var(--accent);
+  border-radius:999px; padding:.9rem 1.7rem; text-decoration:none; line-height:1.2; text-align:center}
+.body .calc-go a.btn:hover{background:var(--accent-hover)}
+.body .calc-go a.btn span{color:inherit}
+.qfilter{margin:1.5rem 0; display:grid; gap:.5rem; max-width:var(--measure)}
+.qfilter input{width:100%; font-size:1.1rem}
+.body .qf-count{margin:0; font-size:.95rem; color:var(--muted)}
+.body [hidden]{display:none}
+.home-popular{padding:3rem 0 1rem}
+.home-popular ul{list-style:none; margin:0; padding:0; max-width:46rem}
+.home-popular li{padding:.95rem 0; border-top:1px solid var(--faint)}
+.home-popular li:last-child{border-bottom:1px solid var(--faint)}
+.home-popular li a{font-family:var(--serif); font-weight:600; font-size:1.25rem; line-height:1.3; color:var(--ink)}
+.home-popular li a:hover{color:var(--accent)}
+.home-popular li span{display:block; margin-top:.2rem; color:var(--muted); font-size:.98rem; line-height:1.5}
+.home-offer{padding:1rem 0 0}
+.home-offer .offer{max-width:46rem; margin:1.4rem 0}
+@media (max-width:560px){
+  .offer{padding:1.3rem 1.2rem 1.4rem}
+  .offer .offer-go a.btn,.offer-end .offer-go a.btn{display:block; width:100%}
+}
+
 /* table of contents (FAQ page) */
 .toc{max-width:var(--measure); margin:0 0 2rem; padding:1rem 1.3rem; border:1px solid var(--faint); border-radius:14px;
   background:var(--panel); font-size:.95rem}
@@ -1224,7 +1396,7 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 .about-photo figcaption{margin:1.2rem 0 0; color:var(--muted); font-family:var(--serif);
   font-style:italic; font-size:1rem; line-height:1.5; text-align:center}
 /* page art (Start Here, CrowdHealth, Resources, FAQ, Contact) uses the same frame */
-.page-art{position:sticky; top:1.5rem}
+.page-art{position:sticky; top:calc(var(--bar) + 1.5rem)}
 .page-art figcaption .partner-mark{margin:.55rem auto 0}
 
 @media (max-width:820px){
@@ -1245,17 +1417,18 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 @media (max-width:640px){
   body{font-size:17px}
   .hero{padding:3rem 0 1.6rem}
-  nav.main{gap:.9rem; font-size:.9rem}
-  .brand .brand-logo{height:28px}
+  .brand .brand-logo{height:26px}
   .author-box{flex-direction:column}
 }
+@media (max-width:360px){.brand .brand-logo{height:22px}}
 """
 
 MENU_SCRIPT = """<script>
 (function(){var h=document.querySelector('.site-head'),b=h.querySelector('.menu-btn');if(!b)return;b.hidden=false;
 function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');}
 b.addEventListener('click',function(){set(!h.classList.contains('open'));});
-h.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});})();
+h.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);b.focus();}});
+document.addEventListener('click',function(e){if(!e.target.closest('.site-head .wrap'))set(false);});})();
 </script>"""
 
 CSS_VERSION = hashlib.md5(CSS.encode("utf-8")).hexdigest()[:8]
@@ -1366,16 +1539,16 @@ def ga_tag():
 def click_tag():
     """Referral-click tracking. Every click on a CrowdHealth or River link records the
     partner, the spot on the page (in_text = before the --- rule, end_cta / disclaimer = after it,
-    short_answer, sources,
+    offer = the full offer card, calculator = the price calculator, offer_end = its short repeat, short_answer, sources,
     hub_link, author, site) and the page path, two ways:
       1. a GA4 event `referral_click` (when the GA tag is on), and
-      2. a GET of /c.gif?p=<partner>&pos=<spot>&from=<path>, a 1x1 image. The file does
-         nothing; the request itself shows up in Cloudflare's request analytics, so clicks
-         can be counted without a Google login (monitor/clicks.md explains the query).
+      2. a GET of /c/<partner>/<spot>/<page path>.gif. _redirects serves the 1x1 /c.gif for
+         all of them. The request itself shows up in Cloudflare's request analytics, so clicks
+         can be counted by partner, spot and page (the plan hides query strings, not paths) without a Google login (monitor/clicks.md explains the query).
     Skips local previews and devices that opened /not-me/, like the GA tag."""
     return ("<script>(function(){var off=false;try{off=localStorage.getItem('nt_notrack')==='1';}catch(e){}"
             "if(off||/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname))return;"
-            "var spots=[['.short-answer','short_answer'],['.post-cta','end_cta'],['.sources','sources'],"
+            "var spots=[['.offer','offer'],['.offer-end','offer_end'],['.calc','calculator'],['.short-answer','short_answer'],['.post-cta','end_cta'],['.sources','sources'],"
             "['.disclaimer','disclaimer'],['.hub-link','hub_link'],['.author-box','author'],"
             "['.body','in_text'],['.site-head','site'],['.site-foot','site']];"
             "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;"
@@ -1385,7 +1558,7 @@ def click_tag():
             "if(hr&&(hr.compareDocumentPosition(a)&4))pos=a.closest('em')?'disclaimer':'end_cta';}"
             "var from=location.pathname;"
             "try{if(window.gtag)gtag('event','referral_click',{partner:p,link_position:pos,link_url:a.href,page_path:from});}catch(x){}"
-            "try{fetch('/c.gif?p='+p+'&pos='+pos+'&from='+encodeURIComponent(from),{keepalive:true,cache:'no-store'});}catch(x){}"
+            "try{fetch('/c/'+p+'/'+pos+(from.replace(/\\/+$/,'')||'/home')+'.gif',{keepalive:true,cache:'no-store'});}catch(x){}"
             "},true);})();</script>\n")
 
 
@@ -1409,6 +1582,8 @@ def layout(title, description, body, canonical, og_image=None, og_type="article"
         nav_items.append(f'    <a href="{href}"{cur}>{label}</a>')
     nav = "\n".join(nav_items)
     graph = {"@context": "https://schema.org", "@graph": schema} if schema else None
+    # The browser's own bar takes the colour at the top of the page: green on the home hero, canvas elsewhere.
+    bar_light, bar_dark = ("#0E6F63", "#0B4A44") if "home" in body_class.split() else ("#F4FAFA", "#0A1C20")
     BODY_CLASS = f' class="{html.escape(body_class, quote=True)}"' if body_class else ""
     return f"""<!doctype html>
 <html lang="en">
@@ -1419,8 +1594,8 @@ def layout(title, description, body, canonical, og_image=None, og_type="article"
 {ga}<title>{html.escape(page_title)}</title>
 <meta name="description" content="{desc}">
 <meta name="author" content="{AUTHOR}">
-<meta name="theme-color" content="#0E6F63" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B4A44" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="{bar_light}" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="{bar_dark}" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="{canonical}">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:locale" content="en_US">
@@ -1474,6 +1649,165 @@ POST_CTA = """<div class="post-cta">
 </div>"""
 
 
+# ----------------------------------------------------------------------------
+# The CrowdHealth offer card. Added when a page is rendered, never written into article.md.
+#   CrowdHealth posts: full card after the main answer, and a short repeat at the end
+#   other Health posts, the homepage, the /crowdhealth/ guide: full card once
+#   Money posts: one line pointing at the guide.  Bitcoin posts: nothing (they end with River)
+# Prices live here and only here; check them whenever CrowdHealth changes its pricing page.
+# ----------------------------------------------------------------------------
+OFFER_URL = "https://www.joincrowdhealth.com/?referral_code=NORMAL"
+OFFER_BUTTON = "Get 3 months at $99"
+OFFER_NOTE = ("**Paid link.** I earn $250 for each person who joins and stays 3 months. "
+              "It costs you nothing extra.")
+OFFER_POINTS = [
+    "**After that,** the most a month can cost is $205 a person under 55, $345 from 55 to 64, or $680 for "
+    "a family of four under 55 (2027 prices, before a small transaction fee).",
+    "**When you need care,** you pay the first $500 of each health event. Having a baby is $3,000.",
+    "**The catch:** it's not insurance, and nobody is legally required to pay your bill. Most "
+    "conditions from the five years before you join get no funding for two years.",
+]
+OFFER_DEFAULT = ("Thinking about leaving health insurance?",
+                 "My family of four has used CrowdHealth since 2022. It's a membership where people chip in "
+                 "to pay each other's medical bills.")
+# Opening lines by CH_HUB_GROUPS heading, then by post. (heading, line)
+OFFER_BY_GROUP = {
+    "What it costs": ("Do the numbers work for you?",
+                      "My family of four has used CrowdHealth since 2022, and the price is a big part of why."),
+    "Pre-existing conditions and what's eligible": (
+        "Read the rules and still think it fits?",
+        "My family of four has used CrowdHealth since 2022. Knowing the limits before we joined is why we're still here."),
+    "Real member stories": ("Wondering if it would work for your family?",
+                            "Mine has used CrowdHealth since 2022. One member's story isn't a promise, so read the catch below too."),
+    "Bills, negotiation, and collections": (
+        "Want some help with the next big bill?",
+        "My family of four has used CrowdHealth since 2022. Members get a Care Advocate to guide them and a team that negotiates the bigger bills."),
+    "Is it legit, and is it right for you?": (
+        "Want to take a closer look?",
+        "My family of four has used CrowdHealth since 2022. I like it, and I still think some people should skip it."),
+}
+_JOIN_BEFORE_BABY = ("Planning a baby, not expecting one yet?",
+                     "Timing decides this one. Your due date has to be at least 300 days after you join, "
+                     "and a pregnancy that has already started isn't eligible.")
+OFFER_BY_SLUG = {
+    "crowdhealth-promo-code": ("Ready to use the code?",
+                               "My family of four has used CrowdHealth since 2022. The button opens CrowdHealth's "
+                               "site with code NORMAL already in the link."),
+    "crowdhealth-pre-existing-conditions": (
+        "Nothing in your chart from the last five years?",
+        "Then CrowdHealth may fit, and my family of four has used it since 2022. If something is in there, "
+        "don't drop the insurance you have until you've read the rest of this page."),
+    "cancer-a-few-months-after-joining": (
+        "Healthy now, and weighing your options?",
+        "New illnesses are eligible from day one. But if you already have cancer, or symptoms of it, "
+        "this isn't the time to leave your insurance."),
+    "crowdhealth-2027-changes": ("Still worth it at the new price?",
+                                 "For my family of four, yes. We've used CrowdHealth since 2022."),
+    "crowdhealth-states": ("Found your state?",
+                           "If yours has a penalty for going without insurance, add that to your math first. "
+                           "My family of four has used CrowdHealth since 2022."),
+    "crowdhealth-black-swan": ("Is $15,000 more than you'd want to pay?",
+                               "The Original membership asks you for the first $500 instead. It's the one this "
+                               "offer and these prices are for."),
+    "what-the-critics-say-about-crowdhealth": (
+        "Heard the critics and still interested?",
+        "My family of four has used CrowdHealth since 2022, and I agree with some of what they say."),
+    "having-a-baby-on-crowdhealth": _JOIN_BEFORE_BABY,
+}
+# Posts for readers who are leaving, can't join, or shouldn't. No card on these.
+OFFER_SKIP = {"who-health-sharing-is-wrong-for", "how-to-cancel-crowdhealth",
+              "crowdhealth-at-65-medicare", "crowdhealth-diabetes"}
+# How many <h2> sections to show before the card, where the usual rule picks a bad spot.
+# Mostly numbered or list-style posts, where the card should follow the list, not split it.
+OFFER_AFTER = {
+    "cancer-a-few-months-after-joining": 4, "crowdhealth-pre-existing-conditions": 5,
+    "having-a-baby-on-crowdhealth": 3, "crowdhealth-review": 4, "crowdhealth-states": 2,
+    "crowdhealth-promo-code": 1,
+    "crowdhealth-serious-diagnosis": 6, "what-the-critics-say-about-crowdhealth": 3,
+    "crowdhealth-alternatives": 8, "health-insurance-alternatives": 6, "crowdhealth-year-end-checklist": 7,
+    "crowdhealth-member-tools": 8, "sick-season-on-crowdhealth": 6, "health-sharing-myths-vs-facts": 6,
+    "why-bitcoiners-like-crowdhealth": 5, "switching-to-health-sharing-first-90-days": 5, "crowdhealth-app": 6,
+    "how-a-big-hospital-bill-gets-paid-without-insurance": 5, "nobody-gets-paid-to-make-you-well": 7,
+    "should-you-switch-a-5-question-guide": 6, "what-to-ask-before-you-switch": 5,
+    "the-diy-healthcare-safety-net": 3, "what-is-an-hsa": 4, "how-to-negotiate-a-hospital-bill-yourself": 5,
+    "why-you-got-a-big-bill-with-insurance": 6, "letting-go-of-the-what-if": 4,
+}
+
+
+def offer_button():
+    return (f'<a class="btn" href="{html.escape(OFFER_URL, quote=True)}" target="_blank" '
+            f'rel="noopener nofollow sponsored">{html.escape(OFFER_BUTTON)}{NEW_TAB}</a>')
+
+
+def offer_card(heading, line):
+    """The full card. The paid-link note sits above the button so it is read before the click."""
+    face = ""
+    if HOME_HEADSHOT_XS.exists():
+        face = (f'<img class="avatar" src="/about/david-dewese-round-96.png{photo_v("home-headshot-96.png")}" '
+                f'alt="" width="48" height="48" loading="lazy">')
+    points = "".join(f"<li>{_inline(x)}</li>" for x in OFFER_POINTS)
+    return f"""<aside class="offer" aria-labelledby="offer-title">
+        <div class="offer-head">{face}<h2 id="offer-title">{html.escape(heading, quote=False)}</h2></div>
+        <p>{_inline(line)}</p>
+        <p class="offer-deal">With code NORMAL, your first 3 months are <strong>$99 a month per member</strong>.</p>
+        <ul>{points}</ul>
+        <p class="offer-note">{_inline(OFFER_NOTE)}</p>
+        <p class="offer-go">{offer_button()} <a class="quiet" href="/p/who-health-sharing-is-wrong-for/">Not sure? See who it&rsquo;s wrong for</a></p>
+      </aside>"""
+
+
+def offer_repeat():
+    return f"""<aside class="offer-end" aria-label="CrowdHealth offer">
+        <p><strong>If it fits your family:</strong> code NORMAL makes your first 3 months of CrowdHealth $99 a month per member. It&rsquo;s not insurance.</p>
+        <p class="offer-note">{_inline(OFFER_NOTE)}</p>
+        <p class="offer-go">{offer_button()}</p>
+      </aside>"""
+
+
+def insert_after_sections(body_html, n, block):
+    """Put `block` after the first n <h2> sections, but always ahead of the reader questions.
+    If the paragraph right before it is the old one-line version of the same offer, the card
+    takes that paragraph's place."""
+    parts = re.split(r'(?=<h2)', body_html)
+    faq = next((i for i, x in enumerate(parts) if x.startswith("<h2") and "Questions I get" in x), len(parts))
+    at = min(n + 1, faq)
+    before, after = "".join(parts[:at]).rstrip(), "".join(parts[at:])
+    start = before.rfind("<p>")
+    last = before[start:] if start >= 0 else ""
+    if last.endswith("</p>") and last.count("</p>") == 1 and "joincrowdhealth.com" in last and "$99" in last:
+        before = before[:start]
+    return f"{before}\n{block}\n{after}"
+
+
+def add_offer(p):
+    """Return the post's body with the right CrowdHealth offer for its topic."""
+    body, slug = p["body_html"], p["slug"]
+    if slug in OFFER_SKIP or p["category"] == "bitcoin":
+        return body
+    if not p["is_ch"]:
+        if p["category"] == "health":
+            return insert_after_sections(body, OFFER_AFTER.get(slug, 2), offer_card(*OFFER_DEFAULT))
+        if RIVER_URL in p["body_md"]:
+            return body
+        return body + ('\n<p class="offer-line">Is health insurance one of your biggest bills? Here&rsquo;s '
+                       '<a href="/crowdhealth/">what my family of four does instead, and who shouldn&rsquo;t</a>.</p>')
+    group = next((h for h, slugs in CH_HUB_GROUPS if slug in slugs), None)
+    words = OFFER_BY_SLUG.get(slug) or OFFER_BY_GROUP.get(group) or OFFER_DEFAULT
+    # A section called "the honest part" holds the limits, so the card waits for it in
+    # member stories, and anywhere it comes early enough.
+    heads = re.findall(r'<h2[^>]*>(.*?)</h2>', body)
+    honest = next((i for i, h in enumerate(heads, 1) if "honest" in h.lower()), 0)
+    n = OFFER_AFTER.get(slug) or (max(2, honest) if group == "Real member stories" or honest <= 4 else 2)
+    body = insert_after_sections(body, n, offer_card(*words))
+    # the short repeat goes above the closing sign-off and disclaimer
+    cut = body.rfind('<hr class="rule"')
+    if cut < 0:
+        cut = body.rfind("<p><em>")
+        if cut < 0 or "joincrowdhealth.com" not in body[cut:]:
+            cut = len(body)
+    return f"{body[:cut]}{offer_repeat()}\n{body[cut:]}"
+
+
 def post_card(p, heading="h2"):
     cat = CATEGORIES[p["category"]]
     return f"""<a class="post-card" href="/p/{p['slug']}/">
@@ -1492,8 +1826,8 @@ START_HERE_SLUGS = ["nobody-gets-paid-to-make-you-well", "why-you-feel-broke-on-
 
 
 # The homepage's topic cards: something a reader would say, per category.
-HOME_ASKS = {"money": "I make decent money. Where does it go?",
-             "health": "How is this bill real?",
+HOME_ASKS = {"health": "How is this bill real?",
+             "money": "I make decent money. Where does it go?",
              "bitcoin": "Okay, what\u2019s the deal with bitcoin?"}
 
 HOME_FONT = ('<link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap" '
@@ -1527,6 +1861,26 @@ def home_prints():
     return prints
 
 
+# The homepage's short list: the questions that bring the most readers in from search,
+# each with a one-line answer. (slug, question, answer). Review it when the search data changes.
+HOME_POPULAR = [
+    ("crowdhealth-pre-existing-conditions", "Does CrowdHealth take pre-existing conditions?",
+     "You can join, but there's no funding for them in the first two years. High blood pressure and high cholesterol are exempt."),
+    ("cancer-a-few-months-after-joining", "What if you get cancer?",
+     "A new cancer can be funded after your first $500. One you already have is different, and some drugs aren't eligible."),
+    ("crowdhealth-review", "Is CrowdHealth any good?",
+     "My review after joining in 2022: what works, what members complain about, and who should skip it."),
+    ("having-a-baby-on-crowdhealth", "What does having a baby cost?",
+     "The first $3,000, if your due date is at least 300 days after you join."),
+    ("crowdhealth-2027-changes", "What changed for 2027?",
+     "The monthly fee went from $60 to $65, and some of the rules got tighter."),
+    ("crowdhealth-states", "Can I join in my state?",
+     "The guide doesn't list a state where you can't, but a few charge a penalty for going without insurance. See yours."),
+    ("what-the-critics-say-about-crowdhealth", "What do the critics say?",
+     "Payment isn't guaranteed, and no regulator can step in. I agree with several of their points."),
+]
+
+
 def render_home(posts):
     lookup = by_slug(posts)
     face = f"/assets/{HOME_FACE.name}{photo_v(HOME_FACE.name)}"
@@ -1539,6 +1893,12 @@ def render_home(posts):
       </div>
       <div class="home-face"><img src="{face}" alt="David Dewese, smiling, in a t-shirt" width="595" height="773" fetchpriority="high"></div>
     </div></section>"""
+    popular = "".join(
+        f'<li><a href="/p/{slug}/">{html.escape(q, quote=False)}</a><span>{html.escape(a, quote=False)}</span></li>'
+        for slug, q, a in HOME_POPULAR if slug in lookup)
+    popular = ('<section class="home-popular"><div class="wrap"><h2 class="topics-title">What most people come here to find out</h2>'
+               f'<ul>{popular}</ul><p class="home-more"><a href="/crowdhealth/questions/">See every CrowdHealth question I&rsquo;ve answered</a></p><p class="home-more"><a href="/crowdhealth/">Read my whole CrowdHealth guide</a></p></div></section>')
+    offer = f'<section class="home-offer"><div class="wrap">{offer_card(*OFFER_DEFAULT)}</div></section>'
     # One card per category, linking to that topic's cornerstone post (START_HERE_SLUGS).
     # The hub links (keyword anchor text) sit in the line below the cards.
     start_with = {lookup[s]["category"]: lookup[s] for s in START_HERE_SLUGS if s in lookup}
@@ -1563,7 +1923,7 @@ def render_home(posts):
     rows = "".join(
         f'<li><a href="/p/{p["slug"]}/"><span class="t">{html.escape(p["title"])}</span> '
         f'<span class="when">{CATEGORIES[p["category"]]["name"]} &middot; {fmt_date(p["date"])}</span></a></li>'
-        for p in posts[:5])
+        for p in posts[:3])
     latest = f"""<section class="home-latest"><div class="wrap">
       <h2>Fresh off the kitchen table</h2>
       <ul>{rows}</ul>
@@ -1576,7 +1936,7 @@ def render_home(posts):
       <a class="btn-soft" href="/contact/">Write to David</a>
       <p class="bye">Talk soon, David</p></div>
     </div></section>"""
-    body = hero + ask + us + latest + letter
+    body = hero + popular + offer + ask + us + latest + letter
     schema = [website_schema(), org_schema(), person_schema(),
               {"@type": "CollectionPage", "@id": f"{SITE_URL}/#home", "url": SITE_URL + "/",
                "name": HOME_TITLE, "description": HOME_DESC,
@@ -1721,7 +2081,7 @@ def render_post(p, posts):
       {hub_link}
       {short}
       {hero_img}
-      <div class="body">{p['body_html']}</div>
+      <div class="body">{add_offer(p)}</div>
       {sources_html}
       {author_box}
       {related}
@@ -1835,6 +2195,8 @@ def toc_html(md):
 def render_page(title, md_body, slug, description, figure="", page_class="", og_image=None,
                 schema=None, toc=False, page_title=None, lede=None, after="", extra_head=""):
     body_html = md_to_html(md_body, drop_email_cta=False)
+    if slug == "crowdhealth":
+        body_html = insert_after_sections(body_html, 1, offer_card(*OFFER_DEFAULT))
     cls = f"page {page_class}".strip()
     lede_html = f'<p class="lede">{_inline(lede)}</p>' if lede else ""
     body = f"""<section class="{cls}"><div class="wrap">
@@ -1941,7 +2303,7 @@ def load_page_md(filename):
     path = SITE_DIR / filename
     if not path.exists():
         return None, None
-    raw = path.read_text(encoding="utf-8")
+    raw = read_md(path)
     title = filename.replace(".md", "").replace("-", " ").title()
     body = raw
     for idx, line in enumerate(raw.split("\n")):
@@ -1960,7 +2322,7 @@ def render_rss(posts):
     items = []
     for p in posts[:30]:
         pub = p["date"].strftime("%a, %d %b %Y 09:00:00 -0400")
-        content = p["body_html"]
+        content = re.sub(r'<div class="calc".*?</script>', "", p["body_html"], flags=re.S)  # needs the site's own JS
         if p["short"]:
             content = f"<p><strong>In short:</strong> {_inline(p['short'])}</p>" + content
         for name in (p["svg_name"], p["png_name"]):
@@ -2019,6 +2381,7 @@ def render_llms(posts):
            f"- [What I Earn]({SITE_URL}/what-i-earn/): every referral on the site in dollars, what gets turned down, and the conflict of interest stated plainly.",
            f"- [How I Keep This Accurate]({SITE_URL}/how-i-keep-this-accurate/): the sourcing standard, the monthly CrowdHealth fact re-check, and the corrections policy.",
            f"- [Blog]({SITE_URL}/blog/): every post, newest first, grouped by topic.",
+           f"- [CrowdHealth questions]({SITE_URL}/crowdhealth/questions/): every CrowdHealth question answered on the site, linked to its answer.",
            f"- [Contact]({SITE_URL}/contact/): send a question or ask about one-on-one help.", ""]
     for s in START_HERE_SLUGS:
         if s in lookup:
@@ -2052,7 +2415,7 @@ def render_llms_full(posts):
             out += [f"**In short:** {p['short']}", ""]
         body = re.sub(r'\]\((/p/[^)]+)\)', lambda m: f"]({SITE_URL}{m.group(1)})",
                       re.sub(r'\]\(https?://(?:www\.)?normaltownusa\.com(/p/[^)]+?)/?\)',
-                             lambda m: f"]({SITE_URL}{m.group(1)}/)", p["body_md"]))
+                             lambda m: f"]({SITE_URL}{m.group(1)}/)", re.sub(r"(?m)^:::calculator.*\n+", "", p["body_md"])))
         out += [body.strip(), ""]
         if p["sources"]:
             out += ["Sources:"] + [f"- {l}: {u}" for l, u, _ in p["sources"]] + [""]
@@ -2061,6 +2424,7 @@ def render_llms_full(posts):
 
 # Old beehiiv URLs that Search Console still crawls and reports as 404. Cloudflare's
 # static assets read _redirects; the query string (?page=2 etc.) is carried over.
+# The last line serves the click beacon for every /c/<partner>/<spot>/<page>.gif (see click_tag).
 REDIRECTS = """/subscribe / 301
 /subscribed / 301
 /subscribed/ / 301
@@ -2069,6 +2433,11 @@ REDIRECTS = """/subscribe / 301
 /forms / 301
 /forms/* / 301
 /archive /blog/ 301
+/p/maternity-on-health-sharing /p/having-a-baby-on-crowdhealth/ 301
+/p/maternity-on-health-sharing/ /p/having-a-baby-on-crowdhealth/ 301
+/p/why-im-a-crowdhealth-fanboy /p/crowdhealth-review/ 301
+/p/why-im-a-crowdhealth-fanboy/ /p/crowdhealth-review/ 301
+/c/* /c.gif 200
 """
 
 
@@ -2240,14 +2609,20 @@ def main(preview=False):
         },
         "crowdhealth.md": {
             "slug": "crowdhealth",
-            "desc": ("An independent CrowdHealth guide from a family of four, members since 2022: real monthly costs, how bills get paid, pre-existing rules, and who shouldn't join."),
-            "page_title": "CrowdHealth Review: Costs, Caps, and the Honest Limits, From a Member",
+            "desc": ("How CrowdHealth works, from a family of four, members since 2022: what it costs, how bills get paid, what isn't eligible, and who shouldn't join."),
+            "page_title": "CrowdHealth Guide 2027: Cost, How It Works, and Honest Limits",
             "toc": True,
         },
         "resources.md": {
             "slug": "resources",
             "desc": ("The tools my family actually uses (CrowdHealth for medical bills, River for bitcoin), the free guides on this site, and every referral link disclosed."),
             "page_title": "Resources: The Money and Health Tools My Family Actually Uses",
+        },
+        "crowdhealth-questions.md": {
+            "slug": "crowdhealth/questions",
+            "desc": ("Every CrowdHealth question answered by a member since 2022: cost, pre-existing conditions, "
+                     "pregnancy, cancer, bills, canceling, and more. Search the list."),
+            "page_title": "CrowdHealth Questions Answered by a Real Member",
         },
         "faqs.md": {
             "slug": "faq",
@@ -2297,6 +2672,7 @@ def main(preview=False):
             continue
         if slug == "crowdhealth":
             body = body.replace(CH_HUB_MARKER, crowdhealth_index_md(posts))
+        body = body.replace(CH_QUESTIONS_MARKER, crowdhealth_questions_md(posts)) if CH_QUESTIONS_MARKER in body else body
         figure, og_image = "", None
         page_class = f"page-{slug}" if slug == "resources" else ""
         if slug in PAGE_ART:

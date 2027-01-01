@@ -6,3 +6,8 @@
 /forms / 301
 /forms/* / 301
 /archive /blog/ 301
+/p/maternity-on-health-sharing /p/having-a-baby-on-crowdhealth/ 301
+/p/maternity-on-health-sharing/ /p/having-a-baby-on-crowdhealth/ 301
+/p/why-im-a-crowdhealth-fanboy /p/crowdhealth-review/ 301
+/p/why-im-a-crowdhealth-fanboy/ /p/crowdhealth-review/ 301
+/c/* /c.gif 200

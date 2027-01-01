@@ -4,10 +4,11 @@
 |---|---|
 | **URL slug** | `is-crowdhealth-legit` |
 | **Title tag** | `Is CrowdHealth Legit? A Member Checks the Record (2026)` |
-| **Meta description** | `CrowdHealth says it has funded 99.9% of eligible bills, 53,877 in all, with 4.9 stars on Trustpilot. It's real, but it isn't insurance. The honest check.` |
+| **Meta description** | `CrowdHealth says it has funded {{funded_rate}} of eligible bills, {{bills_funded}} in all, with {{trustpilot_rating}} stars on Trustpilot. It's real, but it isn't insurance. The honest check.` |
 | **Subtitle** | `Real company, real record, and the protection it does not come with.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
-- **Image:** `the-funding-record.png` — Alt text: `A ring almost entirely filled, labeled 99.9 percent of eligible bills funded, above the figure 53,877 bills funded so far.`
+- **Image:** `the-funding-record.png` — Alt text: `A ring almost entirely filled, labeled {{funded_rate}} of eligible bills funded, above the figure {{bills_funded}} bills funded so far.`
 - **Internal links:** /crowdhealth/, /p/crowdhealth-pre-existing-conditions/, /p/what-if-the-crowd-doesnt-fund-your-bill/, /p/who-health-sharing-is-wrong-for/
 - **Affiliate:** yes — CrowdHealth referral (code NORMAL), disclosure + limits in body.

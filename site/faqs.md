@@ -18,7 +18,7 @@ No. I'm not a financial advisor, a doctor, a tax pro, or a lawyer. I'm a guy who
 
 ### How does Normaltown USA make money?
 
-Honestly, not much yet, and the site costs almost nothing to run. The one way it earns: my family uses a health sharing service called CrowdHealth, and if you join through my link with code **NORMAL**, you get your first 3 months at $99 a month per member and I earn a referral bonus if you stick around. It costs you nothing extra. I only point you to things I'd tell a friend about, and I always say when a link pays me.
+Honestly, not much yet, and the site costs almost nothing to run. The main way it earns: my family uses a health sharing service called CrowdHealth, and if you join through my link with code **NORMAL**, you get your first 3 months at $99 a month per member and I earn a referral bonus if you stick around. River, where I buy bitcoin, can also pay me a bonus when somebody signs up through my link. It costs you nothing extra. I only point you to things I'd tell a friend about, and I always say when a link pays me.
 
 ### How often do you post?
 
@@ -114,7 +114,7 @@ Yes. My wife, our two girls, and I have been on CrowdHealth, and I write about w
 
 ### What does health sharing cost per month?
 
-With CrowdHealth there are three numbers. A flat $60 a month per person for the app, the bill negotiators, and a real human who helps you. (CrowdHealth has announced that goes to $65 on January 1, 2027.) A small monthly amount that goes to other members' bills, which moves up and down and is usually modest. And $500 out of your pocket when you have a health event. No deductible in the thousands waiting to bite you. Full post: [What Health Sharing Actually Costs Each Month](/p/the-real-monthly-cost-of-health-sharing/).
+With CrowdHealth there are three numbers. A flat $65 a month per person for the app, the bill negotiators, and a real human who helps you. (It was $60 in 2026.) A small monthly amount that goes to other members' bills, which moves up and down and is usually modest. And $500 out of your pocket when you have a health event. No deductible in the thousands waiting to bite you. Full post: [What Health Sharing Actually Costs Each Month](/p/the-real-monthly-cost-of-health-sharing/).
 
 ### What's a "health event" in health sharing?
 
@@ -150,7 +150,7 @@ A real person on your side when you have a health event. They help you find fair
 
 ### What about having a baby on health sharing?
 
-Maternity is its own event with a set commitment of about $3,000 for the whole pregnancy and delivery. The rule you can't skip: you have to join before you're pregnant. If you're already expecting when you sign up, that pregnancy counts as pre-existing and won't be shared. Plan ahead and it works well. Full post: [Maternity on Health Sharing](/p/maternity-on-health-sharing/).
+Maternity is its own event with a set commitment of about $3,000 for the whole pregnancy and delivery. The rule you can't skip: your due date has to be at least 300 days after you join. If you're already expecting when you sign up, that pregnancy won't be shared. Plan ahead and it works well. Full post: [CrowdHealth and Pregnancy](/p/having-a-baby-on-crowdhealth/).
 
 ### What do I do about the dentist and glasses?
 
@@ -166,7 +166,7 @@ Yes. Health sharing isn't tied to a job, so it works the same whether you have a
 
 ### How do I sign up, and what's the deal with your code?
 
-You can see what your own number would be at [CrowdHealth](https://www.joincrowdhealth.com/?referral_code=NORMAL) with code **NORMAL**. New members get their first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra. Read their guidelines first, and read my post on [who it's wrong for](/p/who-health-sharing-is-wrong-for/) before you switch. If you want the whole decision in one place, it's [Should You Switch? A 5-Question Guide](/p/should-you-switch-a-5-question-guide/).
+You can see what your own number would be at [CrowdHealth](https://www.joincrowdhealth.com/?referral_code=NORMAL) with code **NORMAL**. New members get their [first 3 months at $99 a month per member](/p/crowdhealth-promo-code/), and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra. Read their guidelines first, and read my post on [who it's wrong for](/p/who-health-sharing-is-wrong-for/) before you switch. If you want the whole decision in one place, it's [Should You Switch? A 5-Question Guide](/p/should-you-switch-a-5-question-guide/).
 
 ---
 

@@ -6,6 +6,7 @@
 | **Title tag** | `CrowdHealth Black Swan: The $15,000 Membership and Who It Fits` |
 | **Subtitle** | `A much lower monthly ceiling, in exchange for paying every ordinary bill yourself.` |
 | **Meta description** | `CrowdHealth Black Swan: you pay the first $15,000 per health event, the monthly ask drops to $25 under 55, and wellness, maternity and more are gone.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `two-commitments.png` — Alt text: `A small square labeled $500 for the Original membership beside a much larger square labeled $15,000 for Black Swan, showing what you pay per health event.`

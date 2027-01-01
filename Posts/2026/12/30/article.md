@@ -2,9 +2,9 @@
 
 > CrowdHealth has no open enrollment period. You can sign up any month of the year, and you can cancel any month too, with no contract. Your membership starts once your bank identity check clears and your first payment goes through. The catch: if you cancel, you have to wait 180 days before you can rejoin, and a few rules (pre-existing conditions, pregnancy) run on a clock that starts the day you join.
 
-This time of year, everybody is talking about open enrollment. The HealthCare.gov window closes January 15, and after that most people can't buy a marketplace plan until next November unless something big changes in their life.
+This time of year, everybody is talking about open enrollment. The HealthCare.gov window closes {{enrollment_deadline}}, and after that most people can't buy a marketplace plan until next November unless something big changes in their life.
 
-So a fair question I get: is there a CrowdHealth open enrollment too? Do I have to decide before January 15? No. Here's how joining actually works, and the few dates that do matter. My family of four has been on CrowdHealth since 2022.
+So a fair question I get: is there a CrowdHealth open enrollment too? Do I have to decide before {{enrollment_deadline}}? No. Here's how joining actually works, and the few dates that do matter. My family of four has been on CrowdHealth since 2022.
 
 ## Is there a CrowdHealth open enrollment period?
 
@@ -12,7 +12,7 @@ No. CrowdHealth says it plainly on its referral program page: it "does not have 
 
 That's the big difference from insurance. Insurance is like a gym that only lets you sign up in January. CrowdHealth is more like a gym that takes you any Tuesday you walk in. There's no window to miss.
 
-That also means there's no rush. If you're comparing it with an ACA quote, you can buy the ACA plan by January 15 and still look at CrowdHealth later. I lay out that math in [CrowdHealth vs Obamacare](/p/crowdhealth-vs-obamacare-aca-subsidy/).
+That also means there's no rush. If you're comparing it with an ACA quote, you can buy the ACA plan by {{enrollment_deadline}} and still look at CrowdHealth later. I lay out that math in [CrowdHealth vs Obamacare](/p/crowdhealth-vs-obamacare-aca-subsidy/).
 
 ## When does CrowdHealth membership start?
 

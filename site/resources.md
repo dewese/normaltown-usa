@@ -9,11 +9,13 @@ A flat monthly fee instead of an insurance bill. My family has used it since 202
 
 My family of four has been uninsured since 2022. That's right, we canceled our expensive health insurance plan and haven't regretted it. We use CrowdHealth instead. It's a flat monthly fee plus a share of other members' bills, and they make their money on that fee instead of on slow-walking your claim.
 
-Join through my link with code **NORMAL** and your first 3 months are $99 a month per member.
+Join through my link with code **NORMAL** and your first 3 months are $99 a month per member. Here's [how the CrowdHealth promo code works](/p/crowdhealth-promo-code/).
 
 ### The honest other half
 It matters more than the discount, so read it before you read anything else. CrowdHealth is not insurance. Nobody is legally on the hook to pay your bill. It has waiting periods, exclusions, and rules about conditions you already have. For some families it's the wrong answer, full stop. Start with [who health sharing is wrong for](/p/who-health-sharing-is-wrong-for/), and read [the plain-English guide](/p/what-is-health-sharing/) if the whole idea is new to you.
 :::
+
+:::calculator
 
 :::partner River | Buying bitcoin | river-wordmark.svg | https://river.com/signup?r=EYL3QNCO | Open a River account | Affiliate link. We each get the same bonus, up to $100 apiece. Not offered in every state.
 A bitcoin-only US company. I set up an automatic buy every week and leave it alone.

@@ -6,6 +6,7 @@
 | **Title tag** | `CrowdHealth Open Enrollment: Can You Join Any Time?` |
 | **Subtitle** | `No window, no contract. Just three clocks that start the day you join.` |
 | **Meta description** | `CrowdHealth has no open enrollment: join or cancel any month. When membership starts, the clocks that start on day one, and the 180-day rejoin wait.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `open-door.png` — Alt text: `A calendar grid of twelve empty month squares with one highlighted and checked, under the words no open enrollment and above the words join any month.`

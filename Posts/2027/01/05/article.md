@@ -12,7 +12,7 @@ That's exactly why this list has real cons on it. Here's the honest version of C
 - **No deductible to climb.** You pay the first $500 of each health event ($3,000 for a pregnancy), then eligible bills go to the crowd. There's no yearly reset and no dollar cap on eligible bills.
 - **No networks.** You can see any licensed doctor. As a self-pay patient, CrowdHealth's member guide says members often get 25% to 85% off billed charges.
 - **People who help.** Care Advocates help you find fair prices and negotiate big bills. They guide you, but they don't make the calls or payments for you.
-- **A strong track record.** CrowdHealth says it has funded 99.9% of eligible bills, and its homepage shows more than 70,000 bills funded as of December 2026.
+- **A strong track record.** CrowdHealth says it has funded {{funded_rate}} of eligible bills, and its homepage shows {{bills_funded}} bills funded as of {{facts_checked}}.
 - **No contract or enrollment window.** You can join or cancel any month. More in [can you join CrowdHealth any time?](/p/crowdhealth-open-enrollment/).
 - **Quick visits got easier in 2027.** Virtual visits from any licensed provider can be crowdfunded without the $500 first, up to $129 a visit.
 
@@ -71,7 +71,7 @@ Yes, but you'd pay for both, and CrowdHealth expects you to use the insurance fi
 - [CrowdHealth member guide](https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL): no funding guarantee, self-pay discounts of 25% to 85%, pre-existing condition limits, exclusions, mandate states, canceling and the 180-day wait.
 - [CrowdHealth FAQ](https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL): the $65 fee, crowdfunding maximums, member commitment, tobacco and weight rules, as of December 2026.
 - [CrowdHealth member guide updates for 2027](https://www.joincrowdhealth.com/member-guide-updates?referral_code=NORMAL): virtual care up to $129 per visit and the Type 2 diabetes change.
-- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): 70,000+ bills funded, as of December 2026.
+- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): {{bills_funded}} bills funded, as of {{facts_checked}}.
 - [CrowdHealth on Trustpilot](https://www.trustpilot.com/review/joincrowdhealth.com): 4.9 rating, 1,273 reviews, star breakdown, as of December 2026.
 
 ---
