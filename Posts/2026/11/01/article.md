@@ -37,7 +37,7 @@ I walk through the full math in [how much CrowdHealth costs](/p/crowdhealth-cost
 This is the honest part, and it matters more today than any other day of the year. Here's who I'd tell to stay put:
 
 - **Anyone with an ongoing condition that needs regular, costly care.** Conditions you had before joining generally aren't eligible for crowdfunding.
-- **Anyone who wants a legal guarantee.** CrowdHealth says it has funded 99% of eligible bills to date, but it can't promise to fund any one of them.
+- **Anyone who wants a legal guarantee.** CrowdHealth says it has funded {{funded_rate}} of eligible bills to date, but it can't promise to fund any one of them.
 - **Anyone already pregnant.** For maternity, the due date has to be at least 300 days after your membership starts.
 - **People in California, DC, Massachusetts, New Jersey, Rhode Island, or Vermont** who need to meet their state's health insurance requirement. CrowdHealth doesn't count as insurance under those rules, so you may owe a state penalty. Check your state's guidance or ask a tax adviser.
 - **People whose help on the exchange makes a plan very cheap.** If your monthly bill is close to zero, the math may simply favor insurance.
@@ -69,7 +69,7 @@ No. You can join any month. That's handy, but it doesn't change the insurance si
 
 - [HealthCare.gov: dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/): November 1 start, December 15 for January 1 coverage, January 15 end.
 - [CrowdHealth pricing calculator](https://www.joincrowdhealth.com/pricing?referral_code=NORMAL): the $65 fee and the monthly crowd cap for your household.
-- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): 99% of eligible bills funded to date, as of January 2027.
+- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): {{funded_rate}} of eligible bills funded to date, as of {{facts_checked}}.
 - [CrowdHealth monthly cost history](https://www.joincrowdhealth.com/monthly-cost-insights?referral_code=NORMAL): October 2026 average costs.
 - [CrowdHealth FAQ](https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL): state insurance requirements and what CrowdHealth is not.
 - [CrowdHealth 2027 member guide updates](https://www.joincrowdhealth.com/member-guide-updates?referral_code=NORMAL): the fee moving to $65 starting January 1, 2027.

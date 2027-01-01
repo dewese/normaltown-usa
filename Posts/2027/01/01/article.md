@@ -57,7 +57,7 @@ If quick, cheap doctor visits are a big part of your family's year, the virtual 
 - **The $129 cap is per visit.** A pricey telehealth service can leave you a gap.
 - **In-person urgent care still has the $500.** For a healthy family, that's most clinic visits paid out of pocket.
 - **Pre-existing conditions still apply.** A visit for a condition you had before joining isn't eligible in years one and two.
-- **Funding isn't guaranteed.** CrowdHealth isn't insurance. Members have funded 99% of eligible bills, which is a strong record, not a promise.
+- **Funding isn't guaranteed.** CrowdHealth isn't insurance. Members have funded {{funded_rate}} of eligible bills, which is a strong record, not a promise.
 
 ## Questions I get about this
 

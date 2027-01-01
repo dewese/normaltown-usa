@@ -36,7 +36,7 @@ A discount is nice. It's not magic. The code doesn't touch any of these:
 - **Your share of a health event.** You still pay the first $500 of each illness or injury ($3,000 for a pregnancy) before bills go to the crowd. That's explained in [the $500 you pay vs. the deductible you don't](/p/the-500-you-pay-vs-the-deductible-you-dont/).
 - **Pre-existing conditions.** Anything diagnosed, treated or showing symptoms in the 5 years before you join isn't eligible in years 1 and 2, then up to $25,000 a year after that. Read [CrowdHealth and pre-existing conditions](/p/crowdhealth-pre-existing-conditions/) before you sign up.
 - **Who can join.** No tobacco users (by CrowdHealth's definition), weight limits of 220 pounds for women and 260 for men, adults must be under 65.
-- **What it is.** CrowdHealth is healthcare crowdfunding, not insurance. CrowdHealth says 99% of eligible bills have been funded to date, which is a great record and still not a guarantee.
+- **What it is.** CrowdHealth is healthcare crowdfunding, not insurance. CrowdHealth says {{funded_rate}} of eligible bills have been funded to date, which is a great record and still not a guarantee.
 
 It's like a coupon for the first three boxes of a meal kit. Great deal, same food. Make sure you like the food.
 

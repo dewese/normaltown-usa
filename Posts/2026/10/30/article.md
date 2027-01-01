@@ -28,11 +28,11 @@ I pulled these from national magazines, a business magazine, a regional newspape
 
 **The long-term illness gap.** This is the one I take most seriously. A sudden event, even a huge one, is what the crowd handles well. A lifelong condition needing costly medicine every month is where it's thin. Read the member guide's section on prescriptions before you rely on it, and my post on [pre-existing conditions](/p/crowdhealth-pre-existing-conditions/).
 
-**The fuzzy statistic.** Fair. "99% of eligible bills" depends a lot on the word "eligible." That's why I've tried to give you the other numbers too: 3% to 5% of submitted bills ruled ineligible each month, and a small number of flagged requests left unfunded or partly funded. The full set is in [what the health sharing numbers actually say](/p/what-the-health-sharing-numbers-say/).
+**The fuzzy statistic.** Fair. "{{funded_rate}} of eligible bills" depends a lot on the word "eligible." That's why I've tried to give you the other numbers too: 3% to 5% of submitted bills ruled ineligible each month, and a small number of flagged requests left unfunded or partly funded. The full set is in [what the health sharing numbers actually say](/p/what-the-health-sharing-numbers-say/).
 
 ## Where do I push back?
 
-**The small crowd.** That warning is from early 2024. CrowdHealth has funded more than 70,000 bills since it started, so it's bigger than it was. It's still tiny next to an insurance company, and the worry isn't gone.
+**The small crowd.** That warning is from early 2024. CrowdHealth has funded {{bills_funded}} bills since it started, so it's bigger than it was. It's still tiny next to an insurance company, and the worry isn't gone.
 
 **The comparison.** Critics often compare CrowdHealth to good insurance. For a lot of normal families, that isn't the choice. The choice is between CrowdHealth and a plan with a huge monthly bill and a deductible so high they'd pay for nearly everything themselves anyway. One family in that newspaper story was looking at their monthly insurance bill going from $600 to $2,000.
 

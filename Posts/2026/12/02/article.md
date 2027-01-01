@@ -58,7 +58,7 @@ Most months the crowdfunding request comes in under the max. And there's no dedu
 | Satisfies state mandates (CA, DC, MA, NJ, RI, VT) | Yes | No |
 | Enrollment | Nov 1 – Jan 15, or a life event | Join or cancel any month |
 
-That fourth row is the one to sit with. Insurance is a contract. CrowdHealth is a community that has funded 99% of eligible bills, which is a great record and still not a promise.
+That fourth row is the one to sit with. Insurance is a contract. CrowdHealth is a community that has funded {{funded_rate}} of eligible bills, which is a great record and still not a promise.
 
 If your family is healthy and the ACA quote made you wince, the math above is why I made the switch. You can see the details with [my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL): your first 3 months are $99 a month per member.
 

@@ -12,7 +12,7 @@ I say this in every post that touches the money, and I mean it every time.
 
 ## So how often does the crowd actually come through?
 
-Here's the other half, and it matters just as much. The track record is strong and public. The CrowdHealth community, the service I use, has funded more than 70,000 bills, including a single $3 million NICU bill. Complete, eligible submissions get funded in about a week on average. So while there's no legal guarantee, there's a long, real history of the crowd showing up. I dug into [that trust question](https://www.normaltownusa.com/p/can-you-trust-health-sharing-with-a-big-bill).
+Here's the other half, and it matters just as much. The track record is strong and public. The CrowdHealth community, the service I use, has funded {{bills_funded}} bills, including a single $3 million NICU bill. Complete, eligible submissions get funded in about a week on average. So while there's no legal guarantee, there's a long, real history of the crowd showing up. I dug into [that trust question](https://www.normaltownusa.com/p/can-you-trust-health-sharing-with-a-big-bill).
 
 Strong history is not the same as an ironclad promise. Both things are true, and a smart person holds both.
 
@@ -45,7 +45,7 @@ Could the crowd not fund a bill? Yes, and I won't pretend otherwise. There's no 
 
 ### How often does CrowdHealth not fund a bill?
 
-The public track record is strong: more than 70,000 bills funded, and CrowdHealth says 99% of eligible bills have been funded to date, including a single $3 million NICU bill, with complete eligible submissions funded in about a week on average. Declines mostly come from clear guideline rules you can read up front, not from mystery.
+The public track record is strong: {{bills_funded}} bills funded, and CrowdHealth says {{funded_rate}} of eligible bills have been funded to date, including a single $3 million NICU bill, with complete eligible submissions funded in about a week on average. Declines mostly come from clear guideline rules you can read up front, not from mystery.
 
 ### Can I appeal if my bill is declined?
 

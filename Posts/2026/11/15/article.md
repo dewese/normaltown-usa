@@ -40,7 +40,7 @@ CrowdHealth's running total of money crowdfunded was $36,812,938 in the August r
 
 Members turned in 4,041 bills in September. CrowdHealth says 100% of eligible bills were funded. On average, it took 8.29 days from a complete bill to the money landing in the member's account. The median was 7 days.
 
-And a few bills are much bigger than the rest. CrowdHealth says the largest bill it has funded is a $3 million NICU bill for a member's baby. Another member's ongoing treatment for glioblastoma, a type of brain cancer, has been funded at $1.3 million. Across all months, CrowdHealth says 99% of eligible bills have been funded to date.
+And a few bills are much bigger than the rest. CrowdHealth says the largest bill it has funded is a $3 million NICU bill for a member's baby. Another member's ongoing treatment for glioblastoma, a type of brain cancer, has been funded at $1.3 million. Across all months, CrowdHealth says {{funded_rate}} of eligible bills have been funded to date.
 
 ## What the crowd didn't pay for
 
@@ -78,7 +78,7 @@ Having a baby costs a lot, even at cash prices. On CrowdHealth, a pregnancy has 
 
 ## Sources
 
-- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): 99% of eligible bills funded to date, as of January 2027.
+- [CrowdHealth homepage](https://www.joincrowdhealth.com/?referral_code=NORMAL): {{funded_rate}} of eligible bills funded to date, as of {{facts_checked}}.
 - [CrowdHealth crowdfunding results](https://www.joincrowdhealth.com/crowdfunding-results?referral_code=NORMAL): every funding request published.
 - [CrowdHealth Transparency Files, September 2026](https://www.joincrowdhealth.com/crowdfunding-results/september-2026?referral_code=NORMAL): bills submitted, event mix, average ask, ineligible bills and reasons, funding time, and the running total.
 - [CrowdHealth Transparency Files, August 2026](https://www.joincrowdhealth.com/crowdfunding-results/august-2026?referral_code=NORMAL): the August event mix and running total.

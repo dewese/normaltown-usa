@@ -4,7 +4,7 @@
 |---|---|
 | **URL slug** | `health-sharing-myths-vs-facts` |
 | **Subtitle** | `Sorting the fair worries from the leftover confusion, honestly, including the myth that's half true.` |
-| **Meta description** | `Health sharing myths vs. facts: it's not insurance, it has funded 70,000+ bills, its limits are stated not hidden, and it fits more people than you'd think.` |
+| **Meta description** | `Health sharing myths vs. facts: it's not insurance, it has funded {{bills_funded}} bills, its limits are stated not hidden, and it fits more people than you'd think.` |
 | **Category** | Health |
 | **Updated** | 2027-01-01 |
 

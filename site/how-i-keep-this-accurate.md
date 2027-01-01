@@ -32,6 +32,8 @@ I will get things wrong. Here's what I do about it:
 2. **Say what changed**, in the post, not quietly. If the old version could have led somebody to a bad decision, I say what the old version said.
 3. **No silent edits.** I don't go back and quietly change a number so it looks like I was right all along.
 
+**The latest site-wide change, January 1, 2027.** Posts used to say CrowdHealth had funded 53,877 bills and 99.9% of eligible ones. CrowdHealth's homepage now says 70,000+ and 99%, so every post does too. Numbers like these now live in one place, so the whole site changes together.
+
 If you spot something wrong, [tell me](/contact/). I read every message. You won't hurt my feelings, and I'd rather be corrected than be confidently wrong in front of a few thousand people.
 
 ## What I'm not
@@ -52,4 +54,4 @@ Two links on this site pay me. I publish the exact amounts on the [What I Earn](
 
 Normaltown USA is independent. It is not affiliated with, endorsed by, or sponsored by CrowdHealth, River, or any company named on this site. Nobody reviews my posts before they go up, and no company has ever asked me to change or remove anything.
 
-Last updated 2026-09-21.
+Last updated 2027-01-01.

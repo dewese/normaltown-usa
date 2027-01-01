@@ -66,7 +66,7 @@ I'd be selling you something if I stopped here.
 
 The low number is low partly because you're giving something up, and it's a real thing. **There is no legal guarantee your bill gets funded.** CrowdHealth is not insurance. No state insurance regulator can step in for you if a bill goes unfunded.
 
-CrowdHealth says 99 percent of eligible bills have been funded to date, more than 70,000 bills in all, which is a strong record. A record is not a promise, and I won't dress it up as one.
+CrowdHealth says {{funded_rate}} of eligible bills have been funded to date, {{bills_funded}} bills in all, which is a strong record. A record is not a promise, and I won't dress it up as one.
 
 You're also not getting funding for a condition you already have. Anything documented, diagnosed, or symptomatic within five years of joining gets nothing in years one and two, then up to $25,000 a year from year three. High cholesterol and high blood pressure are exempt. If that rule lands on you, the cheap monthly number is beside the point.
 
@@ -108,7 +108,7 @@ Code **NORMAL** gets your first 3 months at $99 a month per member. It's three m
 
 - [CrowdHealth pricing](https://www.joincrowdhealth.com/pricing?referral_code=NORMAL): the $65 subscription, the crowd contribution caps by age and household, and the $500 member commitment.
 - [CrowdHealth member guide](https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL): how a health event and the member commitment are defined, and the rules on conditions you already have.
-- [CrowdHealth reviews](https://www.trustpilot.com/review/joincrowdhealth.com): the 4.9-star member rating referenced across this site.
+- [CrowdHealth reviews](https://www.trustpilot.com/review/joincrowdhealth.com): the {{trustpilot_rating}}-star member rating referenced across this site.
 
 ---
 

@@ -48,7 +48,7 @@ CrowdHealth calls itself **healthcare crowdfunding**, not a ministry and not a h
 - **$65 a month per member** advocacy fee, plus a monthly crowdfunding request with a ceiling: $140 per member under 55, $280 for ages 55 to 64, and $420 total for a family of four or more.
 - **Care Advocates** help you find fair prices and guide you through bills. They don't make calls or payments for you.
 - **Pre-existing conditions** aren't eligible in years one and two, then up to $25,000 a year.
-- **Members have funded 99% of eligible bills**, including a $3 million NICU bill. That's a track record, not a guarantee.
+- **Members have funded {{funded_rate}} of eligible bills**, including a $3 million NICU bill. That's a track record, not a guarantee.
 
 I go deeper on the faith question in [is CrowdHealth Christian?](/p/is-crowdhealth-christian/) and on cost in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 

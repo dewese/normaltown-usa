@@ -657,6 +657,35 @@ def git_modified(path):
 _ARTICLE_HISTORY = None
 
 
+def load_facts():
+    """site/facts.txt: `name: value` lines, the numbers shared across the whole site."""
+    facts = {}
+    for line in (SITE_DIR / "facts.txt").read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            name, _, value = line.partition(":")
+            if not value.strip():
+                raise SystemExit(f"site/facts.txt: no value on the line: {line}")
+            facts[name.strip()] = value.strip()
+    return facts
+
+
+_FACTS = None
+
+
+def read_md(path):
+    """Read a post or page, swapping each {{name}} for its value in site/facts.txt.
+    An unknown name stops the build, so a typo never reaches the live site."""
+    global _FACTS
+    if _FACTS is None:
+        _FACTS = load_facts()
+
+    def value(m):
+        if m.group(1) not in _FACTS:
+            raise SystemExit(f"{path}: {m.group(0)} is not in site/facts.txt")
+        return _FACTS[m.group(1)]
+    return re.sub(r"\{\{\s*(\w+)\s*\}\}", value, path.read_text(encoding="utf-8"))
+
+
 def article_history():
     """{repo-relative article path: [(commit date, was_created_here, n_articles_in_commit), ...]}
     newest first, from a single git call. Empty when git/history is unavailable."""
@@ -714,7 +743,7 @@ def load_posts(include_future=False):
         parts = article.parent.parts
         if date(int(parts[-3]), int(parts[-2]), int(parts[-1])) > TODAY and not include_future:
             pub_file = article.parent / "publish.md"
-            pub = pub_file.read_text(encoding="utf-8") if pub_file.exists() else ""
+            pub = read_md(pub_file) if pub_file.exists() else ""
             UNPUBLISHED.add(_row_value(pub, "slug") or "")
     for article in sorted(POSTS_DIR.glob("*/*/*/article.md")):
         folder = article.parent
@@ -723,7 +752,7 @@ def load_posts(include_future=False):
         pub_date = date(y, m, d)
         if pub_date > TODAY and not include_future:
             continue  # future-dated: written ahead, not published yet
-        raw = article.read_text(encoding="utf-8")
+        raw = read_md(article)
 
         title = folder.name
         body_md = raw
@@ -735,7 +764,7 @@ def load_posts(include_future=False):
         body_md = strip_email_cta(body_md)
 
         pub_file = folder / "publish.md"
-        pub = pub_file.read_text(encoding="utf-8") if pub_file.exists() else ""
+        pub = read_md(pub_file) if pub_file.exists() else ""
 
         slug = _row_value(pub, "slug") or slugify(title)
         subtitle = _row_value(pub, "Subtitle")
@@ -1561,6 +1590,7 @@ OFFER_SKIP = {"who-health-sharing-is-wrong-for", "how-to-cancel-crowdhealth",
 # How many <h2> sections to show before the card, where the usual rule picks a bad spot.
 # Mostly numbered or list-style posts, where the card should follow the list, not split it.
 OFFER_AFTER = {
+    "cancer-a-few-months-after-joining": 4,
     "crowdhealth-promo-code": 1,
     "crowdhealth-serious-diagnosis": 6, "what-the-critics-say-about-crowdhealth": 3,
     "crowdhealth-alternatives": 8, "health-insurance-alternatives": 6, "crowdhealth-year-end-checklist": 7,
@@ -2086,7 +2116,7 @@ def load_page_md(filename):
     path = SITE_DIR / filename
     if not path.exists():
         return None, None
-    raw = path.read_text(encoding="utf-8")
+    raw = read_md(path)
     title = filename.replace(".md", "").replace("-", " ").title()
     body = raw
     for idx, line in enumerate(raw.split("\n")):

@@ -6125,7 +6125,7 @@ I pulled these from national magazines, a business magazine, a regional newspape
 
 ## Where do I push back?
 
-**The small crowd.** That warning is from early 2024. CrowdHealth has funded more than 70,000 bills since it started, so it's bigger than it was. It's still tiny next to an insurance company, and the worry isn't gone.
+**The small crowd.** That warning is from early 2024. CrowdHealth has funded 70,000+ bills since it started, so it's bigger than it was. It's still tiny next to an insurance company, and the worry isn't gone.
 
 **The comparison.** Critics often compare CrowdHealth to good insurance. For a lot of normal families, that isn't the choice. The choice is between CrowdHealth and a plan with a huge monthly bill and a deductible so high they'd pay for nearly everything themselves anyway. One family in that newspaper story was looking at their monthly insurance bill going from $600 to $2,000.
 
@@ -7607,89 +7607,169 @@ Sources:
 
 ---
 
-# Cancer, a Few Months After Joining
+# CrowdHealth and Cancer: What Gets Funded, What Doesn't, and One Member's Story
 
 URL: https://www.normaltownusa.com/p/cancer-a-few-months-after-joining/
 Published: 2026-10-13
-Updated: 2026-10-13
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
-*Over $100,000 per treatment, every three weeks. Here's how it went.*
+*The rules, real funded bills, and who should keep their insurance.*
 
-**In short:** A dad joined CrowdHealth and was diagnosed with stage 4 melanoma two or three months later. He was told each treatment cost over $100,000, every three weeks. He says a surgery of about $17,000 was funded right after it was done, and a later biopsy was funded before it happened. Scans afterward showed no sign of cancer.
+**In short:** A new cancer, found after you join, can be funded on CrowdHealth. You pay the first $500 once for the whole illness, and there's no dollar maximum on what you can submit. Cancer you already had is different: nothing tied to it is eligible for your first two years, then up to $25,000 a year. Some expensive drugs aren't eligible, and nobody is legally required to pay. If you have cancer now, don't drop insurance for this.
 
-This is the question I get most. "Fine, it works for a broken arm. What about cancer?" So here's a cancer story, with the parts that should give you comfort and the parts that shouldn't.
+"Fine, it works for a broken arm. What about cancer?" That's the question I'd ask too. If you typed "does CrowdHealth cover cancer" into Google, here's the straight answer, with the good parts and the scary parts side by side.
 
-## What happened?
+My family of four has been on CrowdHealth since 2022. This page leans on CrowdHealth's own rules, its published bills, and what members have said in public.
 
-A married dad with a family of four left a job that had given his family cheap insurance. When he priced a plan on his own, it was about $2,200 a month with $120 copays. His doctor's cash price for a visit was $95. He joined CrowdHealth instead.
+## Which one are you?
 
-Two or three months later, a growth on his head that had been removed and tested as fine came back. This time it grew fast and hurt. He got three different answers from three rounds of testing. The last one, after a second opinion, was melanoma, a serious skin cancer. He says stage 4.
+| Your situation | What CrowdHealth's rules say |
+|---|---|
+| Healthy now, cancer shows up after you join | Can be funded after your first $500 |
+| You have cancer today | Not eligible in years one and two, then up to $25,000 a year |
+| You had cancer, symptoms, or treatment in the 5 years before joining | Same limits as having it today |
+| Your last symptoms and treatment were more than 5 years before joining | Outside the 5-year window, but get the answer in writing first |
+| You have a lump or symptom nobody has checked | Counts as symptomatic. Get it checked before you switch anything |
 
-Treatment was planned for every three weeks, for up to two years.
+That last row catches people. The rule isn't only about a diagnosis. It includes anything symptomatic or suspected. I go through it slowly in [CrowdHealth and pre-existing conditions](https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/).
 
-Then came surgery to take out what was left of the tumor and two lymph nodes. The nodes were clear. A scan a couple of months later showed no evidence of cancer.
+## If you have cancer right now
 
-## What did the bill look like?
+Please keep your insurance, or go get some. I earn money when people join CrowdHealth, and I'm telling you not to.
 
-The first number he heard from his cancer doctor was $20,000 per treatment. Then a nurse corrected it: more than $100,000 per treatment. Every three weeks.
+A marketplace insurer can't turn you down or charge you more because you have cancer. CrowdHealth can't match that. For 2027, open enrollment on HealthCare.gov runs through **January 15, 2027**, and some states set their own dates. Losing other insurance can open a window later in the year too. I lay out the choices in [health insurance alternatives for 2027](https://www.normaltownusa.com/p/health-insurance-alternatives/).
 
-The surgery was about $17,000 by his memory.
+## What you'd pay for a new cancer
 
-He didn't give totals for what was negotiated or funded, so I can't tell you those. CrowdHealth's list of its largest funded bills does include a stage 4 melanoma case at $272,972. I can't confirm that's him.
+**You pay $500 once.** Not per scan, not per treatment, and not again in January. CrowdHealth treats the illness and everything tied to it as one health event. If you go 12 months with no treatment or symptoms, that event closes. If the cancer came back after that, you'd start a new event with a new $500.
 
-## What did CrowdHealth actually do?
+**You keep paying your monthly cost.** That's $65 per person plus your share of other members' bills. The most it can be is $205 a month for one person under 55. The rest of the math is in [how much CrowdHealth costs](https://www.normaltownusa.com/p/crowdhealth-cost/).
 
-For the surgery, they had him get a written estimate ahead of time and send it in. They funded from that. He says the surgery was funded right after it was done. A later lung biopsy was funded before it even happened.
+**The crowd is asked to fund the rest of the eligible bills.** CrowdHealth says there's no maximum amount you can submit.
 
-He also said nothing had to wait on an approval, and nobody rationed his scans.
+Think of it like a barn raising. One family can't lift a barn wall. A few hundred neighbors can. But they're neighbors, not a contract.
 
-Early on, a rep told him he'd be handled the same way any other member would, as long as it met the rules.
+## Has the crowd really funded cancer bills?
 
-## What's the honest part?
+Yes. CrowdHealth's homepage lists some of its largest bills, by state and illness. These are the cancer ones it marks as funded:
 
-Several things, and they matter.
+| Cancer | Member's state | Bill |
+|---|---|---|
+| Stage 4 melanoma | North Carolina | $272,972.55 |
+| Squamous cell carcinoma | South Carolina | $240,783.79 |
+| Gynecologic cancer care | Montana | $211,292.77 |
+| Uterine cancer | Florida | $152,306.11 |
+| Colon cancer | Washington | $143,307.60 |
 
-**He was scared it wouldn't count.** He'd only been a member for a couple of months. And there had been that earlier growth. The story doesn't explain how that sat with the rule about symptoms before joining, which I cover in [CrowdHealth and pre-existing conditions](https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/). It was funded. I can't tell you exactly why the rule didn't block it, and I won't pretend to know.
+CrowdHealth doesn't say whether those are the prices before or after negotiating. And it picked which bills to show. A list of funded bills can't tell you how many weren't.
 
-**His cancer doctor was alarmed** when he said he had no insurance. Expect that reaction. You'll have to explain yourself in a lot of offices.
+Price matters as much as the crowd does. One member with cervical cancer was quoted $48,000 for surgery, and CrowdHealth got it down to $9,190 before anyone was asked to chip in. That story is in [the $48,000 quote that became $9,190](https://www.normaltownusa.com/p/the-48000-quote-that-became-9190/).
 
-**Other cancer stories are less tidy.** A husband wrote that the community funded "most" of the costs of his wife's cancer treatment. Most, not all. A woman with a new breast cancer diagnosis said she felt more in control of her treatment, and also that she was doing more legwork getting estimates. Her treatment hadn't started yet.
+If you're healthy and weighing this for your family, you can [see your price with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL). Your first 3 months are $99 a month per member.
 
-**Long treatments are the weak spot.** CrowdHealth's guide limits ongoing prescriptions to a 12-month supply and excludes some high-cost drugs. One independent writer who joined pointed out that a condition needing expensive care forever is the real risk in this model. I think he's right. For another cancer bill and what happened to it, see [the $48,000 surgery quote that became $9,190](https://www.normaltownusa.com/p/the-48000-quote-that-became-9190/).
+## One member's story: melanoma, a few months after joining
 
-If you've read the rules and they fit your family, you can [join with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL) and get your first 3 months at $99 a month per member.
+A married dad with a family of four left a job that had given his family cheap insurance. A new policy was going to run about $2,200 a month. He joined CrowdHealth instead.
 
-## The takeaway
+Two or three months later, a growth on his head that had been removed and tested as fine came back. This time it grew fast and hurt. He got three different answers from three rounds of testing. The last one, after a second opinion, was melanoma. He says stage 4.
 
-A man got a terrifying diagnosis a few months after joining, and by his account the crowd came through on six-figure treatments. That's the best evidence I've found that this works for the big stuff. It's also one person's story, chosen by the company, with questions I can't answer. For cancer in particular, I'd read the member guide twice and ask hard questions before betting my family on it.
+His cancer doctor first said $20,000 per treatment. Then a nurse corrected it: **more than $100,000 per treatment, every three weeks, for up to two years.**
+
+Here's how it went, by his account:
+
+- He was told early on that he'd be handled like any other member, as long as it met the rules.
+- His surgery, about $17,000 by his memory, was funded right after it was done.
+- A later lung biopsy was funded before it even happened.
+- Nothing had to wait on an approval, and nobody rationed his scans.
+- A scan a couple of months after surgery showed no evidence of cancer.
+
+Now the parts that bother me. He never gave the total that was funded. He didn't explain how that earlier growth sat with the rule about symptoms before joining. It was his story, in a video CrowdHealth chose to publish.
+
+Other members' stories are less tidy. One husband wrote that the community paid for "most" of the costs of his wife's cancer. Most, not all. A woman with a new breast cancer diagnosis said she had more say in her treatment, and more work getting estimates.
+
+## The limits that matter most with cancer
+
+**Some drugs aren't eligible.** CrowdHealth's member guide rules out experimental drugs, orphan drugs (made for rare diseases), and what it calls "high-cost therapeutics." Cancer drugs can be all three. The guide doesn't give a dollar line, and I can't square that rule with the $100,000 treatments in the story above. So before you count on any drug, ask CrowdHealth by name and get the answer in writing.
+
+**Prescriptions have a time limit.** Drugs tied to a health event are eligible for up to 12 consecutive months. Some people take a cancer pill for years. After month 12, that cost is yours, with a discount card to help.
+
+**Experimental treatment can be turned down.** If a treatment isn't FDA approved, or is experimental, an outside clinical review can decide whether it's eligible.
+
+**Long-term care stops early.** Hospice or long-term care past 30 days isn't eligible. Neither is skilled nursing care.
+
+**Nobody has to pay.** CrowdHealth's homepage says 99% of eligible bills have been funded. That's a strong record, and it isn't a guarantee. CrowdHealth is not insurance. I walk through the bad version in [what if the crowd doesn't fund your bill](https://www.normaltownusa.com/p/what-if-the-crowd-doesnt-fund-your-bill/).
+
+## What about screenings?
+
+Screenings like a mammogram can go through your annual wellness money: up to $300 a year per member, without paying your $500 first. Starting in 2027 you can split that $300 across more than one visit.
+
+Two catches. A screening colonoscopy is handled as its own health event, so your $500 comes first. And if a screening finds something, the follow-up scans and tests start a new health event with its own $500. More in [CrowdHealth annual wellness](https://www.normaltownusa.com/p/crowdhealth-annual-wellness/).
+
+## Already a member and just got the call?
+
+I'm so sorry. Do two things today. Open a health event in the app, and call your Care Advocate before you schedule scans, surgery, or treatment. Don't cancel your membership, because your diagnosis would count as pre-existing if you came back.
+
+Then follow [what to do in the first week of a serious diagnosis](https://www.normaltownusa.com/p/crowdhealth-serious-diagnosis/), one step at a time.
+
+## Five things to ask before you join
+
+Ask CrowdHealth these, and save the answers:
+
+1. Does anything in my last five years of records count as a pre-existing condition?
+2. Is chemotherapy, immunotherapy, or radiation eligible for a new cancer?
+3. Which cancer drugs would you call "high-cost therapeutics"?
+4. What happens when a prescription runs past 12 months?
+5. How many cancer bills have not been fully funded?
+
+If the answers make you nervous, trust that. [Who health sharing is wrong for](https://www.normaltownusa.com/p/who-health-sharing-is-wrong-for/) is the page I'd read next.
+
+## Where I land
+
+For a healthy family, CrowdHealth has funded some very large bills for new cancers. For anyone with cancer now or in the last five years, this is the wrong tool. And for everybody, the drug rules are the soft spot, so ask before you need the answer.
 
 ## Questions I get about this
 
-### Is cancer treatment eligible on CrowdHealth?
+### Does CrowdHealth pay for cancer treatment?
 
-A new cancer found after you join is an eligible health event, and CrowdHealth's published list of large funded bills includes several cancers from $143,000 to $272,000. Funding isn't guaranteed, and there are limits on long-term prescriptions and experimental treatment. Read the guide before relying on it.
+Members can fund eligible treatment for a new cancer found after you join, once you've paid your first $500. Experimental drugs, orphan drugs, and "high-cost therapeutics" aren't eligible, and funding isn't guaranteed.
 
-### What if I'm diagnosed right after joining?
+### Can I join CrowdHealth if I already have cancer?
 
-New conditions are eligible from day one. But if you had symptoms in the five years before joining, the pre-existing rule can apply even without a diagnosis. That's the gray area. See [pre-existing conditions and health sharing](https://www.normaltownusa.com/p/pre-existing-conditions-and-health-sharing/).
+Having cancer means nothing tied to it is eligible in your first two years, and then no more than $25,000 a year. Insurance is the better fit. A marketplace insurer can't turn you down because of your health.
+
+### What if I had cancer years ago?
+
+CrowdHealth looks at the five years before you join. If you had a diagnosis, symptoms, or treatment in that window, the pre-existing limits apply. Follow-up care can blur that line, so ask CrowdHealth about your exact history and get the answer in writing.
+
+### What if I'm diagnosed right after I join?
+
+A truly new cancer can be eligible right away. But if you had symptoms in the five years before joining, the pre-existing rule can apply even if nobody had named it yet.
 
 ### Do I pay $500 for every treatment?
 
-No. Everything tied to one condition is one health event, so you pay $500 once for that cancer, not per visit and not per year. That's very different from a deductible that starts over every January. I compare them in [the $500 you pay vs the deductible you don't](https://www.normaltownusa.com/p/the-500-you-pay-vs-the-deductible-you-dont/).
+No. Everything tied to one cancer is one health event, so you pay $500 once. You'd only pay it again if the event closed after 12 months without treatment or symptoms and the cancer came back.
+
+### Is there a limit on how much the crowd will fund?
+
+CrowdHealth says there's no maximum for eligible bills. The $25,000 yearly limit applies only to pre-existing conditions, starting in your third year.
 
 ---
 
-Want to see the largest bills the crowd has funded? Use my code **NORMAL**: [see CrowdHealth's funding results](https://www.joincrowdhealth.com/crowdfunding-results?referral_code=NORMAL). New members get their first 3 months at $99 a month per member.
+Want to check the numbers for your own family? Use my code **NORMAL**: [see what CrowdHealth costs](https://www.joincrowdhealth.com/pricing?referral_code=NORMAL). New members get their first 3 months at $99 a month per member.
 
-*About these stories: the main one is a member video CrowdHealth published, so remember they chose it, and the dollar figures are what he said from memory. The two shorter ones are public member reviews on Trustpilot. The point about long-term care comes from an independent member's blog. I retold everything in my own words and left out names on purpose.*
+*About these stories: the main one is a member video CrowdHealth published, so remember they chose it, and the dollar figures are what he said from memory. The surgery quote is a case study on CrowdHealth's website. The two shorter ones are public member reviews on Trustpilot. I retold everything in my own words and left out names on purpose.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish [exactly what I earn](/what-i-earn/), and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.*
 
 Sources:
-- CrowdHealth's list of largest funded bills: https://www.joincrowdhealth.com/?referral_code=NORMAL
 - CrowdHealth member guide: https://www.joincrowdhealth.com/resources/member-guide?referral_code=NORMAL
+- CrowdHealth 2027 member guide updates: https://www.joincrowdhealth.com/member-guide-updates?referral_code=NORMAL
+- CrowdHealth FAQ: https://www.joincrowdhealth.com/resources/faq?referral_code=NORMAL
+- CrowdHealth homepage: https://www.joincrowdhealth.com/?referral_code=NORMAL
+- HealthCare.gov on pre-existing conditions: https://www.healthcare.gov/coverage/pre-existing-conditions/
+- HealthCare.gov dates and deadlines: https://www.healthcare.gov/quick-guide/dates-and-deadlines/
 
 
 ---
@@ -8404,7 +8484,7 @@ Three reasons, and none of them are fancy.
 
 **They show their work.** CrowdHealth publishes monthly results. In August 2026 members turned in 3,870 bills, and the average bill took 7.72 days to fund once the paperwork was complete. They also publish a complaints log. I've never seen an insurance company do that.
 
-It's like a potluck. Everybody brings a dish. When it's your turn to be hungry, there's food. Nobody promises you a plate in writing, but more than 70,000 funded bills in, people keep showing up with casseroles.
+It's like a potluck. Everybody brings a dish. When it's your turn to be hungry, there's food. Nobody promises you a plate in writing, but 70,000+ funded bills in, people keep showing up with casseroles.
 
 ## How am I telling these stories?
 
@@ -8470,7 +8550,7 @@ Author: David Dewese
 
 *Real company, real record, and the protection it does not come with.*
 
-**In short:** Yes, in the sense that matters: it's a real company doing exactly what it says. More than 70,000 bills funded, 99 percent of eligible bills funded to date by CrowdHealth's count, 4.9 stars on Trustpilot, about 35,000 members. But "legit" and "insurance" are different questions. Nobody is legally required to fund your bill, and no state regulator can help you if they don't. That's the actual trade.
+**In short:** Yes, in the sense that matters: it's a real company doing exactly what it says. 70,000+ bills funded, 99% of eligible bills funded to date by CrowdHealth's count, 4.9 stars on Trustpilot, about 35,000 members. But "legit" and "insurance" are different questions. Nobody is legally required to fund your bill, and no state regulator can help you if they don't. That's the actual trade.
 
 "Is this a scam?" is the first thing anybody asks me about CrowdHealth, and it's the right question to ask about anything that promises to replace a $1,500 premium.
 
@@ -8486,13 +8566,13 @@ It's also not insurance, doesn't claim to be, and doesn't carry the protections 
 
 Numbers first, because they're checkable.
 
-- **More than 70,000 bills funded.** That's a lot of real money moving to real people.
-- **99 percent of eligible bills funded to date**, by CrowdHealth's count.
+- **70,000+ bills funded.** That's a lot of real money moving to real people.
+- **99% of eligible bills funded to date**, by CrowdHealth's count.
 - **About 35,000 members.**
 - **4.9 stars on Trustpilot.**
 - **About $100 million** saved versus traditional insurance, which is CrowdHealth's own figure and should be read as a company claim, not an audit.
 
-Sit with the first and third for a second. Seventy thousand bills across about thirty-five thousand members is **about two funded bills for every member**. That's not a program where a handful of people use it and everybody else just pays in. The crowd is actually working.
+Sit with the first and third for a second. The crowd has funded **more bills than it has members**. That's not a program where a handful of people use it and everybody else just pays in. The crowd is actually working.
 
 I'll admit something here. I've had the member count wrong on this site before, once too high and once too low, because I picked up a number and didn't recheck it. The 35,000 figure is what CrowdHealth's CEO said in a September 2026 webinar, along with about 40,000 people who have ever joined.
 
@@ -8541,7 +8621,7 @@ If any of those is you, don't join, and I'd rather lose the referral than have y
 
 ### Is CrowdHealth a scam?
 
-No. It's a real operating company with a long, checkable record: more than 70,000 bills funded, 99 percent of eligible bills funded to date by CrowdHealth's count, 4.9 stars on Trustpilot. The real question isn't whether it's a scam, it's whether you're comfortable without a legal guarantee.
+No. It's a real operating company with a long, checkable record: 70,000+ bills funded, 99% of eligible bills funded to date by CrowdHealth's count, 4.9 stars on Trustpilot. The real question isn't whether it's a scam, it's whether you're comfortable without a legal guarantee.
 
 ### Is CrowdHealth insurance?
 
@@ -8549,7 +8629,7 @@ No, and it doesn't claim to be. It's healthcare crowdfunding. It doesn't satisfy
 
 ### What happens if CrowdHealth doesn't pay my bill?
 
-You're responsible for it, and no state insurance department can intervene. CrowdHealth says 99 percent of eligible bills have been funded to date, but a rate is not a guarantee. [The longer answer is here](https://www.normaltownusa.com/p/what-if-the-crowd-doesnt-fund-your-bill/).
+You're responsible for it, and no state insurance department can intervene. CrowdHealth says 99% of eligible bills have been funded to date, but a rate is not a guarantee. [The longer answer is here](https://www.normaltownusa.com/p/what-if-the-crowd-doesnt-fund-your-bill/).
 
 ### Is CrowdHealth a health sharing ministry?
 
@@ -8564,6 +8644,8 @@ About 35,000 as of September 2026, according to CrowdHealth's CEO. That's still 
 Because it isn't insurance, doesn't guarantee payment, and doesn't fit Maryland's sharing-ministry exemption, so state regulators can't help a member whose bill goes unfunded. Read the advisory yourself, linked above.
 
 ---
+
+*Updated January 1, 2027: this post used to say 53,877 bills funded and 99.9% of eligible bills. CrowdHealth's homepage now shows 70,000+ and 99%.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, I publish [exactly what I earn](/what-i-earn/), and I only refer you to things I would tell a friend about. CrowdHealth is not insurance, and nothing here is medical, tax, or financial advice.*
 
@@ -8659,7 +8741,7 @@ If you've read your records and you're in the clear, you can [join with my code 
 
 ## The part I have to say
 
-Even outside these rules, CrowdHealth is not insurance. There's no legal guarantee any bill gets funded, and no state regulator to call if one doesn't. The record is strong: CrowdHealth says 99 percent of eligible bills have been funded to date, more than 70,000 bills in all. But a record is not a promise.
+Even outside these rules, CrowdHealth is not insurance. There's no legal guarantee any bill gets funded, and no state regulator to call if one doesn't. The record is strong: CrowdHealth says 99% of eligible bills have been funded to date, 70,000+ bills in all. But a record is not a promise.
 
 The whole picture, including costs and the monthly cap, is on my [CrowdHealth guide](/crowdhealth/).
 
@@ -8776,7 +8858,7 @@ I'd be selling you something if I stopped here.
 
 The low number is low partly because you're giving something up, and it's a real thing. **There is no legal guarantee your bill gets funded.** CrowdHealth is not insurance. No state insurance regulator can step in for you if a bill goes unfunded.
 
-CrowdHealth says 99 percent of eligible bills have been funded to date, more than 70,000 bills in all, which is a strong record. A record is not a promise, and I won't dress it up as one.
+CrowdHealth says 99% of eligible bills have been funded to date, 70,000+ bills in all, which is a strong record. A record is not a promise, and I won't dress it up as one.
 
 You're also not getting funding for a condition you already have. Anything documented, diagnosed, or symptomatic within five years of joining gets nothing in years one and two, then up to $25,000 a year from year three. High cholesterol and high blood pressure are exempt. If that rule lands on you, the cheap monthly number is beside the point.
 
@@ -9181,7 +9263,7 @@ Author: David Dewese
 
 *70,000+ bills funded, six figures included, about a week on average. And the one asterisk.*
 
-**In short:** The numbers behind CrowdHealth: more than 70,000 bills funded, and CrowdHealth says 99% of eligible bills have been funded to date, for a community of about 35,000 members. A single $3 million NICU bill, about a week on average to fund a complete eligible submission, cash-pay discounts commonly 25 to 85 percent, a flat $65 per person monthly fee that is the same at any age, and a hard cap on what the crowd can ask you for in a month. Strong track record. Not a legal guarantee, because it isn't insurance.
+**In short:** The numbers behind CrowdHealth: 70,000+ bills funded, and CrowdHealth says 99% of eligible bills have been funded to date, for a community of about 35,000 members. A single $3 million NICU bill, about a week on average to fund a complete eligible submission, cash-pay discounts commonly 25 to 85 percent, a flat $65 per person monthly fee that is the same at any age, and a hard cap on what the crowd can ask you for in a month. Strong track record. Not a legal guarantee, because it isn't insurance.
 
 I'm a stories guy, but stories can fool you. Anybody can find one happy customer or one horror story to prove whatever they already believe. So let's set the anecdotes aside for a minute and look at the actual numbers behind health sharing, specifically CrowdHealth, the service I use. Numbers don't have a sales pitch. Here's what they say, and what they don't.
 
@@ -9189,8 +9271,8 @@ I'm a stories guy, but stories can fool you. Anybody can find one happy customer
 
 A few figures that tell the real story:
 
-- **More than 70,000 bills funded, and CrowdHealth says 99% of eligible bills have been funded to date.** This isn't a startup hoping it works. It's a community that has actually done the thing, tens of thousands of times.
-- **About 35,000 members.** Seventy thousand bills across thirty-five thousand people is about two funded bills for every member. This is not a crowd where a handful of people use it and everybody else just pays in.
+- **70,000+ bills funded, and CrowdHealth says 99% of eligible bills have been funded to date.** This isn't a startup hoping it works. It's a community that has actually done the thing, tens of thousands of times.
+- **About 35,000 members.** That's more funded bills than members. This is not a crowd where a handful of people use it and everybody else just pays in.
 - **A single $3 million NICU bill funded.** That matters, because the whole fear is "sure, but what about a truly catastrophic bill?" Big bills get funded, not just the little ones.
 - **About a week to fund a complete, eligible submission, on average.** Faster than plenty of insurance reimbursements I've personally waited on.
 - **Cash-pay discounts commonly 25 to 85 percent** off the sticker price, thanks to the advocates negotiating before anything is shared.
@@ -9200,7 +9282,7 @@ A few figures that tell the real story:
 
 Put together, they knock down the three biggest fears in one shot.
 
-The "it won't be there when I need it" fear? Seventy thousand funded bills, at a 99% rate for eligible bills, says otherwise. The "sure, but not for the scary big stuff" fear? Six-figure funded bills say otherwise. The "I'll be stuck waiting forever" fear? A roughly one-week average says otherwise. And the discount numbers explain how the whole thing stays cheap: they shrink the bill before the crowd ever sees it. I walked through [that mechanism](https://www.normaltownusa.com/p/how-a-big-hospital-bill-gets-paid-without-insurance/).
+The "it won't be there when I need it" fear? 70,000+ funded bills, at a 99% rate for eligible bills, says otherwise. The "sure, but not for the scary big stuff" fear? Six-figure funded bills say otherwise. The "I'll be stuck waiting forever" fear? A roughly one-week average says otherwise. And the discount numbers explain how the whole thing stays cheap: they shrink the bill before the crowd ever sees it. I walked through [that mechanism](https://www.normaltownusa.com/p/how-a-big-hospital-bill-gets-paid-without-insurance/).
 
 ## What the numbers honestly do not prove
 
@@ -9235,6 +9317,8 @@ Want to see the current numbers for yourself? Use my code **NORMAL**: [check Cro
 *Correction, September 30, 2026: an earlier version of this post put CrowdHealth at roughly 16,000 members. That was too low. CrowdHealth's CEO gave the figure as 35,000 current members in a September 2026 webinar, and I've updated it here.*
 
 *Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are the 2027 ones.*
+
+*Updated January 1, 2027: this post used to say 53,877 bills funded and 99.9% of eligible bills. CrowdHealth's homepage now shows 70,000+ and 99%.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, and I only refer you to things I would tell a friend about. Health sharing is not insurance, and nothing here is medical, tax, or financial advice.*
 
@@ -9389,13 +9473,13 @@ Author: David Dewese
 
 *Yes, and the good ones prove it by being upfront that they're not insurance.*
 
-**In short:** Yes, health sharing is legit. It's a real, legal, decades-old way hundreds of thousands of Americans handle healthcare, and CrowdHealth has funded more than 70,000 bills, including single bills over $600,000. But legit doesn't mean insurance. A trustworthy organization says so loudly, publishes specific guidelines, shows a track record, and prices transparently.
+**In short:** Yes, health sharing is legit. It's a real, legal, decades-old way hundreds of thousands of Americans handle healthcare, and CrowdHealth has funded 70,000+ bills, including single bills over $600,000. But legit doesn't mean insurance. A trustworthy organization says so loudly, publishes specific guidelines, shows a track record, and prices transparently.
 
 Let's just ask the blunt question everybody's thinking. Is this thing legit, or is it some too-good-to-be-true scheme that leaves you holding the bag? It's the right question to ask about anything involving your family's health and money. So here's the honest answer, with the reasons, so you can decide for yourself instead of taking my word for it.
 
 ## The short answer
 
-Yes, health sharing is legit, in the sense that it's a real, established, above-board way that hundreds of thousands of Americans handle their healthcare. Health sharing organizations have existed for decades. The one I use, CrowdHealth, has funded more than 70,000 bills, including single bills over $600,000. This isn't a fly-by-night operation or a scam. It's a real model with a real track record.
+Yes, health sharing is legit, in the sense that it's a real, established, above-board way that hundreds of thousands of Americans handle their healthcare. Health sharing organizations have existed for decades. The one I use, CrowdHealth, has funded 70,000+ bills, including single bills over $600,000. This isn't a fly-by-night operation or a scam. It's a real model with a real track record.
 
 But "legit" doesn't mean "the same as insurance," and that distinction is the whole ballgame.
 
@@ -9622,7 +9706,7 @@ That's the core difference from insurance, and it's why the incentives feel so d
 
 ## The honest limits, as always
 
-It's a system run by people under a set of guidelines, not a legal guarantee, because it is not insurance. Bills outside the guidelines don't get funded, which is why reading them up front matters. The [pre-existing condition rules](https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/) are the big one. But within the rules, the process is clear, orderly, and has funded more than 70,000 bills. Strong track record, stated limits, both true.
+It's a system run by people under a set of guidelines, not a legal guarantee, because it is not insurance. Bills outside the guidelines don't get funded, which is why reading them up front matters. The [pre-existing condition rules](https://www.normaltownusa.com/p/crowdhealth-pre-existing-conditions/) are the big one. But within the rules, the process is clear, orderly, and has funded 70,000+ bills. Strong track record, stated limits, both true.
 
 If that process makes sense to you, you can [join with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL) and see how it works from the inside.
 
@@ -10120,7 +10204,7 @@ I say this in every post that touches the money, and I mean it every time.
 
 ## So how often does the crowd actually come through?
 
-Here's the other half, and it matters just as much. The track record is strong and public. The CrowdHealth community, the service I use, has funded more than 70,000 bills, including a single $3 million NICU bill. Complete, eligible submissions get funded in about a week on average. So while there's no legal guarantee, there's a long, real history of the crowd showing up. I dug into [that trust question](https://www.normaltownusa.com/p/can-you-trust-health-sharing-with-a-big-bill/).
+Here's the other half, and it matters just as much. The track record is strong and public. The CrowdHealth community, the service I use, has funded 70,000+ bills, including a single $3 million NICU bill. Complete, eligible submissions get funded in about a week on average. So while there's no legal guarantee, there's a long, real history of the crowd showing up. I dug into [that trust question](https://www.normaltownusa.com/p/can-you-trust-health-sharing-with-a-big-bill/).
 
 Strong history is not the same as an ironclad promise. Both things are true, and a smart person holds both.
 
@@ -10153,7 +10237,7 @@ Could the crowd not fund a bill? Yes, and I won't pretend otherwise. There's no 
 
 ### How often does CrowdHealth not fund a bill?
 
-The public track record is strong: more than 70,000 bills funded, and CrowdHealth says 99% of eligible bills have been funded to date, including a single $3 million NICU bill, with complete eligible submissions funded in about a week on average. Declines mostly come from clear guideline rules you can read up front, not from mystery.
+The public track record is strong: 70,000+ bills funded, and CrowdHealth says 99% of eligible bills have been funded to date, including a single $3 million NICU bill, with complete eligible submissions funded in about a week on average. Declines mostly come from clear guideline rules you can read up front, not from mystery.
 
 ### Can I appeal if my bill is declined?
 
@@ -10514,7 +10598,7 @@ Author: David Dewese
 
 *Sorting the fair worries from the leftover confusion, honestly, including the myth that's half true.*
 
-**In short:** Most health sharing myths fall apart under a plain look. It's not insurance, and that distinction matters. CrowdHealth's community has funded more than 70,000 bills, including a single $3 million NICU bill. Its limits are stated, not hidden. It fits families, the self-employed, and early retirees, not just healthy singles. The fair worries are handled by reading the rules and keeping $500 on hand.
+**In short:** Most health sharing myths fall apart under a plain look. It's not insurance, and that distinction matters. CrowdHealth's community has funded 70,000+ bills, including a single $3 million NICU bill. Its limits are stated, not hidden. It fits families, the self-employed, and early retirees, not just healthy singles. The fair worries are handled by reading the rules and keeping $500 on hand.
 
 Health sharing sounds strange the first time you hear it, so it collects myths the way a screen door collects dust. Some of the worries are fair. Some are just leftover confusion. Let us sort the real from the noise, honestly, including the ones where the myth is actually pointing at something true.
 
@@ -10524,7 +10608,7 @@ Fact: it is not insurance at all, and that distinction matters. Insurance is a l
 
 ## Myth: "They'll never actually pay a big bill."
 
-Fact: the community has funded more than 70,000 bills, including a single $3 million NICU bill. Complete submissions get funded in about a week on average. The track record is real and public. The honest asterisk: because it is not insurance, funding is not legally guaranteed. Strong history, not an ironclad promise. Both halves are true, and you should hold both.
+Fact: the community has funded 70,000+ bills, including a single $3 million NICU bill. Complete submissions get funded in about a week on average. The track record is real and public. The honest asterisk: because it is not insurance, funding is not legally guaranteed. Strong history, not an ironclad promise. Both halves are true, and you should hold both.
 
 ## Myth: "There's a catch in the fine print."
 
@@ -10711,7 +10795,7 @@ Author: David Dewese
 
 *A real track record, an honest look at the limits, and why the model isn't playing against you.*
 
-**In short:** CrowdHealth's community has funded more than 70,000 bills, including a single $3 million NICU bill, and complete submissions get funded in about a week on average. It profits from a flat $65 fee, not from denying you. But it's not insurance and funding isn't legally guaranteed, so read the guidelines before you trust it with anything.
+**In short:** CrowdHealth's community has funded 70,000+ bills, including a single $3 million NICU bill, and complete submissions get funded in about a week on average. It profits from a flat $65 fee, not from denying you. But it's not insurance and funding isn't legally guaranteed, so read the guidelines before you trust it with anything.
 
 This is the question that stops most people. The monthly cost looks great, the idea sounds nice, and then your gut says the quiet part out loud: "But will it actually be there when I really need it?" That is the right question to ask. Here is the honest answer, with the parts that should reassure you and the parts that should keep you careful.
 
@@ -10719,7 +10803,7 @@ This is the question that stops most people. The monthly cost looks great, the i
 
 Trust is not a feeling. It is a track record plus a clear understanding of the rules. So let us look at both.
 
-On the track record: CrowdHealth's community has funded more than 70,000 bills for a community of about 35,000 members. The largest single bill the crowd has funded was a $3 million NICU bill for a member's baby. Bills get fully funded in about a week on average once they are submitted, and the money reaches members a couple of days after approval. On Trustpilot, it carries a 4.9 star rating across more than a thousand reviews. Those are not my numbers, they are theirs, and they are public so you can check them.
+On the track record: CrowdHealth's community has funded 70,000+ bills for a community of about 35,000 members. The largest single bill the crowd has funded was a $3 million NICU bill for a member's baby. Bills get fully funded in about a week on average once they are submitted, and the money reaches members a couple of days after approval. On Trustpilot, it carries a 4.9 star rating across more than a thousand reviews. Those are not my numbers, they are theirs, and they are public so you can check them.
 
 ## The part that should keep you careful
 
