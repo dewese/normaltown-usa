@@ -1346,9 +1346,9 @@ def click_tag():
     short_answer, sources,
     hub_link, author, site) and the page path, two ways:
       1. a GA4 event `referral_click` (when the GA tag is on), and
-      2. a GET of /c.gif?p=<partner>&pos=<spot>&from=<path>, a 1x1 image. The file does
-         nothing; the request itself shows up in Cloudflare's request analytics, so clicks
-         can be counted without a Google login (monitor/clicks.md explains the query).
+      2. a GET of /c/<partner>/<spot>/<page path>.gif. _redirects serves the 1x1 /c.gif for
+         all of them. The request itself shows up in Cloudflare's request analytics, so clicks
+         can be counted by partner, spot and page (the plan hides query strings, not paths) without a Google login (monitor/clicks.md explains the query).
     Skips local previews and devices that opened /not-me/, like the GA tag."""
     return ("<script>(function(){var off=false;try{off=localStorage.getItem('nt_notrack')==='1';}catch(e){}"
             "if(off||/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname))return;"
@@ -1362,7 +1362,7 @@ def click_tag():
             "if(hr&&(hr.compareDocumentPosition(a)&4))pos=a.closest('em')?'disclaimer':'end_cta';}"
             "var from=location.pathname;"
             "try{if(window.gtag)gtag('event','referral_click',{partner:p,link_position:pos,link_url:a.href,page_path:from});}catch(x){}"
-            "try{fetch('/c.gif?p='+p+'&pos='+pos+'&from='+encodeURIComponent(from),{keepalive:true,cache:'no-store'});}catch(x){}"
+            "try{fetch('/c/'+p+'/'+pos+(from.replace(/\\/+$/,'')||'/home')+'.gif',{keepalive:true,cache:'no-store'});}catch(x){}"
             "},true);})();</script>\n")
 
 
@@ -1995,6 +1995,7 @@ def render_llms_full(posts):
 
 # Old beehiiv URLs that Search Console still crawls and reports as 404. Cloudflare's
 # static assets read _redirects; the query string (?page=2 etc.) is carried over.
+# The last line serves the click beacon for every /c/<partner>/<spot>/<page>.gif (see click_tag).
 REDIRECTS = """/subscribe / 301
 /subscribed / 301
 /subscribed/ / 301
@@ -2003,6 +2004,7 @@ REDIRECTS = """/subscribe / 301
 /forms / 301
 /forms/* / 301
 /archive /blog/ 301
+/c/* /c.gif 200
 """
 
 

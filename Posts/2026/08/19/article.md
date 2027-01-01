@@ -40,7 +40,7 @@ Because a dollar they don't pay out is a dollar they keep. So the process is bui
 
 ### Is there a health setup without this conflict?
 
-Health sharing is one. The community chips in to fund each other's big bills and has no leftover to keep as profit, so it has no reason to fight your bill. My family uses CrowdHealth, which charges a flat $60 a month per person. It's not insurance, though, and it isn't right for everyone. Start with [What Is Health Sharing?](/p/what-is-health-sharing/).
+Health sharing is one. The community chips in to fund each other's big bills and has no leftover to keep as profit, so it has no reason to fight your bill. My family uses CrowdHealth, which charges a flat $65 a month per person. It's not insurance, though, and it isn't right for everyone. Start with [What Is Health Sharing?](/p/what-is-health-sharing/).
 
 ### Does knowing this help me with my next claim?
 
@@ -48,4 +48,4 @@ It explains the runaround, which lowers the blood pressure. Practically: get pre
 
 ---
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are the 2027 ones.*

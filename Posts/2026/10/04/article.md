@@ -1,6 +1,6 @@
 # Why I'm a CrowdHealth Fanboy (and How I'll Prove It This Month)
 
-> I'm a fan of CrowdHealth because it's simple enough to explain on a napkin: about $60 a month per person, a share of other members' bills, and $500 out of my pocket per health event. This month I'm retelling real member situations, one kind per day, good and bad, with no names, so you can see how it works when something actually happens.
+> I'm a fan of CrowdHealth because it's simple enough to explain on a napkin: about $65 a month per person, a share of other members' bills, and $500 out of my pocket per health event. This month I'm retelling real member situations, one kind per day, good and bad, with no names, so you can see how it works when something actually happens.
 
 I'll say it plainly. I'm a CrowdHealth fanboy. My family of four has used it since 2022, and I'll happily talk your ear off about it.
 
@@ -10,7 +10,7 @@ But me liking something isn't proof of anything. So this month I'm doing it diff
 
 Three reasons, and none of them are fancy.
 
-**I can explain it.** I pay $60 a month per person to CrowdHealth for the help: the advocate, the bill negotiating, the app. (That fee goes to $65 in January 2027.) On top of that I chip in toward other members' bills each month. That part moves around, and it has a ceiling, which I lay out in [how much CrowdHealth costs](/p/crowdhealth-cost/). If something happens to one of us, we pay the first $500 of that health event. The crowd shares the rest.
+**I can explain it.** I pay $65 a month per person to CrowdHealth for the help: the advocate, the bill negotiating, the app. (That fee was $60 in 2026.) On top of that I chip in toward other members' bills each month. That part moves around, and it has a ceiling, which I lay out in [how much CrowdHealth costs](/p/crowdhealth-cost/). If something happens to one of us, we pay the first $500 of that health event. The crowd shares the rest.
 
 **The money goes to people.** When I chip in, it goes to another member with a real bill. Not to a building with a fountain in the lobby.
 
@@ -50,7 +50,7 @@ Yes. Every situation this month comes from a public member review, a member stor
 
 ### What does CrowdHealth cost per month?
 
-About $60 a month per person for the advocacy fee, plus a share of other members' bills. That second part changes monthly and tops out at $140 for someone under 55. For October 2026, CrowdHealth told members the total was $165 for a single person under 55 and $555 for a family of four, before a small transaction fee. A family of four tops out at $660 a month all in, and most months come in under that ceiling. The full math is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
+About $65 a month per person for the advocacy fee, plus a share of other members' bills. That second part changes monthly and tops out at $140 for someone under 55. For October 2026, CrowdHealth told members the total was $165 for a single person under 55 and $555 for a family of four, before a small transaction fee. A family of four tops out at $680 a month all in, and most months come in under that ceiling. The full math is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
 ### Is every bill funded?
 

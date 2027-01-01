@@ -1,6 +1,6 @@
 # What the Health Sharing Numbers Actually Say
 
-> The numbers behind CrowdHealth: 53,877 bills funded, and CrowdHealth says 99.9% of eligible bills have been funded to date, for a community of about 35,000 members. A single $3 million NICU bill, about a week on average to fund a complete eligible submission, cash-pay discounts commonly 25 to 85 percent, a flat $60 per person monthly fee that is the same at any age, and a hard cap on what the crowd can ask you for in a month. Strong track record. Not a legal guarantee, because it isn't insurance.
+> The numbers behind CrowdHealth: 53,877 bills funded, and CrowdHealth says 99.9% of eligible bills have been funded to date, for a community of about 35,000 members. A single $3 million NICU bill, about a week on average to fund a complete eligible submission, cash-pay discounts commonly 25 to 85 percent, a flat $65 per person monthly fee that is the same at any age, and a hard cap on what the crowd can ask you for in a month. Strong track record. Not a legal guarantee, because it isn't insurance.
 
 I'm a stories guy, but stories can fool you. Anybody can find one happy customer or one horror story to prove whatever they already believe. So let's set the anecdotes aside for a minute and look at the actual numbers behind health sharing, specifically CrowdHealth, the service I use. Numbers don't have a sales pitch. Here's what they say, and what they don't.
 
@@ -13,7 +13,7 @@ A few figures that tell the real story:
 - **A single $3 million NICU bill funded.** That matters, because the whole fear is "sure, but what about a truly catastrophic bill?" Big bills get funded, not just the little ones.
 - **About a week to fund a complete, eligible submission, on average.** Faster than plenty of insurance reimbursements I've personally waited on.
 - **Cash-pay discounts commonly 25 to 85 percent** off the sticker price, thanks to the advocates negotiating before anything is shared.
-- **A flat $60 per person per month** advocacy fee, plus a modest monthly crowd contribution. The base number doesn't change with your age. I broke down [what it costs, with the monthly cap](/p/crowdhealth-cost/).
+- **A flat $65 per person per month** advocacy fee, plus a modest monthly crowd contribution. The base number doesn't change with your age. I broke down [what it costs, with the monthly cap](/p/crowdhealth-cost/).
 
 ## What these numbers actually prove
 
@@ -53,6 +53,6 @@ Want to see the current numbers for yourself? Use my code **NORMAL**: [check Cro
 
 *Correction, September 30, 2026: an earlier version of this post put CrowdHealth at roughly 16,000 members. That was too low. CrowdHealth's CEO gave the figure as 35,000 current members in a September 2026 webinar, and I've updated it here.*
 
-*Added September 30, 2026: CrowdHealth has announced that its monthly fee goes from $60 to $65 per member on January 1, 2027. The numbers in this post are the 2026 ones.*
+*Updated January 1, 2027: CrowdHealth's monthly fee went from $60 to $65 per member. The prices in this post are the 2027 ones.*
 
 *My family of four uses CrowdHealth and I really believe in the model. If you join through [my discount link](https://www.joincrowdhealth.com/?referral_code=NORMAL) (code **NORMAL**), you get your first 3 months at $99 a month per member, and Normaltown USA earns a referral bonus if you stick around. It costs you nothing extra, and I only refer you to things I would tell a friend about. Health sharing is not insurance, and nothing here is medical, tax, or financial advice.*

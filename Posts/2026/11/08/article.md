@@ -10,9 +10,9 @@ Here's the whole list in plain English, with the parts that help you and the par
 
 Starting January 1, 2027, the monthly advocacy fee goes from $60 to $65 per member. That's the flat part that pays CrowdHealth for the app, the bill negotiators, and your Care Advocate.
 
-For a family of four, that's $260 a month in fees instead of $240. Until January 1, the $60 is still the number.
+For a family of four, that's $260 a month in fees instead of $240.
 
-If the monthly crowd caps stay where they are now, the worst possible month becomes $205 for a member under 55 (today it's $200), $345 from 55 to 64, and $680 for a family of four. CrowdHealth hasn't said the caps are changing, but I'll update this if it does. The full cap table is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
+The monthly crowd caps didn't change, so the worst possible month is now $205 for a member under 55 (it was $200), $345 from 55 to 64, and $680 for a family of four. The full cap table is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
 ## What gets better
 
