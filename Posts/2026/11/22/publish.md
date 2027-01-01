@@ -6,6 +6,7 @@
 | **Title tag** | `Why Bitcoiners and CrowdHealth Members Think Alike` |
 | **Subtitle** | `Fewer middlemen, direct payment, numbers you can check, and a long view.` |
 | **Meta description** | `Bitcoin savers and CrowdHealth members share four habits: skip the middleman, pay directly, check the numbers, think long term. Plus where the risks differ.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `two-circles-one-habit.png` — Alt text: `Two overlapping circles labeled bitcoin and CrowdHealth, with the overlap labeled check it yourself.`

@@ -47,7 +47,7 @@ As of January 2027, the cost has a ceiling:
 
 So a family of four under 55 pays at most **$680 a month** before any health event. My full breakdown is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
-The honest downsides: nothing is guaranteed (members have funded 99.9% of eligible bills, which is a record, not a promise), pre-existing conditions aren't eligible in years one and two, and membership ends at 65. You can also join any month, so January 15 doesn't apply. If your family is healthy and that ceiling beats your quote, you can [see your price with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members pay $99 a month per member for the first 3 months.
+The honest downsides: nothing is guaranteed (members have funded 99% of eligible bills, which is a record, not a promise), pre-existing conditions aren't eligible in years one and two, and membership ends at 65. You can also join any month, so January 15 doesn't apply. If your family is healthy and that ceiling beats your quote, you can [see your price with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members pay $99 a month per member for the first 3 months.
 
 ## Option 6: Add a direct primary care doctor
 

@@ -56,7 +56,7 @@ Also keep funding other members' green requests. Your **Generosity Score** is th
 
 ## Will the crowd really fund a big bill?
 
-So far the record is strong. Members have funded **99.9% of eligible bills**, and the largest single bill funded was about **$3 million** for a NICU stay. There's no yearly or lifetime cap on eligible bills.
+So far the record is strong. Members have funded **99% of eligible bills**, and the largest single bill funded was about **$3 million** for a NICU stay. There's no yearly or lifetime cap on eligible bills.
 
 It's still not a promise. CrowdHealth isn't insurance, and funding is voluntary. I wrote about the uncomfortable what-if in [what if the crowd doesn't fund your bill](/p/what-if-the-crowd-doesnt-fund-your-bill/), and you can read one member's experience in [cancer, a few months after joining](/p/cancer-a-few-months-after-joining/).
 

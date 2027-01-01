@@ -16,7 +16,7 @@ Three reasons, and none of them are fancy.
 
 **They show their work.** CrowdHealth publishes monthly results. In August 2026 members turned in 3,870 bills, and the average bill took 7.72 days to fund once the paperwork was complete. They also publish a complaints log. I've never seen an insurance company do that.
 
-It's like a potluck. Everybody brings a dish. When it's your turn to be hungry, there's food. Nobody promises you a plate in writing, but more than 53,000 funded bills in, people keep showing up with casseroles.
+It's like a potluck. Everybody brings a dish. When it's your turn to be hungry, there's food. Nobody promises you a plate in writing, but more than 70,000 funded bills in, people keep showing up with casseroles.
 
 ## How am I telling these stories?
 
@@ -32,7 +32,7 @@ One more honest note. I can't verify a stranger's review. When a story comes fro
 
 ## What should you know before any of this?
 
-CrowdHealth is not insurance. Nobody is legally required to pay your bill. Members are responsible for their own bills in the end, and CrowdHealth says 99.9% of eligible bills have been funded to date.
+CrowdHealth is not insurance. Nobody is legally required to pay your bill. Members are responsible for their own bills in the end, and CrowdHealth says 99% of eligible bills have been funded to date.
 
 "Eligible" is doing real work in that sentence. Conditions you had symptoms of in the five years before joining aren't shared for your first two years, and they're capped at $25,000 a year after that. The details are in [CrowdHealth and pre-existing conditions](/p/crowdhealth-pre-existing-conditions/). Dental work, most mental health care, and ongoing brand-name prescriptions aren't shared. You can't join at 65 or older, or if you use tobacco. I wrote up [who health sharing is wrong for](/p/who-health-sharing-is-wrong-for/) if you want that list first.
 
@@ -54,7 +54,7 @@ About $65 a month per person for the advocacy fee, plus a share of other members
 
 ### Is every bill funded?
 
-No. CrowdHealth says 99.9% of eligible bills have been funded to date, and roughly 3% to 5% of submitted bills are ruled not eligible each month, mostly for conditions that started before the member joined. I cover what happens in [what if the crowd doesn't fund your bill](/p/what-if-the-crowd-doesnt-fund-your-bill/).
+No. CrowdHealth says 99% of eligible bills have been funded to date, and roughly 3% to 5% of submitted bills are ruled not eligible each month, mostly for conditions that started before the member joined. I cover what happens in [what if the crowd doesn't fund your bill](/p/what-if-the-crowd-doesnt-fund-your-bill/).
 
 ## Sources
 

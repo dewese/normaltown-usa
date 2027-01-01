@@ -12,7 +12,7 @@ That's exactly why this list has real cons on it. Here's the honest version of C
 - **No deductible to climb.** You pay the first $500 of each health event ($3,000 for a pregnancy), then eligible bills go to the crowd. There's no yearly reset and no dollar cap on eligible bills.
 - **No networks.** You can see any licensed doctor. As a self-pay patient, CrowdHealth's member guide says members often get 25% to 85% off billed charges.
 - **People who help.** Care Advocates help you find fair prices and negotiate big bills. They guide you, but they don't make the calls or payments for you.
-- **A strong track record.** CrowdHealth says it has funded 99.9% of eligible bills, and its homepage shows more than 70,000 bills funded as of December 2026.
+- **A strong track record.** CrowdHealth says it has funded 99% of eligible bills, and its homepage shows more than 70,000 bills funded as of December 2026.
 - **No contract or enrollment window.** You can join or cancel any month. More in [can you join CrowdHealth any time?](/p/crowdhealth-open-enrollment/).
 - **Quick visits got easier in 2027.** Virtual visits from any licensed provider can be crowdfunded without the $500 first, up to $129 a visit.
 

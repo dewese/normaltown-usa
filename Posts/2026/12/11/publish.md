@@ -6,6 +6,7 @@
 | **Title tag** | `Serious Diagnosis on CrowdHealth? What to Do the First Week` |
 | **Subtitle** | `One health event, one $500, and the call to make before anything gets scheduled.` |
 | **Meta description** | `A serious diagnosis on CrowdHealth: open a health event, call your Care Advocate first, know what isn't eligible, and why you shouldn't cancel mid-treatment.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `five-steps.png` — Alt text: `A phone with a simple checklist of five steps, the first two checked, next to a small heart outline.`
