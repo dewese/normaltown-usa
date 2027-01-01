@@ -168,7 +168,8 @@ nav.main a:hover,nav.main a[aria-current]{color:var(--ink); background:var(--pan
 .home-photo figcaption{font-family:var(--serif); font-style:italic; color:var(--muted); font-size:1rem;
   margin:1.1rem 0 0; text-align:center}
 .home .featured{padding:3rem 0 1.5rem}
-.home .topic{border-top:0; border-radius:18px; background:var(--band)}
+.home .topic{border-top:0; border-radius:18px; background:var(--band); padding:.95rem 1.2rem}
+.home .topic h3{margin:0}
 .home .topic:nth-child(2){background:var(--band-2)}
 .home .topic:nth-child(3){background:var(--band-3)}
 /* the home hero's green runs up behind the floating header */
@@ -306,6 +307,41 @@ a.tag:hover{border-color:var(--accent); text-decoration:none}
 @media (max-width:440px){
   .body .partner-cta a.btn,.body .own-cta a.btn-ghost{display:block; text-align:center;
     max-width:22rem}
+}
+
+/* the CrowdHealth offer card, its short repeat, and the homepage list */
+.offer{max-width:var(--measure); margin:2.4rem 0; padding:1.6rem 1.7rem 1.7rem; border-radius:18px;
+  background:var(--panel); border:2px solid var(--accent)}
+.offer-head{display:flex; align-items:center; gap:.9rem; margin:0 0 .8rem}
+.offer .avatar{width:48px; height:48px; border-radius:50%; border:2px solid var(--accent); flex:none}
+.offer .offer-head h2{font-family:var(--serif); font-weight:600; font-variation-settings:"SOFT" 8,"WONK" 1;
+  font-size:1.4rem; line-height:1.2; letter-spacing:-.02em; margin:0}
+.offer p{margin:0 0 .9rem; font-size:1rem; line-height:1.6}
+.offer p.offer-deal{font-size:1.15rem; line-height:1.45}
+.offer ul{margin:0 0 1.1rem; padding-left:1.15rem; font-size:.97rem; line-height:1.55}
+.offer li{margin:.4rem 0}
+.offer p.offer-note,.offer-end p.offer-note{margin:0 0 .8rem; font-size:.85rem; line-height:1.45; color:var(--muted)}
+.offer p.offer-go,.offer-end p.offer-go{margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:.9rem 1.3rem}
+.offer .offer-go a.btn,.offer-end .offer-go a.btn{display:inline-block; font-weight:800; font-size:1.05rem;
+  color:var(--accent-ink); background:var(--accent); border:1px solid var(--accent); border-radius:999px;
+  padding:.9rem 1.7rem; text-decoration:none; line-height:1.2; text-align:center}
+.offer .offer-go a.btn:hover,.offer-end .offer-go a.btn:hover{background:var(--accent-hover); border-color:var(--accent-hover)}
+.offer .offer-go a.quiet{font-size:.95rem; font-weight:600; text-decoration:underline; text-underline-offset:.2em}
+.offer-end{max-width:var(--measure); margin:2.2rem 0; padding:1.3rem 1.5rem 1.4rem; border-radius:14px; background:var(--panel)}
+.offer-end p{margin:0 0 .6rem; font-size:1rem; line-height:1.55}
+.body .offer-line{margin:2rem 0 0; padding-top:1.2rem; border-top:1px solid var(--faint)}
+.home-popular{padding:3rem 0 1rem}
+.home-popular ul{list-style:none; margin:0; padding:0; max-width:46rem}
+.home-popular li{padding:.95rem 0; border-top:1px solid var(--faint)}
+.home-popular li:last-child{border-bottom:1px solid var(--faint)}
+.home-popular li a{font-family:var(--serif); font-weight:600; font-size:1.25rem; line-height:1.3; color:var(--ink)}
+.home-popular li a:hover{color:var(--accent)}
+.home-popular li span{display:block; margin-top:.2rem; color:var(--muted); font-size:.98rem; line-height:1.5}
+.home-offer{padding:1rem 0 0}
+.home-offer .offer{max-width:46rem; margin:1.4rem 0}
+@media (max-width:560px){
+  .offer{padding:1.3rem 1.2rem 1.4rem}
+  .offer .offer-go a.btn,.offer-end .offer-go a.btn{display:block; width:100%}
 }
 
 /* table of contents (FAQ page) */

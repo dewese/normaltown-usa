@@ -6,7 +6,8 @@ The details are in the path because the Cloudflare plan hides query strings. `_r
 every `/c/*` request with the 1x1 `/c.gif`.
 
 - partner: `crowdhealth` or `river`
-- spot: `in_text` (in the article, before the --- rule), `end_cta` (after it), `disclaimer`,
+- spot: `offer` (the full CrowdHealth offer card, January 2027 on), `offer_end` (its short repeat),
+  `in_text` (in the article, before the --- rule), `end_cta` (after it), `disclaimer`,
   `short_answer`, `sources`, `hub_link`, `author`, `site` (header/footer), `page` (anything else)
 - page path: the page the click happened on, without its last slash (`home` for the homepage)
 

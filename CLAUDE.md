@@ -35,6 +35,9 @@ The scripts in `monitor/` expect the private repo at `monitor/private` (a git-ig
 - **Posts:** add `Posts/YYYY/MM/DD/` with `article.md`, `publish.md` and the image files, copying the
   structure of a recent post. Commit the post folder only, not `dist/`. The "Daily publish" GitHub
   Action rebuilds each day and releases posts whose date has arrived, so writing ahead is safe.
+- **CrowdHealth offer card:** `build.py` adds it to CrowdHealth and Health posts, the homepage and the
+  guide, so don't write one into `article.md`. Its words, 2027 prices and the posts that skip it are
+  in the `OFFER_*` settings, and the homepage's popular questions are in `HOME_POPULAR`.
 - **Site changes** (`build.py`, `site/`, `brand/`): run `python3 build.py`, check the result, and
   commit `dist/` along with the source. Build from a clone with full history
   (`git fetch --unshallow origin` if it's shallow), because "Updated" dates come from git history.

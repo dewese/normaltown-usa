@@ -29,7 +29,7 @@ Two numbers, and then the one almost nobody tells you.
 
 **Three, and this is the one that should decide it for you: the monthly crowd contribution is hard-capped.**
 
-On top of the $60, you chip in each month to fund other members' bills. That amount moves around. But it cannot exceed a published ceiling:
+On top of the $65, you chip in each month to fund other members' bills. That amount moves around. But it cannot exceed a published ceiling:
 
 | Who you are | Most the crowd can ask in one month | Your worst case, with the $65 |
 |---|---|---|
