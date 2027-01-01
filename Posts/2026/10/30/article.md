@@ -32,7 +32,7 @@ I pulled these from national magazines, a business magazine, a regional newspape
 
 ## Where do I push back?
 
-**The small crowd.** That warning is from early 2024. CrowdHealth has funded more than 53,000 bills since it started, so it's bigger than it was. It's still tiny next to an insurance company, and the worry isn't gone.
+**The small crowd.** That warning is from early 2024. CrowdHealth has funded more than 70,000 bills since it started, so it's bigger than it was. It's still tiny next to an insurance company, and the worry isn't gone.
 
 **The comparison.** Critics often compare CrowdHealth to good insurance. For a lot of normal families, that isn't the choice. The choice is between CrowdHealth and a plan with a huge monthly bill and a deductible so high they'd pay for nearly everything themselves anyway. One family in that newspaper story was looking at their monthly insurance bill going from $600 to $2,000.
 

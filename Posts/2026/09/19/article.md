@@ -24,7 +24,7 @@ That's the core difference from insurance, and it's why the incentives feel so d
 
 ## The honest limits, as always
 
-It's a system run by people under a set of guidelines, not a legal guarantee, because it is not insurance. Bills outside the guidelines don't get funded, which is why reading them up front matters. The [pre-existing condition rules](/p/crowdhealth-pre-existing-conditions/) are the big one. But within the rules, the process is clear, orderly, and has funded 53,877 bills. Strong track record, stated limits, both true.
+It's a system run by people under a set of guidelines, not a legal guarantee, because it is not insurance. Bills outside the guidelines don't get funded, which is why reading them up front matters. The [pre-existing condition rules](/p/crowdhealth-pre-existing-conditions/) are the big one. But within the rules, the process is clear, orderly, and has funded more than 70,000 bills. Strong track record, stated limits, both true.
 
 If that process makes sense to you, you can [join with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL) and see how it works from the inside.
 
