@@ -4859,7 +4859,7 @@ Think of it like the electric bill in a Texas August. You don't know the exact n
 
 ## How I plan for it
 
-**Budget for the cap, not the average.** Under 55, the crowd can ask up to $140 a month. With the $65 fee, that's $205. From 55 to 64, it's $345. For a family of four or more, the crowd cap is $420 per family, so with four $65 fees it's $680. If your budget handles the cap, a high month is just a month. I walk through this in [how much CrowdHealth costs](https://www.normaltownusa.com/p/crowdhealth-cost/).
+**Budget for the cap, not the average.** Under 55, the crowd can ask up to $140 a month. With the $65 fee, that's $205. From 55 to 64, it's $345. For a family of four, the crowd cap is $420 per family, so with four $65 fees it's $680. If your budget handles the cap, a high month is just a month. I walk through this in [how much CrowdHealth costs](https://www.normaltownusa.com/p/crowdhealth-cost/).
 
 **Remember the fee went up in January.** Since January 1, 2027, the advocacy fee is $65 per member, not $60. The crowd caps stayed the same. So even if the ask drops in January like it has before, part of that drop goes to the higher fee. The other 2027 changes are in [what changes at CrowdHealth on January 1, 2027](https://www.normaltownusa.com/p/crowdhealth-2027-changes/).
 
@@ -5347,15 +5347,15 @@ Author: David Dewese
 
 *A $5 fee bump, more flexible wellness, and a few tighter rules.*
 
-**In short:** Starting January 1, 2027, CrowdHealth's monthly fee goes from $60 to $65 per member. Annual wellness can fund several preventive services up to $300. Talk therapy moves under that same $300. Virtual visits can be with any licensed provider, up to $129 each, without paying your $500 first. Physical therapy and similar care is limited to 15 visits per health event unless a review approves more. Type 2 diabetes care moves to a separate product.
+**In short:** On January 1, 2027, CrowdHealth's monthly fee went from $60 to $65 per member. Annual wellness can fund several preventive services up to $300. Talk therapy moves under that same $300. Virtual visits can be with any licensed provider, up to $129 each, without paying your $500 first. Physical therapy and similar care is limited to 15 visits per health event unless a review approves more. Type 2 diabetes care moves to a separate product.
 
-Every year CrowdHealth updates its member guide, the rulebook for what the crowd helps fund. The 2027 version is out, and it starts January 1. I canceled my family's expensive insurance plan, and the four of us have been CrowdHealth members since 2022, so I read this one line by line. Most of it is cleanup. A few parts change what you pay or what gets funded.
+Every year CrowdHealth updates its member guide, the rulebook for what the crowd helps fund. The 2027 changes took effect January 1. I canceled my family's expensive insurance plan, and the four of us have been CrowdHealth members since 2022, so I read this one line by line. Most of it is cleanup. A few parts change what you pay or what gets funded.
 
 Here's the whole list in plain English, with the parts that help you and the parts that don't.
 
 ## The fee goes up $5
 
-Starting January 1, 2027, the monthly advocacy fee goes from $60 to $65 per member. That's the flat part that pays CrowdHealth for the app, the bill negotiators, and your Care Advocate.
+On January 1, 2027, the monthly advocacy fee went from $60 to $65 per member. That's the flat part that pays CrowdHealth for the app, the bill negotiators, and your Care Advocate.
 
 For a family of four, that's $260 a month in fees instead of $240.
 
@@ -5363,17 +5363,17 @@ The monthly crowd caps didn't change, so the worst possible month is now $205 fo
 
 ## What gets better
 
-**Annual wellness gets flexible.** Today you get one preventive service a year, crowdfunded up to $300 without paying your $500 first. Starting in 2027, you can split that $300 across several preventive services through the year. A checkup in March and lab work in October, for example.
+**Annual wellness gets flexible.** In 2026 you got one preventive service a year, crowdfunded up to $300 without paying your $500 first. Now you can split that $300 across several preventive services through the year. A checkup in March and lab work in October, for example.
 
-**Virtual care opens up.** Today the funded virtual visits run through HealthTap in the app. Starting in 2027, virtual primary care and urgent care can come from any licensed provider. Each visit can be crowdfunded up to $129 without meeting the $500 first. HealthTap stays in the app too.
+**Virtual care opens up.** In 2026 the funded virtual visits ran through HealthTap in the app. Now virtual primary care and urgent care can come from any licensed provider. Each visit can be crowdfunded up to $129 without meeting the $500 first. HealthTap stays in the app too.
 
 ## What gets tighter
 
-**Talk therapy moves under wellness.** Today virtual talk therapy is its own funded health event. Starting January 1, it isn't. Therapy can go through your annual wellness instead, but it shares that same $300 with your checkups. Discounted therapy options are still available through the member tools.
+**Talk therapy moves under wellness.** In 2026 virtual talk therapy was its own funded health event. Since January 1, it isn't. Therapy can go through your annual wellness instead, but it shares that same $300 with your checkups. Discounted therapy options are still available through the member tools.
 
 **Physical therapy and similar care gets a limit.** This includes physical, occupational, speech, and pelvic floor therapy, plus chiropractic care. It has to treat a specific problem tied to a health event. Maintenance care isn't eligible. And it's limited to 15 visits per health event. More than 15 isn't an automatic no, but it takes a clinical review.
 
-**Type 2 diabetes care leaves the main product.** Starting January 1, it isn't crowdfunded on the Original or Black Swan memberships. Members with Type 2 diabetes who want help from the crowd have to move to CrowdHealth's Exit Diabetes product and join a reversal program.
+**Type 2 diabetes care leaves the main product.** Since January 1, it isn't crowdfunded on the Original or Black Swan memberships. Members with Type 2 diabetes who want help from the crowd have to move to CrowdHealth's Exit Diabetes product and join a reversal program.
 
 **Long testing gets a closer look.** If you've been getting tests for 12 months without a diagnosis, CrowdHealth may ask for a clinical review before funding more.
 
@@ -5398,7 +5398,7 @@ If you rely on weekly chiropractic or talk therapy, 2027 is less generous than 2
 
 ### Does the $65 apply to kids?
 
-Yes. The fee is per member, children included. A family of four goes from $240 to $260 a month in fees.
+Yes. The fee is per member, children included. A family of four went from $240 to $260 a month in fees.
 
 ### Will the $99 intro price change?
 
@@ -9017,7 +9017,7 @@ Author: David Dewese
 
 *$65 a month per person, plus a crowd contribution with a published ceiling.*
 
-**In short:** CrowdHealth costs $65 a month per person, children included, plus a crowd contribution that's hard-capped by age and household. Under 55 your worst possible month is $205. From 55 to 64 it's $345. For a family of four or more it's $680. On top of that you cover the first $500 of any health event. The crowd usually asks for less than the cap.
+**In short:** CrowdHealth costs $65 a month per person, children included, plus a crowd contribution that's hard-capped by age and household. Under 55 your worst possible month is $205. From 55 to 64 it's $345. For a family of four it's $680. On top of that you cover the first $500 of any health event. The crowd usually asks for less than the cap.
 
 Every time somebody asks me what CrowdHealth costs, I give them a number, and then I watch them not believe it. So let me do this the long way, with the arithmetic in the open.
 
@@ -9047,9 +9047,9 @@ A health event is one thing that happens to you. A broken wrist. An appendix. Yo
 |---|---|---|
 | Ages 0 to 54 | $140 | **$205 per person** |
 | Ages 55 to 64 | $280 | **$345 per person** |
-| A family of four or more | $420 for the whole household | **$680 for the family** |
+| A family of four | $420 for the whole household | **$680 for the family** |
 
-Read the bottom row twice. A family of four pays $260 in subscription, and the crowd can ask for at most $420 more. **Six hundred eighty dollars is the worst month that family can possibly have.** Then $500 on top if somebody actually gets hurt that month.
+Read the bottom row twice. A family of four pays $260 in subscription, and the crowd can ask for at most $420 more. **Six hundred eighty dollars is the worst month that family can possibly have.** Then $500 on top if somebody actually gets hurt that month. Bigger families have the same $420 cap, plus $65 for each extra person.
 
 That's the ceiling. It is not the normal month. CrowdHealth has historically not asked for the full amount, and in a quiet month the ask is a good bit lower.
 
@@ -9099,7 +9099,7 @@ For somebody with an ongoing condition, or somebody getting a large ACA subsidy,
 
 ### How much is CrowdHealth per month?
 
-$65 per person in subscription, children included, plus a capped crowd contribution. Worst case all in is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four or more. Most months come in under the cap.
+$65 per person in subscription, children included, plus a capped crowd contribution. Worst case all in is $205 a month under 55, $345 from 55 to 64, and $680 for a family of four. Most months come in under the cap.
 
 ### Does CrowdHealth cost more as you get older?
 
@@ -11052,9 +11052,9 @@ It has a hard cap. The crowd cannot ask you for more than a set amount in a mont
 |---|---|---|
 | Ages 0 to 54 | $140 | **$205 per person** |
 | Ages 55 to 64 | $280 | **$345 per person** |
-| A family of four or more | $420 for the whole household | **$680 for the family** |
+| A family of four | $420 for the whole household | **$680 for the family** |
 
-Read that last row again, because it is the one that surprised people I have explained this to. A family of four pays $260 in subscription, four people at $60, and the crowd can ask for at most $420 more. Six hundred eighty dollars is the worst month that family can possibly have, before the $500 if somebody actually gets hurt.
+Read that last row again, because it is the one that surprised people I have explained this to. A family of four pays $260 in subscription, four people at $60, and the crowd can ask for at most $420 more. Six hundred eighty dollars is the worst month that family can possibly have, before the $500 if somebody actually gets hurt. Bigger families have the same $420 cap, plus $65 for each extra person.
 
 And that is the ceiling, not the normal month. CrowdHealth has historically not asked for the full amount. The cap is what protects you on a bad month, the same way a guardrail is not where you normally drive.
 
