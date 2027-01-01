@@ -49,7 +49,7 @@ The scripts in `monitor/` expect the private repo at `monitor/private` (a git-ig
 - **CrowdHealth landing pages** (improve these instead of adding a competing post): pre-existing conditions, cancer
   (`cancer-a-few-months-after-joining`), `crowdhealth-review`, `crowdhealth-cost`, `crowdhealth-promo-code`,
   `crowdhealth-states`, pregnancy (`having-a-baby-on-crowdhealth`). Keep their slugs.
-- `:::calculator` puts the price calculator on a page (prices in `CALC_PRICES`). `/crowdhealth/questions/` builds
+- `:::calculator` puts the price calculator on a page, once per page (`:::calculator 0 2` opens on two people 55 to 64; prices in `CALC_PRICES`). `/crowdhealth/questions/` builds
   itself from the `## Questions I get about this` section of every CrowdHealth post.
 - CrowdHealth links keep `referral_code=NORMAL`. River signup links keep `r=EYL3QNCO`.
 

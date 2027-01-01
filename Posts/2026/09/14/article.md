@@ -10,6 +10,8 @@ When you have a normal job, your employer quietly pays a big chunk of your healt
 
 That's a brutal number to cover out of your own revenue. So the search for something saner is completely rational, not reckless.
 
+:::calculator
+
 ## Why health sharing fits the 1099 life
 
 A few reasons it lines up well with working for yourself:

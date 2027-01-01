@@ -27,7 +27,9 @@ You pay $65 a month per person, plus a share of other members' bills. That share
 - **$345** for one person 55 to 64
 - **$680** for a family of four under 55
 
-Then you pay the first $500 of each health event, like a broken arm or an appendix. Payment processing adds a small fee. My full breakdown, with a calculator for your family, is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
+Then you pay the first $500 of each health event, like a broken arm or an appendix. Payment processing adds a small fee. Try your own family below. My full breakdown is in [how much CrowdHealth costs](/p/crowdhealth-cost/).
+
+:::calculator
 
 ## What CrowdHealth gets right
 

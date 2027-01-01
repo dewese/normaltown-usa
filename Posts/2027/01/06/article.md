@@ -49,6 +49,8 @@ So a family of four under 55 pays at most **$680 a month** before any health eve
 
 The honest downsides: nothing is guaranteed (members have funded {{funded_rate}} of eligible bills, which is a record, not a promise), pre-existing conditions aren't eligible in years one and two, and membership ends at 65. You can also join any month, so {{enrollment_deadline}} doesn't apply. If your family is healthy and that ceiling beats your quote, you can [see your price with my code NORMAL](https://www.joincrowdhealth.com/?referral_code=NORMAL). New members pay $99 a month per member for the first 3 months.
 
+:::calculator
+
 ## Option 6: Add a direct primary care doctor
 
 Direct primary care (DPC) isn't an alternative to insurance on its own. It's a monthly membership with a doctor for everyday visits. A lot of families pair it with a high-deductible plan or with CrowdHealth, so small stuff goes to the DPC doctor and big stuff goes to the bigger safety net.

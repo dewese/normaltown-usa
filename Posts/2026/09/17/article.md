@@ -10,6 +10,8 @@ Between the day you leave work and the day Medicare kicks in at 65, you're on yo
 
 For a couple, that can be a soul-crushing number, big enough to make you wonder if you can actually afford to stay retired. That's the bridge you have to cross, and it's usually five or six years long.
 
+:::calculator 0 2
+
 ## Why health sharing fits this bridge so well
 
 A few reasons it's a natural fit for the pre-Medicare years:

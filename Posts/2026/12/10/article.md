@@ -29,6 +29,8 @@ Here's what that looks like next to the regular 2027 price, using CrowdHealth's 
 
 The "most you'd save" column assumes the crowdfunding request hits its ceiling every month. Most months it comes in under the max, so your real savings will usually be a bit smaller. If you want the full breakdown of the regular price, I wrote it up in [how much CrowdHealth costs](/p/crowdhealth-cost/).
 
+:::calculator
+
 ## What the code doesn't change
 
 A discount is nice. It's not magic. The code doesn't touch any of these:

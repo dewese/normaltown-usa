@@ -81,7 +81,27 @@
 <h2 id="what-it-costs">What it costs</h2>
 <p>You pay $65 a month per person, plus a share of other members' bills. That share has a limit, so the most you'd pay in one month is:</p>
 <ul><li><strong>$205</strong> for one person under 55</li><li><strong>$345</strong> for one person 55 to 64</li><li><strong>$680</strong> for a family of four under 55</li></ul>
-<p>Then you pay the first $500 of each health event, like a broken arm or an appendix. Payment processing adds a small fee. My full breakdown, with a calculator for your family, is in <a href="/p/crowdhealth-cost/">how much CrowdHealth costs</a>.</p>
+<p>Then you pay the first $500 of each health event, like a broken arm or an appendix. Payment processing adds a small fee. Try your own family below. My full breakdown is in <a href="/p/crowdhealth-cost/">how much CrowdHealth costs</a>.</p>
+<div class="calc" role="group" aria-labelledby="calc-title" data-fee="65" data-under55="140" data-over55="280" data-family4="420" data-promo="99">
+        <p class="calc-title" id="calc-title">What would your family pay?</p>
+        <noscript><p>Turn on JavaScript to use the calculator, or use the prices on this page.</p></noscript>
+        <div class="calc-in">
+          <label for="calc-a">People under 55, kids included</label><select id="calc-a"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select>
+          <label for="calc-b">People 55 to 64</label><select id="calc-b"><option value="0" selected>0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select>
+          <label for="calc-i">What you pay for insurance now, each month (optional)</label>
+          <span class="calc-money"><span aria-hidden="true">$</span><input id="calc-i" type="text" inputmode="numeric" autocomplete="off"></span>
+        </div>
+        <div class="calc-out" aria-live="polite"></div>
+        <p class="calc-note">2027 prices, before a small transaction fee. You also pay the first $500 of each health event ($3,000 for a pregnancy). It&rsquo;s not insurance, and funding isn&rsquo;t guaranteed.</p>
+        <p class="calc-go"><a class="btn" href="https://www.joincrowdhealth.com/?referral_code=NORMAL" target="_blank" rel="noopener nofollow sponsored">Get 3 months at $99<span class="sr-only"> (opens in a new tab)</span></a> <span>Paid link. I earn $250 per person who joins and stays 3 months.</span></p>
+      </div>
+      <script>(function(){var c=document.querySelector('.calc');if(!c)return;var d=c.dataset,q=function(s){return c.querySelector(s)},m=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+      function go(){var a=+q('#calc-a').value,b=+q('#calc-b').value,n=a+b,o=q('.calc-out');if(!n){o.innerHTML='<p>Pick at least one person.</p>';return}
+      var fee=n*d.fee,crowd=n>=4?+d.family4:a*d.under55+b*d.over55,max=fee+crowd,ins=parseFloat(q('#calc-i').value.replace(/[^0-9.]/g,''))||0;
+      var h='<p><span>First 3 months with code NORMAL ($'+d.promo+' each)</span><strong>'+m(n*d.promo)+' a month</strong></p><p><span>After that, the most any month can be</span><strong>'+m(max)+'</strong></p><p class="calc-small">That&rsquo;s '+m(fee)+' in fees, plus up to '+m(crowd)+' for other members&rsquo; bills. Many months come in lower.</p>';
+      if(ins){var s=(ins-max)*12;h+=s>0?'<p class="calc-save">Even if every month hit the limit, that&rsquo;s '+m(s)+' a year less than your insurance bill.</p>':'<p class="calc-save">At the monthly limit, this wouldn&rsquo;t beat your insurance bill. Insurance may be the better deal for you.</p>'}
+      o.innerHTML=h}
+      c.addEventListener('input',go);c.addEventListener('change',go);go()})();</script>
 <h2 id="what-crowdhealth-gets-right">What CrowdHealth gets right</h2>
 <p><strong>The price has a ceiling.</strong> You can write down the worst month before you join. Try that with next year's insurance renewal.</p>
 <p><strong>You can see any doctor.</strong> You pay as a cash patient, and cash prices are often much lower than the sticker price.</p>

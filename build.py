@@ -338,9 +338,9 @@ def md_to_html(md, drop_email_cta=True, ids=None):
         elif CTA_BLOCK.match(stripped):
             flush_para()
             blocks.append(cta_block(CTA_BLOCK.match(stripped).group(1)))
-        elif stripped == ":::calculator":
+        elif CALC_LINE.match(stripped):
             flush_para()
-            blocks.append(calculator_block())
+            blocks.append(calculator_block(*[int(n) for n in CALC_LINE.match(stripped).groups() if n]))
         elif stripped.startswith(":::filter "):
             flush_para()
             blocks.append(filter_block(stripped[10:].strip()))
@@ -540,19 +540,20 @@ def honest_sections(inner_md, ids):
 
 # CrowdHealth's published 2027 prices, used by `:::calculator`. Check them with OFFER_POINTS.
 # The crowd limits are per member under 55, per member 55 to 64, and for any household of 4 or more.
+CALC_LINE = re.compile(r'^:::calculator(?: (\d) (\d))?$')
 CALC_PRICES = {"fee": 65, "under55": 140, "over55": 280, "family4": 420, "promo": 99}
 
 
-def calculator_block():
-    """`:::calculator` -- works out a household's monthly CrowdHealth cost in the browser."""
+def calculator_block(under55=4, over55=0):
+    """`:::calculator`, or `:::calculator 0 2` to open on 0 people under 55 and 2 over -- works out a household's monthly CrowdHealth cost in the browser."""
     opts = lambda n: "".join(f'<option value="{i}"{" selected" if i == n else ""}>{i}</option>' for i in range(9))
     data = " ".join(f'data-{k}="{v}"' for k, v in CALC_PRICES.items())
     return f"""<div class="calc" role="group" aria-labelledby="calc-title" {data}>
         <p class="calc-title" id="calc-title">What would your family pay?</p>
         <noscript><p>Turn on JavaScript to use the calculator, or use the prices on this page.</p></noscript>
         <div class="calc-in">
-          <label for="calc-a">People under 55, kids included</label><select id="calc-a">{opts(4)}</select>
-          <label for="calc-b">People 55 to 64</label><select id="calc-b">{opts(0)}</select>
+          <label for="calc-a">People under 55, kids included</label><select id="calc-a">{opts(under55)}</select>
+          <label for="calc-b">People 55 to 64</label><select id="calc-b">{opts(over55)}</select>
           <label for="calc-i">What you pay for insurance now, each month (optional)</label>
           <span class="calc-money"><span aria-hidden="true">$</span><input id="calc-i" type="text" inputmode="numeric" autocomplete="off"></span>
         </div>
@@ -563,7 +564,7 @@ def calculator_block():
       <script>(function(){{var c=document.querySelector('.calc');if(!c)return;var d=c.dataset,q=function(s){{return c.querySelector(s)}},m=function(n){{return '$'+Math.round(n).toLocaleString('en-US')}};
       function go(){{var a=+q('#calc-a').value,b=+q('#calc-b').value,n=a+b,o=q('.calc-out');if(!n){{o.innerHTML='<p>Pick at least one person.</p>';return}}
       var fee=n*d.fee,crowd=n>=4?+d.family4:a*d.under55+b*d.over55,max=fee+crowd,ins=parseFloat(q('#calc-i').value.replace(/[^0-9.]/g,''))||0;
-      var h='<p><span>First 3 months with code NORMAL</span><strong>'+m(n*d.promo)+' a month</strong></p><p><span>After that, the most any month can be</span><strong>'+m(max)+'</strong></p><p class="calc-small">That&rsquo;s '+m(fee)+' in fees, plus up to '+m(crowd)+' for other members&rsquo; bills. Many months come in lower.</p>';
+      var h='<p><span>First 3 months with code NORMAL ($'+d.promo+' each)</span><strong>'+m(n*d.promo)+' a month</strong></p><p><span>After that, the most any month can be</span><strong>'+m(max)+'</strong></p><p class="calc-small">That&rsquo;s '+m(fee)+' in fees, plus up to '+m(crowd)+' for other members&rsquo; bills. Many months come in lower.</p>';
       if(ins){{var s=(ins-max)*12;h+=s>0?'<p class="calc-save">Even if every month hit the limit, that&rsquo;s '+m(s)+' a year less than your insurance bill.</p>':'<p class="calc-save">At the monthly limit, this wouldn&rsquo;t beat your insurance bill. Insurance may be the better deal for you.</p>'}}
       o.innerHTML=h}}
       c.addEventListener('input',go);c.addEventListener('change',go);go()}})();</script>"""
@@ -2237,7 +2238,7 @@ def render_rss(posts):
     items = []
     for p in posts[:30]:
         pub = p["date"].strftime("%a, %d %b %Y 09:00:00 -0400")
-        content = p["body_html"]
+        content = re.sub(r'<div class="calc".*?</script>', "", p["body_html"], flags=re.S)  # needs the site's own JS
         if p["short"]:
             content = f"<p><strong>In short:</strong> {_inline(p['short'])}</p>" + content
         for name in (p["svg_name"], p["png_name"]):
@@ -2330,7 +2331,7 @@ def render_llms_full(posts):
             out += [f"**In short:** {p['short']}", ""]
         body = re.sub(r'\]\((/p/[^)]+)\)', lambda m: f"]({SITE_URL}{m.group(1)})",
                       re.sub(r'\]\(https?://(?:www\.)?normaltownusa\.com(/p/[^)]+?)/?\)',
-                             lambda m: f"]({SITE_URL}{m.group(1)}/)", p["body_md"]))
+                             lambda m: f"]({SITE_URL}{m.group(1)}/)", re.sub(r"(?m)^:::calculator.*\n+", "", p["body_md"])))
         out += [body.strip(), ""]
         if p["sources"]:
             out += ["Sources:"] + [f"- {l}: {u}" for l, u, _ in p["sources"]] + [""]

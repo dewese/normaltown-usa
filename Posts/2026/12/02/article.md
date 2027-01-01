@@ -47,6 +47,8 @@ So for a family of four, both parents under 55:
 
 Most months the crowdfunding request comes in under the max. And there's no deductible to climb before help starts. After your first $500 on an event, eligible bills go to the crowd. I explain why that $500 feels so different from a deductible in [the $500 you pay vs. the deductible you don't](/p/the-500-you-pay-vs-the-deductible-you-dont/).
 
+:::calculator
+
 ## Side by side for a family of four
 
 | | ACA, over the cliff | CrowdHealth |
@@ -74,7 +76,7 @@ I'm a fan, and I still tell some people to keep the ACA:
 
 Being honest about this is the whole point. I wrote a full list in [who health sharing is wrong for](/p/who-health-sharing-is-wrong-for/).
 
-## What to do before December 15
+## What to do before open enrollment ends
 
 1. **Price your real household** on HealthCare.gov. Write down premium and deductible.
 2. **Estimate your 2027 income honestly.** If you're near $132,000 (family of four), small changes like a retirement contribution can move you under the cliff. A tax pro can help here.

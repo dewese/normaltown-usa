@@ -104,7 +104,7 @@
       <script>(function(){var c=document.querySelector('.calc');if(!c)return;var d=c.dataset,q=function(s){return c.querySelector(s)},m=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
       function go(){var a=+q('#calc-a').value,b=+q('#calc-b').value,n=a+b,o=q('.calc-out');if(!n){o.innerHTML='<p>Pick at least one person.</p>';return}
       var fee=n*d.fee,crowd=n>=4?+d.family4:a*d.under55+b*d.over55,max=fee+crowd,ins=parseFloat(q('#calc-i').value.replace(/[^0-9.]/g,''))||0;
-      var h='<p><span>First 3 months with code NORMAL</span><strong>'+m(n*d.promo)+' a month</strong></p><p><span>After that, the most any month can be</span><strong>'+m(max)+'</strong></p><p class="calc-small">That&rsquo;s '+m(fee)+' in fees, plus up to '+m(crowd)+' for other members&rsquo; bills. Many months come in lower.</p>';
+      var h='<p><span>First 3 months with code NORMAL ($'+d.promo+' each)</span><strong>'+m(n*d.promo)+' a month</strong></p><p><span>After that, the most any month can be</span><strong>'+m(max)+'</strong></p><p class="calc-small">That&rsquo;s '+m(fee)+' in fees, plus up to '+m(crowd)+' for other members&rsquo; bills. Many months come in lower.</p>';
       if(ins){var s=(ins-max)*12;h+=s>0?'<p class="calc-save">Even if every month hit the limit, that&rsquo;s '+m(s)+' a year less than your insurance bill.</p>':'<p class="calc-save">At the monthly limit, this wouldn&rsquo;t beat your insurance bill. Insurance may be the better deal for you.</p>'}
       o.innerHTML=h}
       c.addEventListener('input',go);c.addEventListener('change',go);go()})();</script>

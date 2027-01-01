@@ -34,6 +34,8 @@ Read that last row again, because it is the one that surprised people I have exp
 
 And that is the ceiling, not the normal month. CrowdHealth has historically not asked for the full amount. The cap is what protects you on a bad month, the same way a guardrail is not where you normally drive.
 
+:::calculator
+
 ## Why the cap is the part that should convince you
 
 The strongest argument against health sharing, the one I take seriously, goes like this: insurance gives you an out-of-pocket maximum. A real number you cannot go past. Health sharing gives you a promise and a track record. That is a fair thing to worry about, and I have written about it in [what if the crowd doesn't fund your bill](/p/what-if-the-crowd-doesnt-fund-your-bill/).

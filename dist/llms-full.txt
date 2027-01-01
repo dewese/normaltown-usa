@@ -3185,7 +3185,7 @@ I'm a fan, and I still tell some people to keep the ACA:
 
 Being honest about this is the whole point. I wrote a full list in [who health sharing is wrong for](https://www.normaltownusa.com/p/who-health-sharing-is-wrong-for/).
 
-## What to do before December 15
+## What to do before open enrollment ends
 
 1. **Price your real household** on HealthCare.gov. Write down premium and deductible.
 2. **Estimate your 2027 income honestly.** If you're near $132,000 (family of four), small changes like a retirement contribution can move you under the cliff. A tax pro can help here.
@@ -8612,7 +8612,7 @@ You pay $65 a month per person, plus a share of other members' bills. That share
 - **$345** for one person 55 to 64
 - **$680** for a family of four under 55
 
-Then you pay the first $500 of each health event, like a broken arm or an appendix. Payment processing adds a small fee. My full breakdown, with a calculator for your family, is in [how much CrowdHealth costs](https://www.normaltownusa.com/p/crowdhealth-cost/).
+Then you pay the first $500 of each health event, like a broken arm or an appendix. Payment processing adds a small fee. Try your own family below. My full breakdown is in [how much CrowdHealth costs](https://www.normaltownusa.com/p/crowdhealth-cost/).
 
 ## What CrowdHealth gets right
 
@@ -9050,8 +9050,6 @@ A health event is one thing that happens to you. A broken wrist. An appendix. Yo
 | A family of four or more | $420 for the whole household | **$680 for the family** |
 
 Read the bottom row twice. A family of four pays $260 in subscription, and the crowd can ask for at most $420 more. **Six hundred eighty dollars is the worst month that family can possibly have.** Then $500 on top if somebody actually gets hurt that month.
-
-:::calculator
 
 That's the ceiling. It is not the normal month. CrowdHealth has historically not asked for the full amount, and in a quiet month the ask is a good bit lower.
 
