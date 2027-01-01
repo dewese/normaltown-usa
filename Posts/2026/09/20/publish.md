@@ -7,7 +7,7 @@
 | **Subtitle** | `Twelve real months for a family of four, broken arm and all.` |
 | **Meta description** | `A whole year on health sharing for a healthy family of four, broken arm included: about $500 a month, $500 for the event, cheap cash-pay visits. About $7,000.` |
 | **Category** | Health |
-| **Updated** | 2026-09-30 |
+| **Updated** | 2027-01-01 |
 
 - **Image:** `family-year-math.png` — Alt text: `Twelve small highlighted month blocks in a row summing to a year total, with one block marked as a $500 event.`
 - **Internal links:** /p/the-real-monthly-cost-of-health-sharing/, /p/who-health-sharing-is-wrong-for/

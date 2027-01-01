@@ -977,7 +977,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/how-does-crowdhealth-make-money/
 Published: 2026-12-22
-Updated: 2026-12-22
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -4107,7 +4107,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/crowdhealth-black-swan/
 Published: 2026-11-21
-Updated: 2026-11-21
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -4386,7 +4386,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/crowdhealth-fold-bitcoin-savings/
 Published: 2026-11-18
-Updated: 2026-11-18
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -4651,7 +4651,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/where-the-crowds-money-goes/
 Published: 2026-11-15
-Updated: 2026-11-15
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -4753,7 +4753,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/why-the-crowdhealth-bill-climbs-at-year-end/
 Published: 2026-11-14
-Updated: 2026-11-14
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -5289,7 +5289,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/crowdhealth-2027-changes/
 Published: 2026-11-08
-Updated: 2026-11-08
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -5878,7 +5878,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/open-enrollment-before-you-auto-renew/
 Published: 2026-11-01
-Updated: 2026-11-01
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -6165,7 +6165,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/the-fine-print-that-catches-new-members/
 Published: 2026-10-29
-Updated: 2026-10-29
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -8375,7 +8375,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/why-im-a-crowdhealth-fanboy/
 Published: 2026-10-04
-Updated: 2026-10-04
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -8697,7 +8697,7 @@ Sources:
 
 URL: https://www.normaltownusa.com/p/crowdhealth-cost/
 Published: 2026-10-01
-Updated: 2026-10-01
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -8886,7 +8886,7 @@ Ready to see your own numbers? Use my code **NORMAL**: [check CrowdHealth](https
 
 URL: https://www.normaltownusa.com/p/the-all-in-yearly-cost-side-by-side/
 Published: 2026-09-29
-Updated: 2026-09-29
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -9168,7 +9168,7 @@ From the gap between what you used to pay in premiums and what you pay now. You'
 
 URL: https://www.normaltownusa.com/p/what-the-health-sharing-numbers-say/
 Published: 2026-09-25
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -9238,7 +9238,7 @@ Want to see the current numbers for yourself? Use my code **NORMAL**: [check Cro
 
 URL: https://www.normaltownusa.com/p/health-sharing-vs-cobra/
 Published: 2026-09-24
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -9506,7 +9506,7 @@ Get your prescription and your pupillary distance from the exam, then shop onlin
 
 URL: https://www.normaltownusa.com/p/a-healthy-familys-year-on-health-sharing/
 Published: 2026-09-20
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -9718,7 +9718,7 @@ Want to read the full guidelines yourself? Use my code **NORMAL**: [see CrowdHea
 
 URL: https://www.normaltownusa.com/p/health-sharing-for-early-retirees/
 Published: 2026-09-17
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -9907,7 +9907,7 @@ Want to read the actual guidelines for your situation? Use my code **NORMAL**: [
 
 URL: https://www.normaltownusa.com/p/health-sharing-for-the-self-employed/
 Published: 2026-09-14
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -10167,7 +10167,7 @@ Want to read the guidelines yourself before deciding? Use my code **NORMAL**: [s
 
 URL: https://www.normaltownusa.com/p/high-deductible-plan-vs-health-sharing/
 Published: 2026-09-10
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -10564,7 +10564,7 @@ Want to read the guidelines and see your own cost? Use my code **NORMAL**: [chec
 
 URL: https://www.normaltownusa.com/p/switching-to-health-sharing-first-90-days/
 Published: 2026-09-04
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -10698,7 +10698,7 @@ Want to see the guidelines and what your cost would be? Use my code **NORMAL**: 
 
 URL: https://www.normaltownusa.com/p/can-you-trust-health-sharing-with-a-big-bill/
 Published: 2026-09-02
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -10763,7 +10763,7 @@ If you want to look at the guidelines and see your own cost, use my code **NORMA
 
 URL: https://www.normaltownusa.com/p/the-real-monthly-cost-of-health-sharing/
 Published: 2026-09-01
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -11383,7 +11383,7 @@ Two things. Stop waiting for prices to reverse and budget for today's numbers. A
 
 URL: https://www.normaltownusa.com/p/health-sharing-vs-insurance-honest-trade-offs/
 Published: 2026-08-22
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -11574,7 +11574,7 @@ Bump up your automatic savings transfer by the same amount the day you cancel. Y
 
 URL: https://www.normaltownusa.com/p/health-insurances-conflict-of-interest/
 Published: 2026-08-19
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -12721,7 +12721,7 @@ Yes. You can choose not to use your insurance for a visit and pay the self-pay p
 
 URL: https://www.normaltownusa.com/p/what-is-health-sharing/
 Published: 2026-07-20
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 
@@ -12821,7 +12821,7 @@ Yes. My wife, our two girls, and I are on CrowdHealth. I write about what we act
 
 URL: https://www.normaltownusa.com/p/nobody-gets-paid-to-make-you-well/
 Published: 2026-07-19
-Updated: 2026-09-30
+Updated: 2027-01-01
 Category: Health
 Author: David Dewese
 

@@ -6,6 +6,7 @@
 | **Title tag** | `CrowdHealth Fine Print: 10 Rules That Surprise New Members` |
 | **Subtitle** | `Most angry reviews are about a surprise, not an unpaid bill.` |
 | **Meta description** | `Newborn timing, auto-approved funding requests, a $99 intro price that's per member, and seven more CrowdHealth rules to read before you join.` |
+| **Updated** | 2027-01-01 |
 | **Category** | Health |
 
 - **Image:** `read-before-you-join.png` — Alt text: `A checklist of CrowdHealth rules to read first: $99 is per member, requests auto-approve after 48 hours, newborn timing, and a 180-day wait to rejoin.`
